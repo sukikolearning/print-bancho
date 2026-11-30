@@ -1131,6 +1131,12 @@
                             </div>
                             
                             <div class="flex items-center space-x-2 sm:space-x-3 flex-shrink-0 ml-2">
+                            ${item.textbookUrl ? `
+                                    <span class="text-[11px] sm:text-xs px-2 py-0.5 rounded font-black border bg-teal-600 text-white border-teal-700 shadow-sm inline-flex items-center space-x-1" title="教科書・解説PDFあり">
+                                        <i class="fa-solid fa-book-open text-[10px]"></i>
+                                        <span>教</span>
+                                    </span>
+                                ` : ''}
                                 <div class="hidden sm:flex items-center space-x-1.5">
                                     ${levelNames.map(lvl => `
                                         <span class="text-xs px-2 py-0.5 rounded font-bold border ${(LEVEL_CONFIG[lvl] || {}).badge || 'bg-slate-100 text-slate-600 border-slate-200'}">
