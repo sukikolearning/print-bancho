@@ -304,7 +304,7 @@
   <header id="app-header" class="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white border-b-4 border-amber-400 shadow-lg sticky top-0 z-40">
     <div class="max-w-5xl mx-auto px-3 py-2.5 flex flex-wrap items-center justify-between gap-2">
       <div class="flex items-center gap-2.5">
-        <span class="bg-amber-400 text-slate-950 font-black text-xs px-2 py-0.5 rounded-md shadow">Ver.4.1</span>
+        <span class="bg-amber-400 text-slate-950 font-black text-xs px-2 py-0.5 rounded-md shadow">Ver.4.2</span>
         <div>
           <div class="font-black text-lg sm:text-xl tracking-tight">⚔️ 英検クエスト</div>
           <p class="text-[11px] text-amber-200 hidden sm:block">プリント番長 × 4級・3級・準2級 完全攻略RPG</p>
@@ -510,7 +510,11 @@
       <section class="quest-card rounded-3xl p-4 sm:p-6 space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-amber-200 pb-3">
           <div>
-            <h2 class="text-lg font-black text-slate-900 flex items-center gap-2"><span>👑 冒険者ランキング</span><span id="ranking-sync-status" class="text-[10px] font-bold bg-slate-100 text-slate-600 px-2 py-0.5 rounded-full">読み込み中</span></h2>
+            <h2 class="text-lg font-black text-slate-900 flex flex-wrap items-center gap-2">
+              <span>👑 冒険者ランキング</span>
+              <span id="ranking-sync-status" class="text-[10px] font-bold bg-slate-100 text-slate-600 px-2 py-0.5 rounded-full">読み込み中</span>
+              <span id="ranking-week-badge" class="hidden text-[10px] font-black bg-amber-100 text-amber-800 border border-amber-300 px-2 py-0.5 rounded-full"></span>
+            </h2>
             <p class="text-xs text-slate-500">毎週月曜日に「週間正解数」がリセット！名前の後ろの #4桁 は重複防止タグです。</p>
           </div>
           <div class="flex items-center gap-1.5">
@@ -518,6 +522,17 @@
             <button onclick="fetchRanking(true)" class="text-xs font-black bg-slate-200 hover:bg-slate-300 text-slate-800 px-3 py-1.5 rounded-xl">🔄 更新</button>
           </div>
         </div>
+
+        <!-- ★ アプリ切り替えタブ（英検クエスト ／ 4択道場） ★ -->
+        <div class="flex space-x-2">
+          <button type="button" id="tab-rank-eiken" onclick="switchRankApp('eiken')" class="flex-1 py-2 rounded-xl text-xs font-black transition bg-slate-900 text-amber-300 border border-slate-800 shadow-sm">
+            📘 英検クエスト
+          </button>
+          <button type="button" id="tab-rank-dojo" onclick="switchRankApp('dojo')" class="flex-1 py-2 rounded-xl text-xs font-black transition bg-slate-100 text-slate-600 border border-slate-200 hover:bg-slate-200">
+            🥋 4択道場
+          </button>
+        </div>
+
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div class="flex bg-slate-100 p-1 rounded-xl gap-1">
             <button onclick="setRankingScope('room')" id="tab-scope-room" class="px-3 py-1.5 rounded-lg text-xs font-black">🤝 あいことば仲間</button>
@@ -717,7 +732,7 @@
       <a id="foot-dojo" href="#" class="hover:text-amber-300">4択道場（5教科）</a>
       <a id="foot-hensachi" href="#" class="hover:text-amber-300">高校偏差値全国マップ</a>
     </div>
-    <p class="text-slate-500">© プリント番長｜英検クエスト Ver.4.1</p>
+    <p class="text-slate-500">© プリント番長｜英検クエスト Ver.4.2</p>
   </footer>
 
   <!-- ★ 個人専用プリント作成設定モーダル ★ -->
@@ -915,7 +930,7 @@
     ];
     let allStages=[],allQuestions=[],currentGrade='3級';
     const nowInit=new Date();let calViewYear=nowInit.getFullYear(),calViewMonth=nowInit.getMonth()+1;
-    let rankingData=[],rankingScope='all',rankingSort='weeklyCorrect',lastRankingFetchTime=0;
+    let rankingData=[],rankingScope='all',rankingSort='weeklyCorrect',currentRankApp='eiken',lastRankingFetchTime=0;
     let userData={uuid:'',nickname:'冒険者',roomCode:'',profileSet:false,xp:0,streak:0,freezes:2,lastStudyDate:'',dailyCounts:{},dailyCorrectCounts:{},stageBest:{},wrongIds:[],solvedIds:[],srsMap:{},questionCountMode:'standard',seEnabled:true,autoSpeak:true,speechRate:1.0,certSerial:'',certSerials:{}};
     let quizSession={mode:'stage',stage:null,questions:[],currentIndex:0,correctCount:0,combo:0,newMastersInRun:0,mistakesInRun:[],answered:false,clearEligible:true,audioPlayCount:0};
     let scramblePool=[],scrambleSelected=[],silentTimerInterval=null,interviewWaitTimer=null,speechRecognitionObj=null,isRecording=false,currentReplayAudio='',writingRange=[15,35];
@@ -2045,37 +2060,91 @@
         badge:getStreakTier(userData.streak||0).icon,
         studiedToday:studiedNow
       };
-      try{const r=await fetch(RANKING_GAS_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(pl)});const d=await r.json();$('ranking-sync-status').textContent=d.ok?'同期完了':(d.error||'エラー');if(d.ok)fetchRanking(true);}
-      catch(e){if(manual)$('ranking-sync-status').textContent='同期完了';setTimeout(()=>fetchRanking(true),1200);}
+      try{
+        const r=await fetch(RANKING_GAS_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(pl)});
+        const d=await r.json();
+        $('ranking-sync-status').textContent=d.ok?'同期完了':(d.error||'エラー');
+        if(d.ok){
+          currentRankApp='eiken';
+          fetchRanking(true);
+        }
+      }
+      catch(e){
+        if(manual)$('ranking-sync-status').textContent='同期完了';
+        setTimeout(()=>{currentRankApp='eiken';fetchRanking(true);},1200);
+      }
+    }
+
+    function switchRankApp(appType){
+      if(currentRankApp===appType)return;
+      currentRankApp=appType;
+      updateRankAppTabsUI();
+      fetchRanking(true);
+    }
+
+    function updateRankAppTabsUI(){
+      const btnEiken=$('tab-rank-eiken');
+      const btnDojo=$('tab-rank-dojo');
+      if(!btnEiken||!btnDojo)return;
+      if(currentRankApp==='eiken'){
+        btnEiken.className='flex-1 py-2 rounded-xl text-xs font-black transition bg-slate-900 text-amber-300 border border-slate-800 shadow-sm';
+        btnDojo.className='flex-1 py-2 rounded-xl text-xs font-black transition bg-slate-100 text-slate-600 border border-slate-200 hover:bg-slate-200';
+      }else{
+        btnDojo.className='flex-1 py-2 rounded-xl text-xs font-black transition bg-slate-900 text-amber-300 border border-slate-800 shadow-sm';
+        btnEiken.className='flex-1 py-2 rounded-xl text-xs font-black transition bg-slate-100 text-slate-600 border border-slate-200 hover:bg-slate-200';
+      }
     }
 
     async function fetchRanking(force=false){
       if(!RANKING_GAS_URL||(!force&&Date.now()-lastRankingFetchTime<30000&&rankingData.length>0))return;
       $('ranking-sync-status').textContent='更新中...';
       try{
-        const url=`${RANKING_GAS_URL}?app=eiken&uuid=${encodeURIComponent(userData.uuid)}`;
+        const url=`${RANKING_GAS_URL}?app=${currentRankApp}&uuid=${encodeURIComponent(userData.uuid)}`;
         const d=await(await fetch(url)).json();
-        if(d.ok&&Array.isArray(d.rows)){rankingData=d.rows;lastRankingFetchTime=Date.now();$('ranking-sync-status').textContent=`${rankingData.length}人参加中`;renderRankingUI();}
+        if(d.ok&&Array.isArray(d.rows)){
+          rankingData=d.rows;
+          lastRankingFetchTime=Date.now();
+          $('ranking-sync-status').textContent=`${rankingData.length}人参加中`;
+          const wb=$('ranking-week-badge');
+          if(wb){
+            if(d.weekStart){wb.textContent=`${d.weekStart} 週`;wb.classList.remove('hidden');}
+            else wb.classList.add('hidden');
+          }
+          renderRankingUI();
+        }
       }catch(e){$('ranking-sync-status').textContent='通信エラー';}
     }
 
     function setRankingScope(s){rankingScope=s;renderRankingUI();}
     function setRankingSort(s){rankingSort=s;renderRankingUI();}
     function renderRankingUI(){
+      updateRankAppTabsUI();
       $('tab-scope-room').className=`px-3 py-1.5 rounded-lg text-xs font-black ${rankingScope==='room'?'bg-indigo-600 text-white shadow':'text-slate-600'}`;
       $('tab-scope-all').className=`px-3 py-1.5 rounded-lg text-xs font-black ${rankingScope==='all'?'bg-emerald-600 text-white shadow':'text-slate-600'}`;
       ['weeklyCorrect','streak','xp'].forEach(k=>$('sort-'+k).className=`px-2.5 py-1 rounded-lg border ${rankingSort===k?'bg-amber-400 border-amber-500 text-slate-950':'bg-white border-slate-300 text-slate-600'}`);
       if(rankingScope==='room'&&!userData.roomCode){$('ranking-room-empty-guide').classList.remove('hidden');$('ranking-list').innerHTML='';$('my-rank-footer').classList.add('hidden');return;}
       $('ranking-room-empty-guide').classList.add('hidden');
-      let fl=(rankingScope==='room'?rankingData.filter(r=>r.roomCode===userData.roomCode):[...rankingData]).sort((a,b)=>(b[rankingSort]-a[rankingSort])||(b.xp-a.xp));
-      if(!fl.length){$('ranking-list').innerHTML='<div class="text-center text-xs text-slate-500 py-6 bg-slate-50 rounded-2xl">まだ記録がありません。「📤 記録を送信」を押してみよう！</div>';$('my-rank-footer').classList.add('hidden');return;}
+      let fl=(rankingScope==='room'?rankingData.filter(r=>r.roomCode===userData.roomCode):[...rankingData]).sort((a,b)=>(Number(b[rankingSort]||0)-Number(a[rankingSort]||0))||(Number(b.xp||0)-Number(a.xp||0)));
+      if(!fl.length){
+        const emptyHint = currentRankApp === 'eiken' ? '「📤 記録を送信」を押してみよう！' : '4択道場でクイズに挑戦するとここに表示されます！';
+        $('ranking-list').innerHTML=`<div class="text-center text-xs text-slate-500 py-6 bg-slate-50 rounded-2xl">まだ記録がありません。${emptyHint}</div>`;
+        $('my-rank-footer').classList.add('hidden');
+        return;
+      }
       const unit=rankingSort==='weeklyCorrect'?'問':(rankingSort==='streak'?'日連続':' XP');
+      const fallbackIcon = currentRankApp === 'dojo' ? '🥋' : '⚔️';
+      const activeBoxCls = currentRankApp === 'dojo' ? 'bg-amber-50 border-amber-400' : 'bg-emerald-50 border-emerald-500';
+      const activeBadgeCls = currentRankApp === 'dojo' ? 'bg-amber-400 text-slate-900' : 'bg-emerald-600 text-white';
       $('ranking-list').innerHTML=fl.slice(0,15).map((it,idx)=>{
         const rk=idx+1,me=it.uuid===userData.uuid,md=rk===1?'🥇':(rk===2?'🥈':(rk===3?'🥉':`${rk}位`)),tag4=getTag4(it.uuid),cleanName=stripTag4(it.nickname)||'冒険者';
-        return`<div class="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-2xl border-2 ${me?'bg-emerald-50 border-emerald-500':'bg-white border-slate-200'}"><div class="flex items-center gap-2.5 min-w-0"><span class="w-8 text-center font-black ${rk<=3?'text-xl':'text-xs text-slate-500'}">${md}</span><span class="text-lg">${esc(it.badge||'⚔️')}</span><div class="min-w-0"><div class="font-black text-sm text-slate-900 truncate flex items-center gap-1">${esc(cleanName)} <span class="text-[10px] font-mono font-bold text-slate-400">${esc(tag4)}</span> ${me?'<span class="text-[10px] bg-emerald-600 text-white px-1.5 rounded">あなた</span>':''}</div><div class="text-[10px] text-slate-500 font-bold">🔥 ${it.streak}日連続 ・ クリア${it.clearedStages}面 ・ ${it.xp}XP</div></div></div><div class="text-right flex-shrink-0"><span class="font-black text-base text-indigo-700">${it[rankingSort]}</span><span class="text-[11px] font-bold text-slate-500">${unit}</span></div></div>`;
+        const stStreak = Number(it.streak||0), stCleared = Number(it.clearedStages||0), stXp = Number(it.xp||0), mainVal = Number(it[rankingSort]||0);
+        const subLine = currentRankApp === 'dojo'
+          ? `🔥 ${stStreak}日連続 ・ 道場 ${stXp}XP`
+          : `🔥 ${stStreak}日連続 ・ クリア${stCleared}面 ・ ${stXp}XP`;
+        return`<div class="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-2xl border-2 ${me?activeBoxCls:'bg-white border-slate-200'}"><div class="flex items-center gap-2.5 min-w-0"><span class="w-8 text-center font-black ${rk<=3?'text-xl':'text-xs text-slate-500'}">${md}</span><span class="text-lg">${esc(it.badge||fallbackIcon)}</span><div class="min-w-0"><div class="font-black text-sm text-slate-900 truncate flex items-center gap-1">${esc(cleanName)} <span class="text-[10px] font-mono font-bold text-slate-400">${esc(tag4)}</span> ${me?`<span class="text-[10px] ${activeBadgeCls} px-1.5 rounded">あなた</span>`:''}</div><div class="text-[10px] text-slate-500 font-bold">${subLine}</div></div></div><div class="text-right flex-shrink-0"><span class="font-black text-base text-indigo-700">${mainVal}</span><span class="text-[11px] font-bold text-slate-500">${unit}</span></div></div>`;
       }).join('');
       const mi=fl.findIndex(r=>r.uuid===userData.uuid);
-      if(mi!==-1){$('my-rank-footer').classList.remove('hidden');$('my-rank-footer').innerHTML=`<span>🎯 あなたの現在順位：<strong>${mi+1}位</strong> / ${fl.length}人中</span><span>${fl[mi][rankingSort]}${unit}</span>`;}else $('my-rank-footer').classList.add('hidden');
+      if(mi!==-1){$('my-rank-footer').classList.remove('hidden');$('my-rank-footer').innerHTML=`<span>🎯 あなたの現在順位（${currentRankApp==='dojo'?'4択道場':'英検クエスト'}）：<strong>${mi+1}位</strong> / ${fl.length}人中</span><span>${Number(fl[mi][rankingSort]||0)}${unit}</span>`;}else $('my-rank-footer').classList.add('hidden');
     }
 
     function shuffle(a){const c=[...a];for(let i=c.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[c[i],c[j]]=[c[j],c[i]];}return c;}
