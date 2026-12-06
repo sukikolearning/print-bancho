@@ -8,7 +8,7 @@
   <link rel="apple-touch-icon" href="favicon.jpg" />
   <link rel="canonical" href="https://sukikolearning.github.io/print-bancho/eiken.html" />
   <meta name="description" content="完全無料・登録不要の英検合格RPG「英検クエスト」。英検4級・3級・準2級の厳選1,500問以上・ネイティブ音声リスニング・2024新形式ライティング（Eメール＆意見論述）・二次面接＆スピーキング対策・科学的復習システム＆専用プリント作成まで完全対応！" />
-  <meta name="keywords" content="英検4級,英検3級,英検準2級,無料,対策,Eメール,ライティング,二次試験,面接,リスニング,プリント番長,英検クエスト" />
+  <meta name="keywords" content="英検4級,英検3級,英検準2級,英検準2級プラス,無料,対策,Eメール,英文要約,ライティング,二次試験,面接,リスニング,プリント番長,英検クエスト" />
   <meta property="og:title" content="英検クエスト｜プリント番長【完全無料】4級・3級・準2級 完全攻略RPG" />
   <meta property="og:description" content="4級・3級・準2級の厳選1,500問超×忘却曲線完全マスター＆個人専用弱点プリントシステムで本物の英検合格力を！" />
   <meta property="og:type" content="website" />
@@ -308,7 +308,7 @@
   <header id="app-header" class="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white border-b-4 border-amber-400 shadow-lg sticky top-0 z-40">
     <div class="max-w-5xl mx-auto px-3 py-2.5 flex flex-wrap items-center justify-between gap-2">
       <div class="flex items-center gap-2.5">
-        <span class="bg-amber-400 text-slate-950 font-black text-xs px-2 py-0.5 rounded-md shadow">Ver.4.3</span>
+        <span class="bg-amber-400 text-slate-950 font-black text-xs px-2 py-0.5 rounded-md shadow">Ver.4.4</span>
         <div>
           <div class="font-black text-lg sm:text-xl tracking-tight">⚔️ 英検クエスト</div>
           <p class="text-[11px] text-amber-200 hidden sm:block">プリント番長 × 4級・3級・準2級 完全攻略RPG</p>
@@ -375,7 +375,7 @@
             <h1 id="hero-grade-title" class="text-sm sm:text-base font-black tracking-tight text-amber-200">
               英検3級 合格クエスト｜完全無料RPG学習システム
             </h1>
-            <p class="text-[11px] text-slate-300">ネイティブ音声・2024新形式ライティング・二次面接＆スピーキング・忘却曲線完全マスター対応</p>
+            <p class="text-[11px] text-slate-300">ネイティブ音声・新形式ライティング（Eメール・要約・意見論述）・二次面接＆スピーキング・忘却曲線完全マスター対応</p>
           </div>
         </div>
         <div class="flex items-center gap-1.5 text-xs font-bold">
@@ -630,12 +630,7 @@
           <div id="writing-judge-panel" class="hidden bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 space-y-3">
             <div class="text-sm font-black text-amber-950">🔍 模範解答と比べて、4つのポイントすべてをチェックしよう！</div>
             <div id="writing-models-box" class="space-y-2 text-xs"></div>
-            <div class="space-y-2 pt-1 text-xs font-bold text-slate-800">
-              <label class="flex items-start gap-2 bg-white p-2.5 rounded-xl border border-amber-200 cursor-pointer"><input type="checkbox" class="rubric-cb accent-emerald-600 w-4 h-4 mt-0.5" /><span>【内容】質問（2つの質問すべて）にしっかり答えている</span></label>
-              <label class="flex items-start gap-2 bg-white p-2.5 rounded-xl border border-amber-200 cursor-pointer"><input type="checkbox" class="rubric-cb accent-emerald-600 w-4 h-4 mt-0.5" /><span>【構成】話のつながり（First, Second, Also等）が自然だ</span></label>
-              <label class="flex items-start gap-2 bg-white p-2.5 rounded-xl border border-amber-200 cursor-pointer"><input type="checkbox" class="rubric-cb accent-emerald-600 w-4 h-4 mt-0.5" /><span>【語彙】語数目安を満たし、適切な単語を使えている</span></label>
-              <label class="flex items-start gap-2 bg-white p-2.5 rounded-xl border border-amber-200 cursor-pointer"><input type="checkbox" class="rubric-cb accent-emerald-600 w-4 h-4 mt-0.5" /><span>【文法】文頭の大文字・ピリオド・時制などに大きなミスがない</span></label>
-            </div>
+            <div id="writing-rubric-list" class="space-y-2 pt-1 text-xs font-bold text-slate-800"></div>
             <button onclick="finalizeWritingJudge()" class="quest-btn w-full bg-indigo-600 hover:bg-indigo-500 text-white font-black py-3 rounded-xl shadow text-sm">✅ 自己採点を確定する（4つすべて達成で合格！）</button>
           </div>
         </div>
@@ -723,7 +718,7 @@
         </button>
         <div class="flex flex-col sm:flex-row justify-center gap-3">
           <button id="res-retry-wrong-btn" onclick="retryMistakesNow()" class="hidden quest-btn bg-rose-600 hover:bg-rose-500 text-white font-black px-6 py-3 rounded-xl shadow">🔥 間違えた問題だけやり直す</button>
-          <button onclick="retrySameStage()" class="quest-btn bg-emerald-600 hover:bg-emerald-500 text-white font-black px-6 py-3 rounded-xl shadow">🔄 もう一度挑戦</button>
+          <button onclick="retrySameCondition()" class="quest-btn bg-emerald-600 hover:bg-emerald-500 text-white font-black px-6 py-3 rounded-xl shadow">🔄 もう一度挑戦</button>
           <button onclick="backToMap()" class="quest-btn bg-slate-800 hover:bg-slate-700 text-white font-black px-6 py-3 rounded-xl shadow">🗺️ マップへ戻る</button>
         </div>
       </div>
@@ -741,8 +736,8 @@
           <p>単語・熟語・文法・会話・長文読解・リスニング・本番形式「番長模試」まで全14ステージ構成でステップアップできます。</p>
         </div>
         <div class="bg-white rounded-2xl border border-amber-200 p-3.5">
-          <h3 class="font-black text-slate-900 mb-1">✍️ 2024新形式ライティング＆二次面接</h3>
-          <p>3級・準2級のEメール英作文・意見論述の自動語数チェック＆自己採点、4級スピーキングや二次面接シミュレーションに対応しています。</p>
+          <h3 class="font-black text-slate-900 mb-1">✍️ 新形式ライティング＆二次面接</h3>
+          <p>Eメール英作文・英文要約・意見論述の自動語数チェック＆自己採点、4級スピーキングや二次面接シミュレーションに対応しています。</p>
         </div>
         <div class="bg-white rounded-2xl border border-amber-200 p-3.5">
           <h3 class="font-black text-slate-900 mb-1">🧠 忘却曲線復習＆A4専用プリント</h3>
@@ -758,7 +753,7 @@
       <a id="foot-dojo" href="#" class="hover:text-amber-300">4択道場（5教科）</a>
       <a id="foot-hensachi" href="#" class="hover:text-amber-300">高校偏差値全国マップ</a>
     </div>
-    <p class="text-slate-500">© プリント番長｜英検クエスト Ver.4.3</p>
+    <p class="text-slate-500">© プリント番長｜英検クエスト Ver.4.4</p>
   </footer>
 
   <!-- ★ 個人専用プリント作成設定モーダル ★ -->
@@ -968,7 +963,12 @@
     function getWeeklyCorrectTotal(){const s=getWeekStartStr();return Object.entries(userData.dailyCorrectCounts||{}).reduce((a,[d,c])=>d>=s?a+Number(c||0):a,0);}
 
     function isFinalMockStage(st) {
-      return Boolean(st && (st.id === 'E3-S14' || st.id === 'EP2-S14' || st.id === 'E4-S14' || st.id.endsWith('-S14') || (st.iconType === 'boss' && st.chapterNum === 7)));
+      return Boolean(st && (st.id === 'E3-S14' || st.id === 'EP2-S14' || st.id === 'EP2P-S14' || st.id === 'E4-S14' || st.id.endsWith('-S14') || (st.iconType === 'boss' && st.chapterNum === 7)));
+    }
+
+    function isSummaryWritingQuestion(q) {
+      if (!q || q.type !== '自由英作文') return false;
+      return /要約|summary/i.test(`${q.question || ''} ${q.tag || ''} ${q.hint || ''}`);
     }
 
     function getGradeSerialCode(grade) {
@@ -977,7 +977,7 @@
         userData.certSerials['3級'] = userData.certSerial;
       }
       if (!userData.certSerials[grade]) {
-        const prefix = grade === '準2級' ? 'PB-EP2-' : (grade === '3級' ? 'PB-E3-' : (grade === '4級' ? 'PB-E4-' : 'PB-EK-'));
+        const prefix = grade === '準2級プラス' ? 'PB-EP2P-' : (grade === '準2級' ? 'PB-EP2-' : (grade === '3級' ? 'PB-E3-' : (grade === '4級' ? 'PB-E4-' : 'PB-EK-')));
         userData.certSerials[grade] = prefix + Math.random().toString(36).slice(2, 8).toUpperCase();
         if (grade === '3級' && !userData.certSerial) userData.certSerial = userData.certSerials['3級'];
         saveUserData();
@@ -2272,7 +2272,9 @@
 
       if(q.passage){
         $('q-passage-box').classList.remove('hidden');
-        $('q-passage-label').textContent=q.type==='自由英作文'?'📧 相手のメール / トピック':(q.type==='面接音読'||q.type==='面接QA'?'🃏 面接カード':'📜 英文パッセージ');
+        $('q-passage-label').textContent = isSummaryWritingQuestion(q)
+          ? '📄 要約する英文（3段落）'
+          : (q.type==='自由英作文' ? '📧 相手のメール / トピック' : (q.type==='面接音読'||q.type==='面接QA' ? '🃏 面接カード' : '📜 英文パッセージ'));
         $('q-passage-speak-btn').classList.add('hidden');
         $('q-passage-text').textContent=q.passage;
       }else $('q-passage-box').classList.add('hidden');
@@ -2335,18 +2337,47 @@
     function setupWriting(q){
       $('mode-writing').classList.remove('hidden');$('writing-textarea').value='';$('writing-textarea').disabled=false;
       $('writing-submit-btn').classList.remove('hidden');$('writing-judge-panel').classList.add('hidden');
-      document.querySelectorAll('.rubric-cb').forEach(c=>c.checked=false);
+      const isSum = isSummaryWritingQuestion(q);
       const m=(q.hint||'').split('|')[0].match(/(\d+)\s*-\s*(\d+)/);writingRange=m?[Number(m[1]),Number(m[2])]:[15,25];
+      $('writing-textarea').placeholder = isSum
+        ? `ここに${writingRange[0]}〜${writingRange[1]}語の英文要約を入力（自分の意見は書かずに、各段落の要点をまとめよう）`
+        : 'ここに英文を入力（例：I think... / Hi Chris, ...）';
+      const rubrics = isSum
+        ? [
+            '【内容】3つの段落の主なポイント（メリット・課題など）を盛り込み、自分の意見は入れていない',
+            '【構成】元の英文の流れに沿って、つながりよく簡潔にまとめている',
+            `【語彙】元の文の丸写しを避けて言い換えを行い、語数目安（${writingRange[0]}〜${writingRange[1]}語）に収めている`,
+            '【文法】文頭の大文字・ピリオド・時制・単数複数などに大きなミスがない'
+          ]
+        : [
+            '【内容】質問（2つの質問や理由）にしっかり答えている',
+            '【構成】話のつながり（First, Second, Also等）が自然だ',
+            `【語彙】語数目安（${writingRange[0]}〜${writingRange[1]}語）を意識し、適切な単語を使えている`,
+            '【文法】文頭の大文字・ピリオド・時制などに大きなミスがない'
+          ];
+      $('writing-rubric-list').innerHTML = rubrics.map(txt =>
+        `<label class="flex items-start gap-2 bg-white p-2.5 rounded-xl border border-amber-200 cursor-pointer"><input type="checkbox" class="rubric-cb accent-emerald-600 w-4 h-4 mt-0.5 flex-shrink-0" /><span>${esc(txt)}</span></label>`
+      ).join('');
       updateWritingCount();
     }
     function updateWritingCount(){
       const txt=$('writing-textarea').value.trim(),w=txt?txt.split(/\s+/).length:0,[mn,mx]=writingRange,c=$('writing-word-counter');
-      c.className=w>=mn&&w<=mx?'text-xs font-black px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-400':'text-xs font-black px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 border border-amber-300';
-      c.textContent=w>=mn&&w<=mx?`✅ ${w} 語（目安 ${mn}〜${mx}語 OK!）`:`${w} 語（目安：${mn}〜${mx}語）`;
+      if (w >= mn && w <= mx) {
+        c.className='text-xs font-black px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-400';
+        c.textContent=`✅ ${w} 語（目安 ${mn}〜${mx}語 OK!）`;
+      } else if (w > mx) {
+        c.className='text-xs font-black px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300';
+        c.textContent=`⚠️ ${w} 語（目安 ${mn}〜${mx}語より長め）`;
+      } else {
+        c.className='text-xs font-black px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 border border-amber-300';
+        c.textContent=`${w} 語（目安：${mn}〜${mx}語）`;
+      }
       const ck=[];if(txt&&!/^[A-Z]/.test(txt))ck.push('⚠️ 書き出しは大文字にしよう');if(txt&&!/[.!?]$/.test(txt))ck.push('⚠️ 文末にピリオド(.)等を付けよう');
       $('writing-auto-checks').textContent=ck.join(' ／ ');
     }
     function openWritingSelfJudge(){
+      const q=quizSession.questions[quizSession.currentIndex];
+      const isSum=isSummaryWritingQuestion(q);
       const txt=$('writing-textarea').value.trim();
       if(/[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FAF]/.test(txt)){
         alert('日本語が混ざっています！すべて英語で書いてみよう！');
@@ -2366,13 +2397,12 @@
         return;
       }
       const sentences=txt.split(/[.!?]+/).map(s=>s.trim()).filter(s=>/[a-zA-Z]{2,}/.test(s));
-      const minSent=writingRange[0]>=15?2:1;
+      const minSent=isSum?1:(writingRange[0]>=15?2:1);
       if(sentences.length<minSent){
-        alert(`英検のライティングでは${minSent}文以上で理由や返事を書こう！（文の終わりにピリオド . を忘れずに）`);
+        alert(`英検のライティングでは${minSent}文以上で書こう！（文の終わりにピリオド . を忘れずに）`);
         return;
       }
 
-      const q=quizSession.questions[quizSession.currentIndex];
       $('writing-textarea').disabled=true;$('writing-submit-btn').classList.add('hidden');$('writing-judge-panel').classList.remove('hidden');
       $('writing-models-box').innerHTML=[q.choiceA,q.choiceB].filter(Boolean).map((m,i)=>`<div class="bg-white border border-amber-200 rounded-xl p-3 space-y-1"><div class="flex justify-between items-center"><span class="font-black text-emerald-700">模範解答 ${i+1}</span><button onclick="speakEnglish('${escJs(m)}')" class="text-[11px] bg-emerald-100 text-emerald-800 font-bold px-2 py-0.5 rounded">🔊 聞く</button></div><p class="font-bold text-slate-800">${esc(m)}</p></div>`).join('')+(q.choiceC?`<div class="text-rose-700 font-bold bg-rose-50 p-2 rounded-lg">📌 チェック：${esc(q.choiceC)}</div>`:'');
     }
@@ -2386,7 +2416,10 @@
       $('mode-interview').classList.remove('hidden');$('interview-judge-panel').classList.add('hidden');$('mic-transcript-box').classList.add('hidden');$('interview-q-revealed').classList.add('hidden');
       const isR=q.type==='面接音読';$('interview-timer-btn').classList.toggle('hidden',!isR);$('interview-reveal-q-btn').classList.toggle('hidden',isR);
       $('silent-timer-sec').textContent='20';
-      $('interview-guide-text').textContent=isR?'まず「20秒黙読」をしてから、マイクまたは声に出して最後まで読もう！':'上の「質問を聞く」で聞き取り、英語で声に出して答えてみよう！';
+      const is3Koma = /3コマ|イラスト/.test(`${q.question||''} ${q.passage||''}`);
+      $('interview-guide-text').textContent=isR
+        ?'まず「20秒黙読」をしてから、マイクまたは声に出して最後まで読もう！'
+        :(is3Koma?'上の3コマの流れを整理して、1コマ目→2コマ目→3コマ目の順に英語で話してみよう！':'上の「質問を聞く」で聞き取り、英語で声に出して答えてみよう！');
       const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
       $('mic-record-btn').classList.toggle('hidden',!SR);
       $('mic-status-msg').textContent=SR?'※マイクで発音判定ができます（声を出せない場合は5秒後から進めます）':'※音声認識非対応ブラウザのため、声に出して5秒後に「答え合わせへ」で練習しよう！';
@@ -2453,7 +2486,7 @@
 
       currentReplayAudio=rev||q.audioScript||q.choiceA||q.correctRaw||'';
 
-      if(q.passage && q.type!=='面接音読' && !q.passage.startsWith('【イラスト')){
+      if(q.passage && q.type!=='面接音読' && !q.passage.startsWith('【イラスト') && !q.passage.startsWith('【3コマ')){
         $('q-passage-speak-btn').classList.remove('hidden');
       }
 
@@ -2622,7 +2655,7 @@
       const activeSkillCount=getSkillStats(currentGrade).filter(s=>s.hasStages).length;
       ctx.fillStyle='#fffdf5';ctx.fillRect(0,0,1200,800);ctx.strokeStyle='#d97706';ctx.lineWidth=18;ctx.strokeRect(26,26,1148,748);ctx.strokeStyle='#0f172a';ctx.lineWidth=4;ctx.strokeRect(46,46,1108,708);
       ctx.fillStyle='#0f172a';ctx.font='900 32px "Noto Sans JP",sans-serif';ctx.textAlign='center';ctx.fillText('PRINT BANCHO OFFICIAL CERTIFICATE',600,120);
-      ctx.fillStyle='#b45309';ctx.font='900 62px "Noto Sans JP",sans-serif';ctx.fillText(`英検 ${currentGrade} 完全合格認定証`,600,208);
+      ctx.fillStyle='#b45309';ctx.font=currentGrade==='準2級プラス'?'900 54px "Noto Sans JP",sans-serif':'900 62px "Noto Sans JP",sans-serif';ctx.fillText(`英検 ${currentGrade} 完全合格認定証`,600,208);
       ctx.fillStyle='#1e293b';ctx.font='900 54px "Noto Sans JP",sans-serif';ctx.fillText(`${userData.nickname} 殿`,600,335);
       ctx.strokeStyle='#fbbf24';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(280,358);ctx.lineTo(920,358);ctx.stroke();
       ctx.fillStyle='#334155';ctx.font='700 26px "Noto Sans JP",sans-serif';
