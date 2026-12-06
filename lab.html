@@ -6,11 +6,15 @@
   <title>番長ラボ｜科学でわかる！最強の勉強法データベース【プリント番長】</title>
   <link rel="icon" type="image/jpeg" href="favicon.jpg" />
   <link rel="apple-touch-icon" href="favicon.jpg" />
-  <meta name="description" content="世界中の認知心理学・教育心理学・脳科学の最新研究（メタ分析・査読付き論文）に基づく、科学的に効果が実証された勉強法まとめ「番長ラボ」。記憶法・ノート術・テスト対策・集中法を中学生にもわかりやすく解説！" />
+  <link rel="canonical" href="https://sukikolearning.github.io/print-bancho/lab.html" />
+  <meta name="description" content="世界中の認知心理学・教育心理学・脳科学の最新研究（メタ分析・査読付き論文）に基づく、科学的に効果が実証された勉強法まとめ「番長ラボ」。記憶法・ノート術・テスト対策・集中法を中学生・高校生にもわかりやすく解説！" />
   <meta name="keywords" content="科学的勉強法,番長ラボ,プリント番長,想起練習,分散学習,交互学習,ノートの取り方,中学生 勉強法,集中力,テスト対策" />
   <meta property="og:title" content="番長ラボ｜科学でわかる！最強の勉強法データベース" />
   <meta property="og:description" content="経験談ではなく世界の最新研究エビデンスから厳選！小・中・高校生の成績が伸びる科学的な勉強法をわかりやすく紹介。" />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sukikolearning.github.io/print-bancho/lab.html" />
+  <meta property="og:image" content="https://sukikolearning.github.io/print-bancho/banner_lab.jpeg" />
+  <meta property="og:site_name" content="プリント番長" />
 
   <!-- GTM & GA4 -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-M9QV93TN');</script>
@@ -21,6 +25,17 @@
     gtag('js', new Date());
     gtag('config', 'G-XY68V2ZK74');
     gtag('event', 'visit_lab', { page_title: '番長ラボ' });
+  </script>
+
+  <!-- 構造化データ（WebPage / CollectionPage） -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "番長ラボ｜科学でわかる！最強の勉強法データベース",
+    "url": "https://sukikolearning.github.io/print-bancho/lab.html",
+    "description": "認知心理学・教育心理学・脳科学の査読付き論文やメタ分析に基づき、科学的根拠のある勉強法を6カテゴリ・36研究に整理した無料学習データベース。"
+  }
   </script>
 
   <script src="https://cdn.tailwindcss.com"></script>
@@ -75,7 +90,10 @@
           <i class="fa-solid fa-flask"></i>
         </div>
         <div>
-          <span class="text-base sm:text-xl font-black tracking-tight text-white group-hover:text-cyan-300 transition block leading-tight">番長ラボ</span>
+          <div class="flex items-center gap-2">
+            <span class="text-base sm:text-xl font-black tracking-tight text-white group-hover:text-cyan-300 transition leading-tight whitespace-nowrap">番長ラボ</span>
+            <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs px-2 py-0.5 rounded-md shadow-sm whitespace-nowrap">Ver.1.1</span>
+          </div>
           <span class="text-[10px] sm:text-xs text-cyan-200 font-bold block">科学でわかる！最強の勉強法研究室</span>
         </div>
       </button>
@@ -104,15 +122,15 @@
 
   <main class="flex-grow max-w-5xl w-full mx-auto px-3 sm:px-6 py-5 sm:py-7 space-y-6">
 
-    <!-- ローディング -->
-    <section id="loading-view" class="bg-white rounded-3xl border border-slate-200 shadow-sm p-10 text-center space-y-3">
+    <!-- ローディング（スニペット除外） -->
+    <section id="loading-view" data-nosnippet class="bg-white rounded-3xl border border-slate-200 shadow-sm p-10 text-center space-y-3">
       <i class="fa-solid fa-spinner fa-spin text-4xl text-blue-600 block"></i>
       <p class="font-black text-slate-800 text-base">番長ラボの研究データを読み込んでいます...</p>
       <p class="text-xs text-slate-400">最新の学習科学データベースを同期中</p>
     </section>
 
-    <!-- エラー表示 -->
-    <section id="error-view" class="hidden bg-rose-50 border-2 border-rose-200 rounded-3xl p-8 text-center space-y-3">
+    <!-- エラー表示（スニペット除外） -->
+    <section id="error-view" data-nosnippet class="hidden bg-rose-50 border-2 border-rose-200 rounded-3xl p-8 text-center space-y-3">
       <i class="fa-solid fa-triangle-exclamation text-3xl text-rose-500 block"></i>
       <h2 class="font-black text-rose-900 text-lg">データを読み込めませんでした</h2>
       <p id="error-msg" class="text-xs sm:text-sm text-rose-700"></p>
@@ -149,7 +167,7 @@
             <span class="bg-blue-600 text-white w-6 h-6 rounded-full inline-flex items-center justify-center text-xs">1</span>
             <span>知りたいテーマを選ぶ（6カテゴリ）</span>
           </h2>
-          <span id="total-articles-badge" class="text-xs font-black text-blue-700 bg-blue-50 border border-blue-200 px-2.5 py-1 rounded-full">全 0 研究</span>
+          <span id="total-articles-badge" data-nosnippet class="text-xs font-black text-blue-700 bg-blue-50 border border-blue-200 px-2.5 py-1 rounded-full">研究データベース</span>
         </div>
 
         <div id="category-grid" class="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4"></div>
@@ -213,7 +231,7 @@
             <h2 id="list-cat-title" class="text-base sm:text-xl font-black text-slate-900">記憶・暗記</h2>
           </div>
         </div>
-        <span id="list-count-badge" class="text-xs font-black text-slate-600 bg-slate-100 px-3 py-1 rounded-full">0件</span>
+        <span id="list-count-badge" data-nosnippet class="text-xs font-black text-slate-600 bg-slate-100 px-3 py-1 rounded-full">一覧</span>
       </div>
 
       <!-- サブ絞り込みバー -->
@@ -374,6 +392,28 @@
       </div>
 
     </section>
+
+    <!-- SEO向け 常時表示の静的解説・研究テーマガイド -->
+    <aside class="bg-white/95 rounded-3xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-4">
+      <div class="text-center space-y-1">
+        <h2 class="text-base sm:text-lg font-black text-slate-900">番長ラボとは｜科学的に効果が実証された勉強法データベース</h2>
+        <p class="text-xs text-slate-500">世界中の認知心理学・教育心理学・脳科学の査読付き論文やメタ分析に基づき、中学生・高校生・小学生が今日から実践できる勉強法をわかりやすく解説しています。</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs text-slate-600 leading-relaxed">
+        <div class="bg-slate-50 rounded-2xl border border-slate-200 p-3.5">
+          <h3 class="font-black text-slate-900 mb-1">🧠 記憶・暗記（想起練習・分散学習）</h3>
+          <p>「何度も読み返す」よりも「思い出すテスト（アクティブリコール）」と「間隔をあけて復習（忘却曲線対策）」が長期記憶に効く理由を解説します。</p>
+        </div>
+        <div class="bg-slate-50 rounded-2xl border border-slate-200 p-3.5">
+          <h3 class="font-black text-slate-900 mb-1">💡 理解・思考／📝 学習技法・ノート術</h3>
+          <p>交互学習（混ぜ解き）や自己説明法、コーネル式ノート、蛍光ペンの注意点など、定期テストや高校受験の本番で使える実戦テクニックを収録。</p>
+        </div>
+        <div class="bg-slate-50 rounded-2xl border border-slate-200 p-3.5 sm:col-span-2 lg:col-span-1">
+          <h3 class="font-black text-slate-900 mb-1">🔥 集中・習慣／🌙 睡眠と健康</h3>
+          <p>スマホとの付き合い方や実行意図（If-Thenプランニング）、記憶を定着させる睡眠時間・運動習慣など、脳のコンディションづくりも学べます。</p>
+        </div>
+      </div>
+    </aside>
 
   </main>
 
@@ -647,9 +687,10 @@
           goHome();
         }
       } catch (err) {
+        console.error('番長ラボ読み込みエラー:', err);
         $id('loading-view').classList.add('hidden');
         $id('error-view').classList.remove('hidden');
-        $id('error-msg').textContent = err.message;
+        $id('error-msg').textContent = '通信環境またはサーバーの応答によりデータを取得できませんでした。時間をおいて再読み込みしてください。';
       }
     }
 
