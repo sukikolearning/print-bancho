@@ -13,6 +13,7 @@
   <meta property="og:description" content="定期テストや模試の偏差値を入力するだけで、中1〜中3の成長グラフと志望校までの距離が一目でわかる！完全無料・ログイン不要。" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://sukikolearning.github.io/print-bancho/karte.html" />
+  <meta property="og:image" content="https://sukikolearning.github.io/print-bancho/banner_karte.jpeg" />
   <meta property="og:site_name" content="プリント番長" />
 
   <!-- GTM & GA4 -->
@@ -41,6 +42,7 @@
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
@@ -52,6 +54,16 @@
     const EIKEN_QUEST_URL = 'https://sukikolearning.github.io/print-bancho/eiken.html';
     const LAB_URL         = 'https://sukikolearning.github.io/print-bancho/lab.html';
     const HENSACHI_URL    = 'https://sukikolearning.github.io/print-bancho/hensachi.html';
+    const KARTE_URL       = 'https://sukikolearning.github.io/print-bancho/karte.html';
+
+    const BANNER_CANDIDATES = [
+      'https://sukikolearning.github.io/print-bancho/banner_karte.jpeg',
+      'https://sukikolearning.github.io/print-bancho/banner_karte.jpg',
+      'https://sukikolearning.github.io/print-bancho/banner_karte.png',
+      'banner_karte.jpeg',
+      'banner_karte.jpg',
+      'banner_karte.png'
+    ];
 
     const CHAR_IMG_NORMAL = 'https://drive.google.com/file/d/12e93yD6cXHQD6K_vnV5uenGF2eAnszU5/view?usp=drive_link';
     const CHAR_IMG_HAPPY  = 'https://drive.google.com/file/d/1Z9N0QfPzCWQ4aMkiIafPK5Q6LiQmqeRO/view?usp=drive_link';
@@ -71,6 +83,7 @@
       body { background: #ffffff !important; background-image: none !important; }
       .no-print { display: none !important; }
       .print-break-inside { break-inside: avoid; }
+      #chart-canvas-wrap { height: 260px !important; width: 100% !important; }
     }
   </style>
 </head>
@@ -87,7 +100,7 @@
         <div>
           <div class="flex items-center gap-2">
             <span class="text-base sm:text-xl font-black tracking-tight text-white leading-tight whitespace-nowrap">成長カルテ</span>
-            <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs px-2 py-0.5 rounded-md shadow-sm whitespace-nowrap">Ver.1.0</span>
+            <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs px-2 py-0.5 rounded-md shadow-sm whitespace-nowrap">Ver.1.1</span>
           </div>
           <span class="text-[10px] sm:text-xs text-emerald-200 font-bold block">自分だけの偏差値日記＆志望校グラフ</span>
         </div>
@@ -108,10 +121,36 @@
     </div>
   </header>
 
+  <!-- トップバナー画像エリア（他ページ統一デザイン） -->
+  <section id="top-banner-wrapper" class="no-print hidden w-full bg-gradient-to-r from-sky-100 via-blue-50 to-emerald-50 border-b-4 border-emerald-400 shadow-sm">
+    <div class="max-w-5xl mx-auto overflow-hidden">
+      <img id="top-banner-img" src="" alt="成長カルテ｜テスト・模試の偏差値＆目標校ナビ 中1〜中3 偏差値成長日記" referrerpolicy="no-referrer" class="w-full h-auto block object-contain select-none" />
+    </div>
+  </section>
+
   <main class="flex-grow max-w-5xl w-full mx-auto px-3 sm:px-6 py-5 sm:py-7 space-y-6">
 
+    <!-- 印刷専用ヘッダー＆QRコード（画面非表示・印刷時のみ表示） -->
+    <section class="hidden print:flex items-center justify-between gap-4 border-b-2 border-slate-800 pb-3 mb-2">
+      <div class="space-y-1">
+        <div class="flex items-center gap-2">
+          <span class="bg-slate-900 text-white text-xs font-black px-2 py-0.5 rounded">プリント番長</span>
+          <h2 class="text-xl font-black text-slate-950">成長カルテ（個人用 偏差値記録シート）</h2>
+        </div>
+        <p id="print-date-label" class="text-xs font-bold text-slate-600"></p>
+        <p class="text-[11px] text-slate-500">次回テストの入力・最新グラフの更新は右のQRコードからすぐ開けます。</p>
+      </div>
+      <div class="flex items-center gap-2.5 border border-slate-300 rounded-xl p-2 bg-white flex-shrink-0">
+        <img id="print-qr-img" src="" alt="成長カルテ QRコード" class="w-20 h-20 block" />
+        <div class="text-[10px] leading-snug text-slate-700 font-bold max-w-[115px]">
+          <span class="block text-indigo-900 font-black mb-0.5">📱 スマホでカルテを開く</span>
+          <span>模試や定期テストのたびに入力して成長を記録しよう！</span>
+        </div>
+      </div>
+    </section>
+
     <!-- ヒーロー＆プライバシー説明 -->
-    <section class="bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white rounded-3xl p-5 sm:p-6 shadow-lg border-2 border-emerald-400/50 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <section class="no-print bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white rounded-3xl p-5 sm:p-6 shadow-lg border-2 border-emerald-400/50 flex flex-col sm:flex-row items-center justify-between gap-4">
       <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
         <div id="hero-char-box" class="w-20 h-20 bg-white rounded-2xl p-1.5 border-2 border-emerald-300 flex-shrink-0 flex items-center justify-center overflow-hidden shadow-inner"></div>
         <div class="space-y-1">
@@ -127,14 +166,14 @@
         </div>
       </div>
 
-      <div class="no-print flex flex-wrap justify-center gap-2 flex-shrink-0">
+      <div class="flex flex-wrap justify-center gap-2 flex-shrink-0">
         <button type="button" onclick="openBackupModal()" class="bg-white/15 hover:bg-white/25 border border-white/30 text-white text-xs font-black px-3.5 py-2 rounded-xl transition flex items-center gap-1.5">
           <i class="fa-solid fa-shield-halved text-amber-300"></i>
           <span>バックアップ / 復元</span>
         </button>
-        <button type="button" onclick="window.print()" class="bg-emerald-400 hover:bg-emerald-300 text-slate-950 text-xs font-black px-3.5 py-2 rounded-xl transition flex items-center gap-1.5 shadow">
+        <button type="button" onclick="triggerPrint()" title="QRコード付きのA4カルテとして印刷します" class="bg-emerald-400 hover:bg-emerald-300 text-slate-950 text-xs font-black px-3.5 py-2 rounded-xl transition flex items-center gap-1.5 shadow">
           <i class="fa-solid fa-print"></i>
-          <span>印刷する</span>
+          <span>QR付きで印刷</span>
         </button>
       </div>
     </section>
@@ -155,7 +194,7 @@
           </a>
         </div>
 
-        <p class="text-[11px] text-slate-500 leading-relaxed">
+        <p class="no-print text-[11px] text-slate-500 leading-relaxed">
           ※ 新設校やコース・学科ごとの目標値もそのまま設定できるよう自由入力になっています。上の「偏差値マップ」を参考にしてみてください。
         </p>
 
@@ -260,7 +299,7 @@
       <form id="record-form" onsubmit="saveRecord(event)" class="space-y-4">
         <input type="hidden" id="rec-id" value="" />
 
-        <!-- 学年・テスト区分・受験日・テスト名 -->
+        <!-- 学年・受験日・テスト名 -->
         <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
           <div class="sm:col-span-3">
             <label class="block text-xs font-black text-slate-700 mb-1">学年 <span class="text-rose-500">*</span></label>
@@ -480,6 +519,96 @@
       return String(str || '').replace(/[&<>'"]/g, tag => ({
         '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;'
       }[tag] || tag));
+    }
+
+    function setupTopBanner() {
+      const wrapper = $id('top-banner-wrapper');
+      const img = $id('top-banner-img');
+      if (!wrapper || !img || !Array.isArray(BANNER_CANDIDATES) || BANNER_CANDIDATES.length === 0) return;
+      let idx = 0;
+      img.onload = () => {
+        wrapper.classList.remove('hidden');
+      };
+      img.onerror = () => {
+        idx++;
+        if (idx < BANNER_CANDIDATES.length) {
+          img.src = BANNER_CANDIDATES[idx];
+        } else {
+          wrapper.classList.add('hidden');
+        }
+      };
+      img.src = BANNER_CANDIDATES[0];
+    }
+
+    function renderPrintQrCode() {
+      const imgEl = $id('print-qr-img');
+      if (!imgEl || typeof qrcode !== 'function') return;
+      try {
+        const qr = qrcode(0, 'H');
+        qr.addData(KARTE_URL);
+        qr.make();
+        const count = qr.getModuleCount();
+        const size = 240;
+        const margin = 12;
+        const cell = (size - margin * 2) / count;
+        const canvas = document.createElement('canvas');
+        canvas.width = size;
+        canvas.height = size;
+        const ctx = canvas.getContext('2d');
+
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(0, 0, size, size);
+
+        ctx.fillStyle = '#1e1b4b';
+        for (let r = 0; r < count; r++) {
+          for (let c = 0; c < count; c++) {
+            if (qr.isDark(r, c)) {
+              ctx.fillRect(
+                Math.floor(margin + c * cell),
+                Math.floor(margin + r * cell),
+                Math.ceil(cell),
+                Math.ceil(cell)
+              );
+            }
+          }
+        }
+
+        const updateImg = () => {
+          try { imgEl.src = canvas.toDataURL('image/png'); } catch (e) {}
+        };
+        updateImg();
+
+        const icon = new Image();
+        icon.crossOrigin = 'anonymous';
+        icon.onload = () => {
+          try {
+            const boxSize = Math.round(size * 0.24);
+            const x = Math.round((size - boxSize) / 2);
+            const y = Math.round((size - boxSize) / 2);
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(x - 3, y - 3, boxSize + 6, boxSize + 6);
+            ctx.drawImage(icon, x, y, boxSize, boxSize);
+            updateImg();
+          } catch (e) {}
+        };
+        icon.src = 'favicon.jpg';
+      } catch (e) {}
+    }
+
+    function updatePrintDateLabel() {
+      const el = $id('print-date-label');
+      if (!el) return;
+      const now = new Date();
+      el.textContent = `印刷日：${now.getFullYear()}年${now.getMonth() + 1}月${now.getDate()}日`;
+    }
+
+    function triggerPrint() {
+      updatePrintDateLabel();
+      renderPrintQrCode();
+      if (chartInstance) {
+        try { chartInstance.resize(); } catch (e) {}
+      }
+      setTimeout(() => window.print(), 120);
     }
 
     function getDriveImageCandidates(rawUrl) {
@@ -807,7 +936,6 @@
         `;
       }
 
-      // 一番伸ばしやすい・弱い主要5教科を検出
       let weakest = null;
       SUBJECT_DEFS.filter(s => s.isMain).forEach(s => {
         const v = latest.scores?.[s.key];
@@ -1106,11 +1234,22 @@
       updateControlButtons();
       renderChart();
       renderHistory();
+      updatePrintDateLabel();
     }
+
+    window.addEventListener('beforeprint', () => {
+      updatePrintDateLabel();
+      renderPrintQrCode();
+      if (chartInstance) {
+        try { chartInstance.resize(); } catch (e) {}
+      }
+    });
 
     window.addEventListener('DOMContentLoaded', () => {
       setupLinks();
+      setupTopBanner();
       setCharImg('hero-char-box', CHAR_IMG_HAPPY, '📈');
+      renderPrintQrCode();
       loadState();
       resetForm();
       renderAll();
