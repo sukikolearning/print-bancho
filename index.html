@@ -7,7 +7,7 @@
     <link rel="icon" type="image/jpeg" href="favicon.jpg">
     <link rel="apple-touch-icon" href="favicon.jpg">
     <link rel="canonical" href="https://sukikolearning.github.io/print-bancho/">
-    <meta name="description" content="塾いらずの無料学習プリントサイト「プリント番長」。中学生・高校生の英語・数学・国語・理科・社会の教科書解説PDFと基礎・標準・応用レベル別練習問題（別冊解答付き）を無料ダウンロード！定期テスト対策・高校受験に役立つ4択道場や英検クエスト（4級・3級・準2級）、科学的勉強法「番長ラボ」、全国高校偏差値マップも掲載。">
+    <meta name="description" content="塾いらずの無料学習プリントサイト「プリント番長」。中学生・高校生の英語・数学・国語・理科・社会の教科書解説PDFと基礎・標準・応用レベル別練習問題（別冊解答付き）を無料ダウンロード！定期テスト対策・高校受験に役立つ4択道場や英検クエスト（4級・3級・準2級・準2級プラス）、科学的勉強法「番長ラボ」、全国高校偏差値マップも掲載。">
     <meta name="keywords" content="プリント番長,無料学習プリント,中学生 練習問題 無料,定期テスト 対策 プリント,高校受験 対策,英検対策 無料,4択道場,番長ラボ,高校 偏差値 一覧">
     <meta property="og:title" content="プリント番長｜塾いらずの無料学習プリント・定期テスト＆高校受験・英検対策">
     <meta property="og:description" content="教科書PDF＋基礎・標準・応用レベルの無料問題＆別冊解答プリントをダウンロード。4択道場クイズ、英検クエスト、科学的勉強法「番長ラボ」、高校偏差値マップで自宅学習を徹底応援！">
@@ -89,7 +89,7 @@
                 <div>
                     <div class="flex items-center gap-2">
                         <span id="site-title-header" class="text-xl sm:text-2xl font-black tracking-tight text-indigo-900 leading-tight whitespace-nowrap">プリント番長</span>
-                        <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs px-2 py-0.5 rounded-md shadow-sm whitespace-nowrap">Ver.4.3</span>
+                        <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs px-2 py-0.5 rounded-md shadow-sm whitespace-nowrap">Ver.4.4</span>
                     </div>
                     <span class="text-xs text-indigo-600 font-bold whitespace-nowrap block">おうちで学べる、みんなの無料学習プリント</span>
                 </div>
@@ -127,7 +127,7 @@
             </div>
         </section>
 
-        <!-- 上部 H1 キャッチ ＋ クイックショートカット（5大コンテンツ） -->
+        <!-- 上部 H1 キャッチ ＋ クイックショートカット（5大コンテンツ）＋ 今日の勉強トリビア -->
         <section class="bg-white border-b border-slate-200 py-6 px-4 sm:px-6">
             <div class="max-w-5xl mx-auto space-y-5">
                 <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-5 text-center sm:text-left">
@@ -168,7 +168,7 @@
                                 ⚔️
                             </div>
                             <div class="min-w-0">
-                                <span class="text-[10px] font-black text-amber-300 block leading-tight truncate">4級〜準2級 1,520問</span>
+                                <span class="text-[10px] font-black text-amber-300 block leading-tight truncate">4級〜準2級+ 2,070問</span>
                                 <span class="text-xs sm:text-sm font-black text-white truncate block">英検クエスト</span>
                             </div>
                         </div>
@@ -213,6 +213,28 @@
                         </div>
                         <i class="fa-solid fa-arrow-right text-[11px] text-white/90 flex-shrink-0 ml-1"></i>
                     </a>
+                </div>
+
+                <!-- 今日の勉強トリビア（番長ラボ連動・1行表示） -->
+                <div id="daily-trivia-bar" class="bg-gradient-to-r from-cyan-50 via-blue-50 to-indigo-50 border border-cyan-200/90 rounded-2xl px-3.5 py-2.5 flex items-center justify-between gap-2.5 shadow-sm">
+                    <a id="daily-trivia-link" href="#" onclick="trackTriviaClick()" class="flex items-center gap-2.5 min-w-0 flex-1 group">
+                        <span class="bg-slate-900 text-cyan-300 text-[10px] sm:text-xs font-black px-2.5 py-1 rounded-lg flex-shrink-0 flex items-center gap-1 shadow-sm">
+                            <span>🧪</span>
+                            <span>今日の勉強トリビア</span>
+                        </span>
+                        <span id="daily-trivia-text" class="text-xs sm:text-sm font-bold text-slate-800 group-hover:text-blue-700 transition truncate">
+                            教科書を閉じて思い出す方が記憶に定着する！｜何度も読み返すより思い出す練習が効果的です
+                        </span>
+                    </a>
+                    <div class="flex items-center gap-1.5 flex-shrink-0">
+                        <button type="button" onclick="pickNextTrivia()" title="別の科学勉強トリビアを見る" aria-label="別の科学勉強トリビアを見る" class="w-7 h-7 rounded-lg bg-white hover:bg-cyan-100 border border-cyan-200 text-cyan-700 flex items-center justify-center text-xs transition shadow-sm">
+                            <i class="fa-solid fa-shuffle"></i>
+                        </button>
+                        <a id="daily-trivia-more" href="#" onclick="trackTriviaClick()" class="hidden sm:inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white text-[11px] font-black px-2.5 py-1 rounded-lg transition whitespace-nowrap shadow-sm">
+                            <span>根拠を読む</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -317,10 +339,10 @@
                     </div>
                     <div>
                         <div class="flex items-center space-x-2 mb-0.5">
-                            <span class="bg-amber-400 text-slate-950 text-[10px] font-black px-2 py-0.5 rounded-full">完全無料・4級/3級/準2級</span>
-                            <span class="text-xs text-amber-200 font-bold hidden sm:inline">ネイティブ音声・新形式ライティング・二次面接＆スピーキング</span>
+                            <span class="bg-amber-400 text-slate-950 text-[10px] font-black px-2 py-0.5 rounded-full">完全無料・4級〜準2級+</span>
+                            <span class="text-xs text-amber-200 font-bold hidden sm:inline">ネイティブ音声・新形式ライティング（要約対応）・二次面接＆スピーキング</span>
                         </div>
-                        <span class="text-base sm:text-xl font-black tracking-tight text-white block">英検クエスト｜4級・3級・準2級（1,520問）完全攻略RPGへ！</span>
+                        <span class="text-base sm:text-xl font-black tracking-tight text-white block">英検クエスト｜4級〜準2級プラス（2,070問）完全攻略RPGへ！</span>
                     </div>
                 </div>
                 <div class="hidden sm:flex items-center space-x-1.5 bg-amber-400 text-slate-950 hover:bg-amber-300 px-4 py-2 rounded-xl text-xs font-black transition flex-shrink-0 ml-4 shadow">
@@ -524,7 +546,7 @@
                             <i class="fa-solid fa-bolt text-amber-500 mr-2"></i> 4択道場・英検クエスト・番長ラボ・偏差値マップ
                         </h3>
                         <p>
-                            スキマ時間には主要5教科4,200問の「4択道場」や、英検4級・3級・準2級（計1,520問）対応の合格RPG「英検クエスト」、最新研究に基づく勉強法データベース「番長ラボ」が完全無料で利用可能。さらに全国47都道府県の公立・私立高校の偏差値一覧マップで志望校設定も行えます。
+                            スキマ時間には主要5教科4,200問の「4択道場」や、英検4級・3級・準2級・準2級プラス（計2,070問）対応の合格RPG「英検クエスト」、最新研究に基づく勉強法データベース「番長ラボ」が完全無料で利用可能。さらに全国47都道府県の公立・私立高校の偏差値一覧マップで志望校設定も行えます。
                         </p>
                     </div>
                 </div>
@@ -650,6 +672,89 @@
         let availableSubjects = [];
         let currentGrade = '';
         let currentSubject = '';
+
+        // 番長ラボ 日替わりトリビア用データ
+        let labTriviaList = [
+            {
+                id: 'LAB-001',
+                title: '教科書を閉じて思い出す方が記憶に定着する！',
+                summary: '何度も読み返すより思い出す練習（想起練習）が効果的です'
+            }
+        ];
+        let currentTriviaIdx = 0;
+
+        function getTodayTriviaIndex(len) {
+            if (len <= 1) return 0;
+            const now = new Date();
+            const jst = new Date(now.getTime() + 9 * 60 * 60 * 1000);
+            const seed = jst.getUTCFullYear() * 372 + (jst.getUTCMonth() + 1) * 31 + jst.getUTCDate();
+            return (seed * 17 + 5) % len;
+        }
+
+        function renderTriviaBar(idx) {
+            if (!labTriviaList || labTriviaList.length === 0) return;
+            currentTriviaIdx = ((idx % labTriviaList.length) + labTriviaList.length) % labTriviaList.length;
+            const item = labTriviaList[currentTriviaIdx];
+            const targetUrl = `${LAB_URL}?id=${encodeURIComponent(item.id)}`;
+            const linkEl = document.getElementById('daily-trivia-link');
+            const moreEl = document.getElementById('daily-trivia-more');
+            const textEl = document.getElementById('daily-trivia-text');
+            if (linkEl) linkEl.href = targetUrl;
+            if (moreEl) moreEl.href = targetUrl;
+            if (textEl) {
+                const line = item.summary ? `${item.title}｜${item.summary}` : item.title;
+                textEl.textContent = line;
+                textEl.title = line;
+            }
+        }
+
+        function pickNextTrivia() {
+            if (!labTriviaList || labTriviaList.length <= 1) return;
+            let nextIdx = Math.floor(Math.random() * labTriviaList.length);
+            if (nextIdx === currentTriviaIdx) {
+                nextIdx = (currentTriviaIdx + 1) % labTriviaList.length;
+            }
+            renderTriviaBar(nextIdx);
+        }
+
+        function trackTriviaClick() {
+            try {
+                if (typeof gtag !== 'function') return;
+                const item = labTriviaList[currentTriviaIdx];
+                gtag('event', 'trivia_click', {
+                    article_id: item ? item.id : '',
+                    article_title: item ? item.title.slice(0, 80) : ''
+                });
+            } catch (e) {}
+        }
+
+        async function fetchLabTrivia() {
+            renderTriviaBar(0);
+            try {
+                const url = `https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID}/gviz/tq?tqx=out:json&headers=1&sheet=${encodeURIComponent('番長ラボ')}`;
+                const res = await fetch(url);
+                if (!res.ok) return;
+                const text = await res.text();
+                if (text.includes('status":"error"')) return;
+                const json = JSON.parse(text.substring(47).slice(0, -2));
+                const rows = json.table ? json.table.rows : [];
+                const loaded = [];
+                rows.forEach(r => {
+                    const c = r.c || [];
+                    const id = c[0] && c[0].v != null ? String(c[0].v).trim() : '';
+                    const title = c[5] && c[5].v != null ? String(c[5].v).trim() : '';
+                    const summary = c[6] && c[6].v != null ? String(c[6].v).trim() : '';
+                    const status = c[16] && c[16].v != null ? String(c[16].v).trim() : '';
+                    if (!id || id === '記事ID' || !title) return;
+                    if (status && status !== '公開') return;
+                    loaded.push({ id, title, summary });
+                });
+                if (loaded.length > 0) {
+                    labTriviaList = loaded;
+                    renderTriviaBar(getTodayTriviaIndex(labTriviaList.length));
+                }
+            } catch (e) {}
+        }
 
         function escapeAttr(str) {
             return String(str || '')
@@ -863,6 +968,7 @@
             setupTopBanner();
             setupCharacterImages();
             setupExternalLinks();
+            fetchLabTrivia();
 
             try {
                 allFaqs = [];
