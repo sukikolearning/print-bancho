@@ -7,10 +7,10 @@
     <link rel="icon" type="image/jpeg" href="favicon.jpg">
     <link rel="apple-touch-icon" href="favicon.jpg">
     <link rel="canonical" href="https://sukikolearning.github.io/print-bancho/">
-    <meta name="description" content="塾いらずの無料学習プリントサイト「プリント番長」。中学生・高校生の英語・数学・国語・理科・社会の教科書解説PDFと基礎・標準・応用レベル別練習問題（別冊解答付き）を無料ダウンロード！定期テスト対策・高校受験に役立つ4択道場や英検クエスト（4級・3級・準2級・準2級プラス）、科学的勉強法「番長ラボ」、全国高校偏差値マップも掲載。">
-    <meta name="keywords" content="プリント番長,無料学習プリント,中学生 練習問題 無料,定期テスト 対策 プリント,高校受験 対策,英検対策 無料,4択道場,番長ラボ,高校 偏差値 一覧">
-    <meta property="og:title" content="プリント番長｜塾いらずの無料学習プリント・定期テスト＆高校受験・英検対策">
-    <meta property="og:description" content="教科書PDF＋基礎・標準・応用レベルの無料問題＆別冊解答プリントをダウンロード。4択道場クイズ、英検クエスト、科学的勉強法「番長ラボ」、高校偏差値マップで自宅学習を徹底応援！">
+    <meta name="description" content="塾いらずの無料学習プリントサイト「プリント番長」。小・中・高校生の英語・数学・国語・理科・社会の教科書解説PDFと練習問題（別冊解答付き）を無料ダウンロード！4択道場、英検クエスト（4級〜準2級プラス）、科学的勉強法「番長ラボ」、全国高校偏差値マップ、偏差値推移グラフ「成長カルテ」も公開中。">
+    <meta name="keywords" content="プリント番長,無料学習プリント,中学生 練習問題 無料,定期テスト 対策 プリント,高校受験 対策,英検対策 無料,4択道場,番長ラボ,高校 偏差値 一覧,成長カルテ">
+    <meta property="og:title" content="プリント番長｜塾いらずの無料学習プリント・定期テスト＆受験・英検対策">
+    <meta property="og:description" content="教科書PDF＋レベル別無料問題＆別冊解答をダウンロード。4択道場、英検クエスト、番長ラボ、高校偏差値マップ、成長カルテで自宅学習を徹底応援！">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://sukikolearning.github.io/print-bancho/">
     <meta property="og:site_name" content="プリント番長">
@@ -33,7 +33,7 @@
       "name": "プリント番長",
       "alternateName": "塾いらずの無料学習プリント プリント番長",
       "url": "https://sukikolearning.github.io/print-bancho/",
-      "description": "おうちで学べる無料学習プリントサイト。教科書解説PDF、練習問題と別冊解答、4択道場クイズ、英検クエスト、科学的勉強法「番長ラボ」、全国高校偏差値マップを提供。"
+      "description": "おうちで学べる無料学習プリントサイト。教科書解説PDF、練習問題と別冊解答、4択道場クイズ、英検クエスト、科学的勉強法「番長ラボ」、全国高校偏差値マップ、成長カルテを提供。"
     }
     </script>
 
@@ -49,6 +49,7 @@
         const QUIZ_DOJO_URL      = 'https://sukikolearning.github.io/print-bancho/dojo.html';
         const EIKEN_QUEST_URL    = 'https://sukikolearning.github.io/print-bancho/eiken.html';
         const LAB_URL            = 'https://sukikolearning.github.io/print-bancho/lab.html';
+        const KARTE_URL          = 'https://sukikolearning.github.io/print-bancho/karte.html';
 
         // ③ リクエスト送信用URL（固定）
         const REQUEST_API_URL = 'https://script.google.com/macros/s/AKfycbxYHA0V3rguPS-y-rEkhv-ZvDKytg8DK2iVnoj2Bslz_r2NG0_2WFcq87dcCtEyRUNwkg/exec';
@@ -89,14 +90,14 @@
                 <div>
                     <div class="flex items-center gap-2">
                         <span id="site-title-header" class="text-xl sm:text-2xl font-black tracking-tight text-indigo-900 leading-tight whitespace-nowrap">プリント番長</span>
-                        <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs px-2 py-0.5 rounded-md shadow-sm whitespace-nowrap">Ver.4.4</span>
+                        <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs px-2 py-0.5 rounded-md shadow-sm whitespace-nowrap">Ver.4.5</span>
                     </div>
                     <span class="text-xs text-indigo-600 font-bold whitespace-nowrap block">おうちで学べる、みんなの無料学習プリント</span>
                 </div>
             </div>
             
             <!-- ナビゲーションメニュー -->
-            <nav class="hidden md:flex items-center space-x-3 lg:space-x-4 text-xs lg:text-[13px] font-bold text-slate-600">
+            <nav class="hidden lg:flex items-center space-x-2 xl:space-x-3 text-xs font-bold text-slate-600">
                 <a href="#prints" class="hover:text-indigo-600 transition whitespace-nowrap">無料プリント</a>
                 <a id="nav-eiken-link" href="#" class="hover:text-indigo-600 transition whitespace-nowrap flex items-center space-x-1 text-indigo-900 bg-amber-100/80 px-2 py-1 rounded-lg border border-amber-300">
                     <span>⚔️</span>
@@ -109,10 +110,13 @@
                 <a id="nav-lab-link" href="#" class="hover:text-blue-700 transition whitespace-nowrap flex items-center space-x-1 text-blue-900 bg-cyan-50 px-2 py-1 rounded-lg border border-cyan-300">
                     <span>🧪</span>
                     <span>番長ラボ</span>
-                    <span class="bg-blue-600 text-white text-[9px] px-1.5 py-0.5 rounded-full font-black">NEW</span>
+                </a>
+                <a id="nav-karte-link" href="#" class="hover:text-emerald-700 transition whitespace-nowrap flex items-center space-x-1 text-emerald-950 bg-emerald-50 px-2 py-1 rounded-lg border border-emerald-300">
+                    <span>📈</span>
+                    <span>成長カルテ</span>
+                    <span class="bg-emerald-600 text-white text-[9px] px-1.5 py-0.5 rounded-full font-black">NEW</span>
                 </a>
                 <a id="nav-hennsachi-link" href="#" class="hover:text-indigo-600 transition whitespace-nowrap">偏差値マップ</a>
-                <a href="#how-it-works" class="hover:text-indigo-600 transition whitespace-nowrap">学び方</a>
                 <a href="#faq" class="hover:text-indigo-600 transition whitespace-nowrap">FAQ</a>
                 <a href="#request-section" class="hover:text-indigo-600 transition whitespace-nowrap">リクエスト</a>
             </nav>
@@ -127,9 +131,9 @@
             </div>
         </section>
 
-        <!-- 上部 H1 キャッチ ＋ クイックショートカット（5大コンテンツ）＋ 今日の勉強トリビア -->
+        <!-- 上部 H1 キャッチ ＋ クイックショートカット（6大コンテンツ）＋ 今日の勉強トリビア -->
         <section class="bg-white border-b border-slate-200 py-6 px-4 sm:px-6">
-            <div class="max-w-5xl mx-auto space-y-5">
+            <div class="max-w-6xl mx-auto space-y-5">
                 <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-5 text-center sm:text-left">
                     <div id="char-normal-wrap" class="hidden flex-shrink-0 w-20 h-20 sm:w-24 sm:h-24 bg-indigo-50/70 border-2 border-indigo-100 rounded-2xl p-1 shadow-sm flex items-center justify-center">
                         <img id="char-normal-img" src="" referrerpolicy="no-referrer" alt="プリント番長 公式キャラクター 案内ポーズ" class="w-full h-full object-contain" onerror="handleImgFallback(this, 'hide-wrap')">
@@ -139,19 +143,19 @@
                             👋 ようこそ！おうちで楽しくステップアップ
                         </span>
                         <h1 class="text-lg sm:text-2xl font-black text-slate-900 leading-snug">
-                            定期テスト・高校受験・英検に！<span class="text-indigo-600">塾いらずの無料学習プリント</span>「プリント番長」
+                            定期テスト・中学/高校受験・英検に！<span class="text-indigo-600">塾いらずの無料学習プリント</span>「プリント番長」
                         </h1>
                         <p class="text-xs sm:text-sm text-slate-500 mt-1 leading-relaxed">
-                            教科書解説PDFと練習問題、英検合格RPG、スマホ4択クイズ、科学的勉強法「番長ラボ」、全国高校偏差値マップを完全無料公開中！
+                            教科書解説PDFと練習問題、英検RPG、スマホ4択クイズ、科学的勉強法「番長ラボ」、全国高校偏差値マップ、偏差値記録「成長カルテ」を完全無料公開中！
                         </p>
                     </div>
                 </div>
 
-                <!-- 5大コンテンツ クイックショートカット -->
-                <div class="grid grid-cols-2 lg:grid-cols-5 gap-2.5">
-                    <a href="#prints" class="col-span-2 lg:col-span-1 group bg-slate-50 hover:bg-indigo-50 border-2 border-slate-200 hover:border-indigo-400 rounded-2xl px-3.5 py-3 flex items-center justify-between transition shadow-sm">
-                        <div class="flex items-center space-x-2.5 min-w-0">
-                            <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center text-sm flex-shrink-0 shadow-sm">
+                <!-- 6大コンテンツ クイックショートカット -->
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2.5">
+                    <a href="#prints" class="group bg-slate-50 hover:bg-indigo-50 border-2 border-slate-200 hover:border-indigo-400 rounded-2xl px-3 py-3 flex items-center justify-between transition shadow-sm">
+                        <div class="flex items-center space-x-2 min-w-0">
+                            <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center text-sm flex-shrink-0 shadow-sm">
                                 <i class="fa-solid fa-file-pdf"></i>
                             </div>
                             <div class="min-w-0">
@@ -159,7 +163,7 @@
                                 <span class="text-xs sm:text-sm font-black text-slate-900 group-hover:text-indigo-700 transition truncate block">学習プリント</span>
                             </div>
                         </div>
-                        <i class="fa-solid fa-chevron-down text-xs text-slate-400 group-hover:text-indigo-600 flex-shrink-0"></i>
+                        <i class="fa-solid fa-chevron-down text-xs text-slate-400 group-hover:text-indigo-600 flex-shrink-0 ml-1"></i>
                     </a>
 
                     <a id="top-eiken-link" href="#" class="group bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 hover:from-slate-800 hover:to-indigo-900 border-2 border-amber-400 text-white rounded-2xl px-3 py-3 flex items-center justify-between transition shadow-sm hover:-translate-y-0.5">
@@ -209,6 +213,19 @@
                             <div class="min-w-0">
                                 <span class="text-[10px] font-bold text-indigo-100 block leading-tight">全国47都道府県</span>
                                 <span class="text-xs sm:text-sm font-black truncate block">偏差値マップ</span>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-arrow-right text-[11px] text-white/90 flex-shrink-0 ml-1"></i>
+                    </a>
+
+                    <a id="top-karte-link" href="#" class="group bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-700 hover:from-emerald-700 hover:to-teal-700 border-2 border-emerald-300 text-white rounded-2xl px-3 py-3 flex items-center justify-between transition shadow-sm hover:-translate-y-0.5">
+                        <div class="flex items-center space-x-2 min-w-0">
+                            <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-white/20 text-amber-200 flex items-center justify-center text-sm font-black flex-shrink-0">
+                                📈
+                            </div>
+                            <div class="min-w-0">
+                                <span class="text-[10px] font-black text-emerald-100 block leading-tight truncate">小・中・高 偏差値記録</span>
+                                <span class="text-xs sm:text-sm font-black text-white truncate block">成長カルテ</span>
                             </div>
                         </div>
                         <i class="fa-solid fa-arrow-right text-[11px] text-white/90 flex-shrink-0 ml-1"></i>
@@ -328,7 +345,7 @@
             </div>
         </section>
 
-        <!-- 特設バナーエリア（英検クエスト・4択道場・番長ラボ・高校偏差値マップ） -->
+        <!-- 特設バナーエリア（英検クエスト・4択道場・番長ラボ・高校偏差値マップ・成長カルテ） -->
         <div class="max-w-4xl mx-auto my-10 px-4 sm:px-6 space-y-4">
             
             <!-- ① 英検クエスト 特設バナー -->
@@ -376,7 +393,7 @@
                     </div>
                     <div>
                         <div class="flex items-center space-x-2 mb-0.5">
-                            <span class="bg-cyan-400 text-slate-950 text-[10px] font-black px-2 py-0.5 rounded-full">NEW・最新研究ベース</span>
+                            <span class="bg-cyan-400 text-slate-950 text-[10px] font-black px-2 py-0.5 rounded-full">最新研究ベース</span>
                             <span class="text-xs text-cyan-200 font-bold hidden sm:inline">世界の論文・メタ分析をわかりやすく整理</span>
                         </div>
                         <span class="text-base sm:text-xl font-black tracking-tight text-white block">番長ラボ｜科学でわかる！本当に伸びる最強の勉強法まとめ</span>
@@ -401,6 +418,26 @@
                 </div>
                 <div class="hidden sm:flex items-center space-x-1.5 bg-white/20 hover:bg-white/30 px-4 py-2 rounded-xl text-xs font-bold transition flex-shrink-0 ml-4">
                     <span>マップを開く</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </div>
+            </a>
+
+            <!-- ⑤ 成長カルテ 特設バナー -->
+            <a id="banner-karte-link" href="#" class="bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-700 hover:from-emerald-700 hover:to-teal-700 border-2 border-emerald-300 text-white p-5 rounded-3xl shadow-lg flex items-center justify-between transition transform hover:-translate-y-0.5">
+                <div class="flex items-center space-x-4">
+                    <div class="w-12 h-12 bg-white/20 text-amber-200 rounded-2xl flex items-center justify-center text-2xl font-black flex-shrink-0 shadow">
+                        📈
+                    </div>
+                    <div>
+                        <div class="flex items-center space-x-2 mb-0.5">
+                            <span class="bg-amber-300 text-slate-950 text-[10px] font-black px-2 py-0.5 rounded-full">NEW・小/中/高対応・登録不要</span>
+                            <span class="text-xs text-emerald-100 font-bold hidden sm:inline">テスト・模試の偏差値を自分だけのグラフで記録！</span>
+                        </div>
+                        <span class="text-base sm:text-xl font-black tracking-tight text-white block">成長カルテ｜目標校までの偏差値推移グラフ＆成長日記</span>
+                    </div>
+                </div>
+                <div class="hidden sm:flex items-center space-x-1.5 bg-white text-emerald-900 hover:bg-emerald-50 px-4 py-2 rounded-xl text-xs font-black transition flex-shrink-0 ml-4 shadow">
+                    <span>カルテを開く</span>
                     <i class="fa-solid fa-arrow-right text-xs"></i>
                 </div>
             </a>
@@ -529,7 +566,7 @@
             <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
                 <div class="text-center">
                     <h2 class="text-lg sm:text-xl font-extrabold text-slate-800">プリント番長の無料学習教材・受験対策ガイド</h2>
-                    <p class="text-xs text-slate-500 mt-1">ご家庭での予習・復習、定期テスト対策、高校入試・英検対策にご活用いただけます。</p>
+                    <p class="text-xs text-slate-500 mt-1">ご家庭での予習・復習、定期テスト対策、中学受験・高校入試・英検対策にご活用いただけます。</p>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -538,15 +575,15 @@
                             <i class="fa-solid fa-file-pdf text-indigo-600 mr-2"></i> 無料プリント教材の特長（英語・数学・国語・理科・社会）
                         </h3>
                         <p>
-                            中学生・高校生向けの重要単元を厳選し、教科書レベルの基礎から偏差値60以上を目指す応用問題まで無料PDFで公開しています。問題プリントと解答・解説が別冊になっているため、家庭学習での丸つけやテスト直前の反復演習に最適です。
+                            小学生・中学生・高校生向けの重要単元を厳選し、教科書レベルの基礎から偏差値60以上を目指す応用問題まで無料PDFで公開しています。問題プリントと解答・解説が別冊になっているため、家庭学習での丸つけやテスト直前の反復演習に最適です。
                         </p>
                     </div>
                     <div class="bg-white rounded-2xl border border-slate-200 p-5">
                         <h3 class="font-extrabold text-slate-900 mb-2 flex items-center">
-                            <i class="fa-solid fa-bolt text-amber-500 mr-2"></i> 4択道場・英検クエスト・番長ラボ・偏差値マップ
+                            <i class="fa-solid fa-bolt text-amber-500 mr-2"></i> 4択道場・英検クエスト・番長ラボ・偏差値マップ・成長カルテ
                         </h3>
                         <p>
-                            スキマ時間には主要5教科4,200問の「4択道場」や、英検4級・3級・準2級・準2級プラス（計2,070問）対応の合格RPG「英検クエスト」、最新研究に基づく勉強法データベース「番長ラボ」が完全無料で利用可能。さらに全国47都道府県の公立・私立高校の偏差値一覧マップで志望校設定も行えます。
+                            スキマ時間には主要5教科4,200問の「4択道場」や、英検4級・3級・準2級・準2級プラス（計2,070問）対応の「英検クエスト」、最新研究に基づく「番長ラボ」が無料で利用可能。さらに全国47都道府県の「高校偏差値マップ」や、小・中・高対応の偏差値推移記録「成長カルテ」もご活用いただけます。
                         </p>
                     </div>
                 </div>
@@ -571,6 +608,7 @@
                 <a id="foot-dojo" href="#" class="hover:text-amber-300">🥋 4択道場</a>
                 <a id="foot-lab" href="#" class="hover:text-cyan-300">🧪 番長ラボ</a>
                 <a id="foot-hensachi" href="#" class="hover:text-amber-300">🗺️ 高校偏差値マップ</a>
+                <a id="foot-karte" href="#" class="hover:text-emerald-300">📈 成長カルテ</a>
             </div>
             <p class="text-xs text-slate-500 text-center md:text-left">
                 &copy; プリント番長 All Rights Reserved. 塾に通わなくても学べる無料プリント教材.
@@ -884,6 +922,11 @@
             ['nav-lab-link', 'top-lab-link', 'banner-lab-link', 'foot-lab'].forEach(id => {
                 const el = document.getElementById(id);
                 if (el) el.href = LAB_URL;
+            });
+
+            ['nav-karte-link', 'top-karte-link', 'banner-karte-link', 'foot-karte'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.href = KARTE_URL;
             });
         }
 
