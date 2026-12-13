@@ -3,17 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>大学偏差値＆志望校マップ（全国検索・比較・A4プリント）｜プリント番長</title>
-  <meta name="description" content="県内・近隣県・地方・国公立/私立・学問分野・偏差値8ランクから行きたい大学をカンタン検索！大学比較や自分専用の志望校シートをA4プリント（PDF保存）できる無料・登録不要の進路支援ツールです。">
+  <title>大学羅針盤（全国大学検索・比較・志望校プリント）｜プリント番長</title>
+  <meta name="description" content="キミの未来につながる大学を探そう。県内・近隣県・地方・国公立/私立・学問分野・偏差値8ランクから行きたい大学をカンタン検索！大学比較や自分専用の志望校シートをA4プリント（PDF保存）できる無料・登録不要の進路支援ツールです。">
   <link rel="canonical" href="https://sukikolearning.github.io/print-bancho/daigaku.html">
   <link rel="icon" href="favicon.jpg" type="image/jpeg">
   <link rel="apple-touch-icon" href="favicon.jpg">
 
   <!-- OGP -->
-  <meta property="og:title" content="大学偏差値＆志望校マップ｜プリント番長">
-  <meta property="og:description" content="県内・複数県・学部・偏差値ランクで全国大学を検索＆比較！自分専用の志望校シートをA4印刷して壁に貼ろう。完全無料・登録不要。">
+  <meta property="og:title" content="大学羅針盤｜プリント番長">
+  <meta property="og:description" content="キミの未来につながる大学を探そう。県内・複数県・学部・偏差値ランクで全国大学を検索＆比較！自分専用の志望校シートをA4印刷しよう。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sukikolearning.github.io/print-bancho/daigaku.html">
+  <meta property="og:image" content="https://sukikolearning.github.io/print-bancho/banner_daigaku.png">
   <meta property="og:site_name" content="プリント番長">
 
   <!-- Google Tag Manager -->
@@ -35,6 +36,24 @@
     });
   </script>
 
+  <!-- =========================================================================
+       ★ かんたん設定エリア（まずはここだけ編集してください）
+       ========================================================================= -->
+  <script>
+    const DAIGAKU_CONFIG = {
+      // ▼ 新設した「プリント番長_大学進学データベース」のスプレッドシートIDを '' の中に入れてください
+      //   （例：'1AbCdEfGhIjKlMnOpQrStUvWxYz...' ／ 空欄のままでもサンプルデータで動作確認できます）
+      SPREADSHEET_ID: '1lxq760H7T4UM9HCAt31lPcRuLz5zXKseGSQ93JNjq90',
+
+      // ▼ 読み込むシート名（通常はそのままでOK）
+      SHEET_NAME: '14_検索用データ',
+
+      // ▼ 公開URL（印刷QRコードやリンクに使用）
+      SITE_URL: 'https://sukikolearning.github.io/print-bancho/daigaku.html',
+      TOP_URL: 'https://sukikolearning.github.io/print-bancho/'
+    };
+  </script>
+
   <!-- Tailwind CSS / Font Awesome / QRCode -->
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -45,12 +64,12 @@
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "プリント番長 大学偏差値＆志望校マップ",
+    "name": "プリント番長 大学羅針盤",
     "url": "https://sukikolearning.github.io/print-bancho/daigaku.html",
     "applicationCategory": "EducationalApplication",
     "operatingSystem": "Web",
     "isAccessibleForFree": true,
-    "description": "全国の国公立・私立大学を都道府県・7地方・学問分野・偏差値8ランクで検索・比較し、自分専用の志望校シートをA4印刷できる無料学習プラットフォーム機能。"
+    "description": "キミの未来につながる大学を探そう。全国の国公立・私立大学を都道府県・7地方・学問分野・偏差値8ランクで検索・比較し、自分専用の志望校シートをA4印刷できる無料学習プラットフォーム機能。"
   }
   </script>
 
@@ -89,7 +108,7 @@
       background-color: #ffffff !important;
     }
     .color-pill input:checked + span .pill-sub {
-      color: rgba(255, 255, 255, 0.9) !important;
+      color: rgba(255, 255, 255, 0.92) !important;
     }
 
     /* 印刷用スタイル */
@@ -136,9 +155,9 @@
             <div class="leading-tight min-w-0">
               <div class="flex items-center gap-1.5">
                 <span class="font-black text-base sm:text-lg text-slate-900 tracking-tight truncate">プリント番長</span>
-                <span class="bg-indigo-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shrink-0">Ver.1.1</span>
+                <span class="bg-indigo-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shrink-0">Ver.1.2</span>
               </div>
-              <p class="text-[10px] sm:text-xs text-slate-500 font-medium truncate">大学偏差値＆志望校マップ</p>
+              <p class="text-[10px] sm:text-xs text-slate-500 font-bold truncate">大学羅針盤｜キミの未来につながる大学を探そう。</p>
             </div>
           </a>
         </div>
@@ -166,40 +185,52 @@
         <a href="lab.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-flask mr-1 text-purple-600"></i>番長ラボ</a>
         <a href="hensachi.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-map-location-dot mr-1 text-sky-600"></i>高校偏差値</a>
         <a href="karte.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-chart-line mr-1 text-teal-600"></i>成長カルテ</a>
-        <span class="px-2.5 py-1 rounded-md bg-indigo-50 text-indigo-700 border border-indigo-200"><i class="fa-solid fa-graduation-cap mr-1"></i>大学マップ</span>
+        <span class="px-2.5 py-1 rounded-md bg-indigo-50 text-indigo-700 border border-indigo-200"><i class="fa-solid fa-compass mr-1"></i>大学羅針盤</span>
       </nav>
     </div>
   </header>
 
   <!-- ==================== メインコンテンツ ==================== -->
-  <main class="no-print flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-5 sm:py-7">
+  <main class="no-print flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-4 sm:py-6">
 
-    <!-- ヒーロー／導入バナー -->
-    <section class="bg-gradient-to-br from-slate-900 via-indigo-950 to-sky-900 text-white rounded-2xl p-5 sm:p-7 shadow-lg mb-6 relative overflow-hidden">
-      <div class="flex flex-col md:flex-row items-center justify-between gap-5 relative z-10">
-        <div class="flex-1">
-          <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 text-indigo-100 text-xs font-bold px-3 py-1 rounded-full mb-3">
-            <i class="fa-solid fa-graduation-cap text-amber-300"></i>
-            <span>完全無料・登録不要・A4オリジナル志望校プリント作成</span>
-          </div>
-          <h1 class="text-xl sm:text-3xl font-black tracking-tight leading-snug mb-2">
-            通える県内・近隣県・学部・偏差値から探して<br class="hidden sm:inline">「自分専用の志望校プリント」を作ろう！
-          </h1>
-          <p class="text-xs sm:text-sm text-indigo-100/90 leading-relaxed max-w-2xl">
-            「実家から通える県内や隣県の大学は？」「関西で情報系のある国公立は？」を複数選択ですぐ検索。比較表や壁貼り用のA4志望校シートをいつでも印刷・PDF保存できます。
-          </p>
+    <!-- トップバナー（他ページ統一：max-w-5xl mx-auto） -->
+    <section class="max-w-5xl mx-auto mb-6">
+      <div class="rounded-2xl overflow-hidden shadow-md border border-slate-200 bg-white">
+        <img src="banner_daigaku.png"
+             alt="大学羅針盤｜キミの未来につながる大学を探そう。"
+             onerror="this.style.display='none'; document.getElementById('banner-fallback').classList.remove('hidden');"
+             class="w-full h-auto block object-cover">
+
+        <!-- 画像未検出時のフォールバック -->
+        <div id="banner-fallback" class="hidden bg-gradient-to-br from-slate-900 via-indigo-950 to-sky-900 text-white p-6 text-center">
+          <p class="text-xs font-bold text-amber-300 mb-1">プリント番長 大学検索＆志望校プリント</p>
+          <h1 class="text-2xl sm:text-3xl font-black mb-1">大学羅針盤</h1>
+          <p class="text-sm text-indigo-100">キミの未来につながる大学を探そう。</p>
         </div>
 
-        <!-- プリント番長キャラ -->
-        <div class="flex items-center gap-3 bg-white/10 backdrop-blur border border-white/20 rounded-xl p-3 sm:p-4 max-w-xs w-full md:w-auto">
-          <img id="hero-char-img"
-               src="https://drive.google.com/thumbnail?id=1Z9N0QfPzCWQ4aMkiIafPK5Q6LiQmqeRO&sz=w400"
-               onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/d/1Z9N0QfPzCWQ4aMkiIafPK5Q6LiQmqeRO';"
-               alt="プリント番長"
-               class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl object-cover bg-white border-2 border-amber-300 shrink-0">
-          <div class="text-xs leading-relaxed">
-            <p class="font-black text-amber-300 mb-0.5">番長からのアドバイス</p>
-            <p class="text-white/95">「自分の県＋隣の県も一緒に選んで探せるぜ！志望校が決まったらA4印刷して机に貼ろう！」</p>
+        <!-- バナー直下：キャッチコピー ＆ 番長ガイドバー -->
+        <div class="p-4 sm:p-5 bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white flex flex-col md:flex-row items-center justify-between gap-4">
+          <div class="flex-1 text-center md:text-left">
+            <div class="inline-flex items-center gap-1.5 bg-white/10 border border-white/20 text-amber-300 text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-1.5">
+              <i class="fa-solid fa-compass"></i>
+              <span>完全無料・登録不要・A4志望校シート作成</span>
+            </div>
+            <h1 class="text-lg sm:text-2xl font-black tracking-tight">
+              大学羅針盤 <span class="text-sm sm:text-base font-bold text-indigo-200 block sm:inline sm:ml-2">— キミの未来につながる大学を探そう。</span>
+            </h1>
+            <p class="text-xs text-indigo-100/90 mt-1">
+              実家から通える県内・隣県の大学や、興味のある学部・偏差値ランクを一発検索！比較表や壁貼り用A4志望校プリントが作れます。
+            </p>
+          </div>
+          <div class="flex items-center gap-3 bg-white/10 border border-white/20 rounded-xl px-3.5 py-2.5 max-w-sm w-full md:w-auto shrink-0">
+            <img src="https://drive.google.com/thumbnail?id=1Z9N0QfPzCWQ4aMkiIafPK5Q6LiQmqeRO&sz=w400"
+                 onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/d/1Z9N0QfPzCWQ4aMkiIafPK5Q6LiQmqeRO';"
+                 alt="プリント番長"
+                 class="w-12 h-12 rounded-xl object-cover bg-white border-2 border-amber-300 shrink-0">
+            <div class="text-[11px] leading-snug">
+              <span class="font-black text-amber-300 block">番長メモ</span>
+              <span>「県内＋隣県の複数チェックもOK！決まったらA4印刷＆<a href="karte.html" class="underline text-sky-300 font-bold">成長カルテ</a>で合格まで記録しようぜ！」</span>
+            </div>
           </div>
         </div>
       </div>
@@ -220,16 +251,19 @@
     <!-- ==================== 検索・フィルタパネル ==================== -->
     <section class="bg-white border border-slate-200 rounded-2xl shadow-sm p-4 sm:p-6 mb-6 space-y-5">
 
-      <!-- 1. キーワード ＆ 自分の偏差値 ＆ 並び替え -->
+      <!-- 1. キーワード ＆ 自分の偏差値（成長カルテ連動） ＆ 並び替え -->
       <div class="grid grid-cols-1 md:grid-cols-12 gap-3 pb-4 border-b border-slate-100">
-        <div class="md:col-span-6">
+        <div class="md:col-span-5">
           <label class="block text-xs font-bold text-slate-700 mb-1"><i class="fa-solid fa-magnifying-glass mr-1 text-indigo-600"></i>大学名・学部・学科・市区町村で検索</label>
           <input type="text" id="filter-keyword" oninput="applyFilters()" placeholder="例：九州大学、情報、看護、福岡市、工学部..." class="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
         </div>
-        <div class="md:col-span-3">
-          <label class="block text-xs font-bold text-slate-700 mb-1">
-            <i class="fa-solid fa-gauge-high mr-1 text-emerald-600"></i>自分の偏差値（判定用・任意）
-          </label>
+        <div class="md:col-span-4">
+          <div class="flex items-center justify-between mb-1">
+            <label class="text-xs font-bold text-slate-700">
+              <i class="fa-solid fa-gauge-high mr-1 text-emerald-600"></i>自分の偏差値（判定用・任意）
+            </label>
+            <a href="karte.html" class="text-[11px] font-bold text-teal-700 hover:underline"><i class="fa-solid fa-chart-line mr-0.5"></i>成長カルテで確認 ↗</a>
+          </div>
           <input type="number" id="my-hensachi" step="0.5" min="30" max="85" oninput="applyFilters()" placeholder="例：55（模試基準に注意）" class="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500">
         </div>
         <div class="md:col-span-3">
@@ -256,20 +290,20 @@
           </button>
         </div>
 
-        <!-- 7地方ピル（高校偏差値マップ統一デザイン） -->
+        <!-- 7地方ピル -->
         <div id="region-filters" class="flex flex-wrap gap-2"></div>
 
-        <!-- 7地方別・47都道府県グリッド（常時見やすく表示・複数チェック可） -->
+        <!-- 7地方別・47都道府県グリッド -->
         <div class="bg-slate-50/80 border border-slate-200 rounded-xl p-3 space-y-2">
           <div class="flex items-center justify-between text-[11px] text-slate-600 font-bold mb-1">
             <span><i class="fa-solid fa-map-pin mr-1 text-indigo-600"></i>都道府県を直接えらぶ（複数チェック可）：</span>
-            <span class="hidden sm:inline text-slate-400 font-normal">※同じ地方の色で並んでいます</span>
+            <span class="hidden sm:inline text-slate-400 font-normal">※高校偏差値マップと同じ7地方カラーで並んでいます</span>
           </div>
           <div id="pref-grouped-grid" class="space-y-2"></div>
         </div>
       </div>
 
-      <!-- 3. 偏差値ランク（8段階カラーボタン・複数選択可） -->
+      <!-- 3. 偏差値ランク（8段階カラーボタン・ご指定統一区分） -->
       <div class="pb-4 border-b border-slate-100 space-y-2.5">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div>
@@ -340,8 +374,40 @@
     </div>
 
     <!-- ==================== 検索結果エリア ==================== -->
-    <section id="results-container" class="mb-14">
+    <section id="results-container" class="mb-10">
       <!-- JSで描画 -->
+    </section>
+
+    <!-- ==================== プリント番長 他ページ連携コーナー ==================== -->
+    <section class="bg-gradient-to-br from-teal-50 via-white to-indigo-50 border border-teal-200 rounded-2xl p-5 sm:p-6 shadow-sm mb-8">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+        <div>
+          <span class="inline-block bg-teal-600 text-white text-[10px] font-black px-2 py-0.5 rounded mb-1">合格へのステップ連動</span>
+          <h2 class="font-black text-base sm:text-lg text-slate-900">志望校が決まったら、プリント番長の他ページと合わせて対策しよう！</h2>
+        </div>
+        <a href="karte.html" class="inline-flex items-center justify-center gap-1.5 bg-teal-600 hover:bg-teal-700 text-white font-bold text-xs px-4 py-2.5 rounded-xl shadow transition shrink-0">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>成長カルテで偏差値を記録する</span>
+        </a>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+        <a href="karte.html" class="bg-white border border-teal-200 hover:border-teal-400 rounded-xl p-3.5 transition shadow-sm group">
+          <div class="font-black text-teal-700 mb-1 group-hover:underline"><i class="fa-solid fa-chart-line mr-1"></i>成長カルテ</div>
+          <p class="text-slate-600 leading-relaxed">模試の偏差値推移をグラフ化！目標との距離を可視化してA4記録出力。</p>
+        </a>
+        <a href="index.html" class="bg-white border border-rose-200 hover:border-rose-400 rounded-xl p-3.5 transition shadow-sm group">
+          <div class="font-black text-rose-700 mb-1 group-hover:underline"><i class="fa-solid fa-file-pdf mr-1"></i>無料学習プリント</div>
+          <p class="text-slate-600 leading-relaxed">基礎・苦手単元を紙プリントで即復習！中高の総点検に最適。</p>
+        </a>
+        <a href="eiken.html" class="bg-white border border-emerald-200 hover:border-emerald-400 rounded-xl p-3.5 transition shadow-sm group">
+          <div class="font-black text-emerald-700 mb-1 group-hover:underline"><i class="fa-solid fa-shield-halved mr-1"></i>英検クエスト</div>
+          <p class="text-slate-600 leading-relaxed">推薦・一般入試の英語外部検定利用にも対応！準2級プラスまで全2,070問。</p>
+        </a>
+        <a href="lab.html" class="bg-white border border-purple-200 hover:border-purple-400 rounded-xl p-3.5 transition shadow-sm group">
+          <div class="font-black text-purple-700 mb-1 group-hover:underline"><i class="fa-solid fa-flask mr-1"></i>番長ラボ＆高校偏差値</div>
+          <p class="text-slate-600 leading-relaxed">科学論文ベースの暗記・勉強法36選。中学からの<span class="font-bold text-sky-700">高校偏差値マップ</span>も公開中。</p>
+        </a>
+      </div>
     </section>
 
     <!-- ==================== 注意事項（出典・偏差値基準） ==================== -->
@@ -381,8 +447,8 @@
       <div class="flex items-center gap-2.5">
         <img src="favicon.jpg" alt="プリント番長" class="w-8 h-8 rounded-lg object-cover border border-slate-700">
         <div>
-          <p class="font-bold text-white">プリント番長｜総合学習プラットフォーム</p>
-          <p class="text-slate-400">完全無料・登録不要で使える小・中・高の学習＆進路支援サイト</p>
+          <p class="font-bold text-white">プリント番長｜大学羅針盤</p>
+          <p class="text-slate-400">キミの未来につながる大学を探そう。完全無料・登録不要</p>
         </div>
       </div>
       <div class="flex flex-wrap items-center justify-center gap-3 font-medium">
@@ -392,6 +458,7 @@
         <a href="lab.html" class="hover:text-white">番長ラボ</a>
         <a href="hensachi.html" class="hover:text-white">高校偏差値マップ</a>
         <a href="karte.html" class="hover:text-white">成長カルテ</a>
+        <a href="daigaku.html" class="text-indigo-300 font-bold">大学羅針盤</a>
       </div>
     </div>
   </footer>
@@ -444,6 +511,11 @@
         </div>
 
         <div id="wishlist-modal-body" class="space-y-3"></div>
+
+        <div class="bg-teal-50 border border-teal-200 rounded-xl p-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+          <span class="text-teal-900 font-bold"><i class="fa-solid fa-chart-line mr-1"></i>現在の模試成績や合格可能性を「成長カルテ」で管理しませんか？</span>
+          <a href="karte.html" class="bg-teal-600 hover:bg-teal-700 text-white font-bold px-3 py-1.5 rounded-lg transition">成長カルテを開く ↗</a>
+        </div>
       </div>
 
       <div class="px-5 py-3.5 border-t border-slate-200 bg-slate-50 flex flex-wrap items-center justify-between gap-2">
@@ -492,19 +564,6 @@
 
   <!-- ==================== JavaScript ==================== -->
   <script>
-    // =========================================================================
-    // 【重要設定】スプレッドシート連携設定
-    // 新規作成した「プリント番長_大学進学データベース」のスプレッドシートIDを
-    // 下の '' の中に貼り付けてください（リンクを知っている全員が閲覧可に設定）。
-    // 空欄('')の間は自動で内蔵サンプルデータを使用して全機能が動作します。
-    // =========================================================================
-    const DB_CONFIG = {
-      SPREADSHEET_ID: '',
-      SHEET_NAME: '14_検索用データ',
-      SITE_URL: 'https://sukikolearning.github.io/print-bancho/daigaku.html',
-      TOP_URL: 'https://sukikolearning.github.io/print-bancho/'
-    };
-
     const CHAR_URLS = {
       normal: 'https://drive.google.com/thumbnail?id=12e93yD6cXHQD6K_vnV5uenGF2eAnszU5&sz=w400',
       normalFallback: 'https://lh3.googleusercontent.com/d/12e93yD6cXHQD6K_vnV5uenGF2eAnszU5',
@@ -556,16 +615,16 @@
       { code: 46, name: '鹿児島県', region: '九州・沖縄' }, { code: 47, name: '沖縄県', region: '九州・沖縄' }
     ];
 
-    // ご指定・8段階偏差値ランク定義
+    // ご指定・8段階偏差値ランク定義（区分・色統一版）
     const HENSACHI_RANKS = [
-      { id: 'r70', label: '70以上', sub: '超難関', min: 70, max: 999, bg: '#fef2f2', border: '#fca5a5', text: '#b91c1c', active: '#dc2626', dot: '#ef4444' },
-      { id: 'r65', label: '65〜69', sub: '難関', min: 65, max: 69.99, bg: '#fff7ed', border: '#fdba74', text: '#c2410c', active: '#ea580c', dot: '#f97316' },
-      { id: 'r60', label: '60〜64', sub: '上位', min: 60, max: 64.99, bg: '#fefce8', border: '#fde047', text: '#a16207', active: '#ca8a04', dot: '#eab308' },
-      { id: 'r55', label: '55〜59', sub: '中堅上位', min: 55, max: 59.99, bg: '#f7fee7', border: '#bef264', text: '#4d7c0f', active: '#65a30d', dot: '#84cc16' },
-      { id: 'r50', label: '50〜54', sub: '中堅', min: 50, max: 54.99, bg: '#ecfdf5', border: '#6ee7b7', text: '#047857', active: '#059669', dot: '#10b981' },
-      { id: 'r45', label: '45〜49', sub: '標準', min: 45, max: 49.99, bg: '#f0f9ff', border: '#7dd3fc', text: '#0369a1', active: '#0284c7', dot: '#38bdf8' },
-      { id: 'r40', label: '40〜44', sub: '基礎', min: 40, max: 44.99, bg: '#eff6ff', border: '#93c5fd', text: '#1d4ed8', active: '#2563eb', dot: '#3b82f6' },
-      { id: 'r39', label: '40未満', sub: '幅広い検討・基礎', min: -1, max: 39.99, bg: '#f1f5f9', border: '#cbd5e1', text: '#475569', active: '#475569', dot: '#64748b' }
+      { id: 'r70', label: '70以上',  sub: '超難関', min: 70, max: 999,   bg: '#fef2f2', border: '#fca5a5', text: '#b91c1c', active: '#dc2626', dot: '#ef4444' },
+      { id: 'r65', label: '65～69',  sub: '難関',   min: 65, max: 69.99, bg: '#fff7ed', border: '#fdba74', text: '#c2410c', active: '#ea580c', dot: '#f97316' },
+      { id: 'r60', label: '60～64',  sub: '上位',   min: 60, max: 64.99, bg: '#fefce8', border: '#fde047', text: '#a16207', active: '#ca8a04', dot: '#eab308' },
+      { id: 'r55', label: '55～59',  sub: '中上',   min: 55, max: 59.99, bg: '#f7fee7', border: '#bef264', text: '#4d7c0f', active: '#65a30d', dot: '#84cc16' },
+      { id: 'r50', label: '50～54',  sub: '中堅',   min: 50, max: 54.99, bg: '#ecfdf5', border: '#6ee7b7', text: '#047857', active: '#059669', dot: '#10b981' },
+      { id: 'r45', label: '45～49',  sub: '標準',   min: 45, max: 49.99, bg: '#f0f9ff', border: '#7dd3fc', text: '#0369a1', active: '#0284c7', dot: '#38bdf8' },
+      { id: 'r40', label: '40～44',  sub: '基礎',   min: 40, max: 44.99, bg: '#eff6ff', border: '#93c5fd', text: '#1d4ed8', active: '#2563eb', dot: '#3b82f6' },
+      { id: 'r39', label: '40未満',  sub: '要基礎', min: -1, max: 39.99, bg: '#f1f5f9', border: '#cbd5e1', text: '#475569', active: '#475569', dot: '#64748b' }
     ];
 
     const FIELD_CATEGORIES = [
@@ -700,17 +759,18 @@
     async function loadDatabase() {
       const statusDot = document.getElementById('status-dot');
       const statusText = document.getElementById('status-text');
+      const sheetId = (DAIGAKU_CONFIG.SPREADSHEET_ID || '').trim();
 
-      if (!DB_CONFIG.SPREADSHEET_ID || DB_CONFIG.SPREADSHEET_ID.trim() === '') {
+      if (!sheetId) {
         allRecords = DEMO_UNIVERSITIES.map(enrichRecord);
         isDemoMode = true;
         statusDot.className = 'w-2.5 h-2.5 rounded-full bg-amber-400';
-        statusText.innerHTML = 'デモデータ表示中（全機能テスト可能） <span class="text-slate-400 font-normal ml-1">— コード内の SPREADSHEET_ID 設定で本番データへ切替</span>';
+        statusText.innerHTML = 'デモデータ表示中（全機能テスト可能） <span class="text-slate-400 font-normal ml-1">— 上部の DAIGAKU_CONFIG.SPREADSHEET_ID 設定で本番データへ切替</span>';
         return;
       }
 
       try {
-        const url = `https://docs.google.com/spreadsheets/d/${DB_CONFIG.SPREADSHEET_ID.trim()}/gviz/tq?tqx=out:json&sheet=${encodeURIComponent(DB_CONFIG.SHEET_NAME)}`;
+        const url = `https://docs.google.com/spreadsheets/d/${sheetId}/gviz/tq?tqx=out:json&sheet=${encodeURIComponent(DAIGAKU_CONFIG.SHEET_NAME)}`;
         const res = await fetch(url);
         if (!res.ok) throw new Error('Network error');
         const text = await res.text();
@@ -761,7 +821,7 @@
           allRecords = parsed;
           isDemoMode = false;
           statusDot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-500';
-          statusText.textContent = `大学進学データベース連携済み（${allRecords.length}件）`;
+          statusText.textContent = `大学羅針盤データベース連携済み（${allRecords.length}件）`;
         }
       } catch (err) {
         console.warn('Spreadsheet load fallback:', err);
@@ -864,7 +924,6 @@
           const hay = `${r.univName} ${r.faculty} ${r.dept} ${r.field} ${r.pref} ${r.city} ${r.campus}`.toLowerCase();
           if (!hay.includes(keyword)) return false;
         }
-        // 地方 OR 都道府県（例：「関西地方」または「福岡県＋佐賀県」のどちらでも、併用時は和集合で柔軟にマッチ）
         if (regions.length > 0 || prefs.length > 0) {
           const matchRegion = regions.includes(r.region);
           const matchPref = prefs.includes(r.pref);
@@ -872,7 +931,6 @@
         }
         if (types.length > 0 && !types.includes(r.univType)) return false;
 
-        // 偏差値8ランクボタン（複数選択可）
         if (selectedRankIds.length > 0) {
           if (r.henMid === null) return false;
           const matchAnyRank = selectedRankIds.some(rkId => {
@@ -883,7 +941,6 @@
           if (!matchAnyRank) return false;
         }
 
-        // 数値範囲指定
         if (!isNaN(henMinVal)) {
           if (r.henMax === null || r.henMax < henMinVal) return false;
         }
@@ -1367,7 +1424,7 @@
       document.getElementById('print-preview-stage').innerHTML = html;
       document.getElementById('print-only-container').innerHTML = html;
 
-      renderQrWithFavicon('.qr-target-box', DB_CONFIG.TOP_URL);
+      renderQrWithFavicon('.qr-target-box', DAIGAKU_CONFIG.TOP_URL);
 
       trackEvent('daigaku_print_click', { print_mode: mode });
       document.getElementById('print-preview-modal').classList.remove('hidden');
@@ -1384,7 +1441,7 @@
           <div class="flex items-center gap-3">
             <img src="${CHAR_URLS.smile}" onerror="this.onerror=null;this.src='${CHAR_URLS.smileFallback}';" alt="プリント番長" class="w-14 h-14 rounded-xl border-2 border-slate-900 object-cover bg-amber-50">
             <div>
-              <div class="text-[10px] font-black tracking-widest text-indigo-700 uppercase">PRINT BANCHO UNIVERSITY MAP</div>
+              <div class="text-[10px] font-black tracking-widest text-indigo-700 uppercase">プリント番長｜大学羅針盤</div>
               <h1 class="text-xl font-black text-slate-900 leading-tight">${escapeHtml(title)}</h1>
               <p class="text-[11px] text-slate-600">${escapeHtml(subtitle)}</p>
             </div>
@@ -1403,14 +1460,14 @@
           <div class="flex items-center gap-2.5">
             <img src="${CHAR_URLS.normal}" onerror="this.onerror=null;this.src='${CHAR_URLS.normalFallback}';" alt="プリント番長" class="w-10 h-10 rounded-lg border border-slate-300 object-cover">
             <div class="text-[10px] text-slate-600 leading-snug">
-              <p class="font-black text-slate-900">このシートは無料学習サイト「プリント番長」で作成されました。</p>
+              <p class="font-black text-slate-900">このシートは無料学習サイト「プリント番長（大学羅針盤）」で作成されました。</p>
               <p>※ご家庭・個人の学習目的のみご利用いただけます。無断転載・再配布・商用販売等は禁止しています。</p>
-              <p class="text-slate-400">${DB_CONFIG.TOP_URL}</p>
+              <p class="text-slate-400">${DAIGAKU_CONFIG.TOP_URL}</p>
             </div>
           </div>
           <div class="flex items-center gap-2 shrink-0">
             <div class="text-right text-[9px] font-bold text-slate-600 leading-tight">
-              スマホで再編集・<br>弱点プリント作成
+              成長カルテ・<br>弱点プリントはこちら
             </div>
             <div class="qr-target-box relative w-16 h-16 border border-slate-300 rounded p-0.5 bg-white flex items-center justify-center"></div>
           </div>
@@ -1445,7 +1502,7 @@
 
       return `
         <div>
-          ${buildPrintHeader(title, '自分専用の志望校整理＆目標達成シート（壁に貼って毎日確認しよう！）')}
+          ${buildPrintHeader(title, 'キミの未来につながる大学を探そう。｜自分専用の志望校整理＆目標達成シート')}
           ${mottoHtml}
           <table class="w-full border-collapse border-t-2 border-b-2 border-slate-900 mb-5">
             <thead>
