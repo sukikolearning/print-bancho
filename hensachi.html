@@ -7,7 +7,7 @@
     <link rel="icon" type="image/jpeg" href="favicon.jpg">
     <link rel="apple-touch-icon" href="favicon.jpg">
     <link rel="canonical" href="https://sukikolearning.github.io/print-bancho/hensachi.html">
-    <meta name="description" content="全国47都道府県（北海道〜沖縄県）の公立高校・私立高校の偏差値一覧・学区別マップ・公立入試過去問リンクを無料公開！志望校選びや高校受験の合格目安チェックにご活用ください。無料学習プリント＆4択道場＆英検クエスト＆番長ラボ「プリント番長」。">
+    <meta name="description" content="全国47都道府県（北海道〜沖縄県）の公立高校・私立高校の偏差値一覧・学区別マップ・公立入試過去問リンクを無料公開！志望校選びや高校受験の合格目安チェックにご活用ください。無料学習プリント＆4択道場＆英検クエスト＆番長ラボ＆大学羅針盤「プリント番長」。">
     <meta name="keywords" content="高校偏差値 一覧,公立高校 偏差値,私立高校 偏差値,全国47都道府県 高校 偏差値,高校入試 過去問,学区別 偏差値,高校受験 志望校選び,プリント番長">
     <meta property="og:title" content="全国47都道府県 公立・私立高校 偏差値・学区別マップ｜プリント番長">
     <meta property="og:description" content="全国の公立高校・私立高校の偏差値一覧PDFや公立入試過去問を、7地方に色分けされた日本地図からワンクリックで確認できます。">
@@ -54,7 +54,7 @@
               "name": "志望校の偏差値に合わせた勉強はどのように進めればよいですか？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "プリント番長のメインサイトでは偏差値30〜45目安の基礎レベル、45〜60目安の標準レベル、60以上目安の応用レベルに分かれた無料PDFプリントと、スキマ時間に使える4択道場クイズ、英検対策RPG、科学的勉強法「番長ラボ」、模試結果を記録できる「成長カルテ」をご用意しています。"
+                "text": "プリント番長のメインサイトでは偏差値30〜45目安の基礎レベル、45〜60目安の標準レベル、60以上目安の応用レベルに分かれた無料PDFプリントと、スキマ時間に使える4択道場クイズ、英検対策RPG、科学的勉強法「番長ラボ」、模試結果を記録できる「成長カルテ」、全国の大学を探せる「大学羅針盤」をご用意しています。"
               }
             }
           ]
@@ -67,18 +67,15 @@
     <!-- ★★★ 【固定の設定値】 ★★★ -->
     <!-- ======================================================== -->
     <script>
-        // ① 偏差値スプレッドシートのID（固定）
         const SPREADSHEET_ID = '17HijRPzcvCQKrCTjwrlR0BwkqeNGCFrGJRGiwWFlG2k';
-
-        // ② 「偏差値」タブのアドレス末尾にある gid の数字（固定）
         const SHEET_GID = '36937521';
 
-        // ③ 各ページURL（GitHub Pages 完全統一版）
         const MAIN_SITE_URL   = 'https://sukikolearning.github.io/print-bancho/';
         const QUIZ_DOJO_URL   = 'https://sukikolearning.github.io/print-bancho/dojo.html';
         const EIKEN_QUEST_URL = 'https://sukikolearning.github.io/print-bancho/eiken.html';
         const LAB_URL         = 'https://sukikolearning.github.io/print-bancho/lab.html';
         const KARTE_URL       = 'https://sukikolearning.github.io/print-bancho/karte.html';
+        const DAIGAKU_URL     = 'https://sukikolearning.github.io/print-bancho/daigaku.html';
     </script>
     <!-- ======================================================== -->
 
@@ -121,7 +118,7 @@
                 <div>
                     <div class="flex items-center gap-2">
                         <span class="text-xl sm:text-2xl font-black tracking-tight text-indigo-900 leading-tight whitespace-nowrap">プリント番長</span>
-                        <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs px-2 py-0.5 rounded-md shadow-sm whitespace-nowrap">Ver.1.3</span>
+                        <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs px-2 py-0.5 rounded-md shadow-sm whitespace-nowrap">Ver.1.4</span>
                     </div>
                     <span class="text-xs text-indigo-600 font-bold whitespace-nowrap block">公立・私立 高校偏差値全国マップ</span>
                 </div>
@@ -142,6 +139,10 @@
                 <a id="header-karte-link" href="#" class="hidden xl:flex bg-emerald-50 hover:bg-emerald-100 text-emerald-800 font-bold px-3 py-2 rounded-xl transition text-xs items-center space-x-1 border border-emerald-200 whitespace-nowrap">
                     <span>📈</span>
                     <span>成長カルテ</span>
+                </a>
+                <a id="header-daigaku-link" href="#" class="hidden xl:flex bg-indigo-50 hover:bg-indigo-100 text-indigo-800 font-bold px-3 py-2 rounded-xl transition text-xs items-center space-x-1 border border-indigo-200 whitespace-nowrap">
+                    <span>🧭</span>
+                    <span>大学羅針盤</span>
                 </a>
                 <a id="header-main-link" href="#" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold px-3 sm:px-4 py-2 rounded-xl transition text-xs sm:text-sm flex items-center space-x-1.5 border border-slate-200 whitespace-nowrap">
                     <i class="fa-solid fa-arrow-left"></i>
@@ -275,25 +276,46 @@
                     </div>
                 </div>
 
-                <!-- 成長カルテ 特設誘導バナー（偏差値チェック後の必須ステップ） -->
-                <a id="cta-karte-link" href="#" class="block bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-700 hover:from-emerald-700 hover:to-cyan-800 text-white rounded-2xl p-5 sm:p-6 shadow-md transition hover:-translate-y-0.5 border-2 border-emerald-300">
-                    <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
-                        <div class="flex items-center gap-4 text-center sm:text-left">
-                            <div class="bg-white/20 backdrop-blur-sm w-12 h-12 rounded-2xl flex items-center justify-center text-2xl flex-shrink-0">
-                                📈
+                <!-- 進路＆成績管理 特設誘導バナー（成長カルテ ＋ 大学羅針盤） -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                    <a id="cta-karte-link" href="#" class="block bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-700 hover:from-emerald-700 hover:to-cyan-800 text-white rounded-2xl p-5 shadow-md transition hover:-translate-y-0.5 border-2 border-emerald-300">
+                        <div class="flex flex-col sm:flex-row items-center justify-between gap-3 h-full">
+                            <div class="flex items-center gap-3.5 text-center sm:text-left">
+                                <div class="bg-white/20 backdrop-blur-sm w-12 h-12 rounded-2xl flex items-center justify-center text-2xl flex-shrink-0">
+                                    📈
+                                </div>
+                                <div>
+                                    <span class="inline-block bg-amber-400 text-slate-950 text-[10px] font-black px-2 py-0.5 rounded mb-1">NEW・登録不要</span>
+                                    <h3 class="text-base font-black leading-snug">志望校の目標が決まったら「成長カルテ」で記録しよう！</h3>
+                                    <p class="text-[11px] text-emerald-50 mt-0.5">模試や実力テストの偏差値推移をグラフ化し、志望校までののびしろ教科がすぐ分かります（A4印刷対応）。</p>
+                                </div>
                             </div>
-                            <div>
-                                <span class="inline-block bg-amber-400 text-slate-950 text-[10px] font-black px-2 py-0.5 rounded mb-1">NEW・登録不要</span>
-                                <h3 class="text-base sm:text-lg font-black">志望校の目標偏差値が決まったら「成長カルテ」で記録しよう！</h3>
-                                <p class="text-xs text-emerald-50 mt-0.5">模試や実力テストの偏差値推移をグラフ化し、志望校までののびしろ教科＆おすすめプリントがすぐ分かります（A4印刷対応）。</p>
-                            </div>
+                            <span class="bg-white text-emerald-800 font-black text-xs px-3.5 py-2 rounded-xl shadow-sm whitespace-nowrap flex items-center gap-1.5 flex-shrink-0">
+                                <span>成長カルテ</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </span>
                         </div>
-                        <span class="bg-white text-emerald-800 font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-sm whitespace-nowrap flex items-center gap-1.5">
-                            <span>成長カルテを開く</span>
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </span>
-                    </div>
-                </a>
+                    </a>
+
+                    <a id="cta-daigaku-link" href="#" class="block bg-gradient-to-r from-indigo-700 via-blue-700 to-sky-700 hover:from-indigo-800 hover:to-sky-800 text-white rounded-2xl p-5 shadow-md transition hover:-translate-y-0.5 border-2 border-indigo-300">
+                        <div class="flex flex-col sm:flex-row items-center justify-between gap-3 h-full">
+                            <div class="flex items-center gap-3.5 text-center sm:text-left">
+                                <div class="bg-white/20 backdrop-blur-sm w-12 h-12 rounded-2xl flex items-center justify-center text-2xl flex-shrink-0">
+                                    🧭
+                                </div>
+                                <div>
+                                    <span class="inline-block bg-amber-400 text-slate-950 text-[10px] font-black px-2 py-0.5 rounded mb-1">将来の進路選びに</span>
+                                    <h3 class="text-base font-black leading-snug">高校のその先もチェック！「大学羅針盤」で大学検索</h3>
+                                    <p class="text-[11px] text-indigo-50 mt-0.5">全国の国公立・私立大学を都道府県・24分野・偏差値8ランクで検索＆比較！A4志望校プリントも作れます。</p>
+                                </div>
+                            </div>
+                            <span class="bg-white text-indigo-800 font-black text-xs px-3.5 py-2 rounded-xl shadow-sm whitespace-nowrap flex items-center gap-1.5 flex-shrink-0">
+                                <span>大学羅針盤</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+                        </div>
+                    </a>
+                </div>
 
                 <!-- 全国47都道府県 テキストリンク対応エリア一覧 -->
                 <div class="bg-slate-50/80 rounded-3xl border border-slate-200 p-5 sm:p-7 space-y-4">
@@ -331,7 +353,6 @@
 
                 <!-- ★★★ サイト内回遊導線（4大学習コンテンツ） ★★★ -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
-                    <!-- ① 無料学習プリント -->
                     <a id="cta-main-link" href="#" class="bg-gradient-to-r from-indigo-600 to-blue-600 hover:from-indigo-700 hover:to-blue-700 text-white p-4 rounded-2xl shadow-sm flex items-center justify-between transition hover:-translate-y-0.5">
                         <div>
                             <span class="text-[11px] text-indigo-100 font-bold block">基礎・標準・応用PDF</span>
@@ -340,7 +361,6 @@
                         <i class="fa-solid fa-file-pdf text-2xl text-indigo-200 ml-2"></i>
                     </a>
 
-                    <!-- ② 英検クエスト -->
                     <a id="cta-eiken-link" href="#" class="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 hover:from-slate-800 hover:to-indigo-900 border-2 border-amber-400 text-white p-4 rounded-2xl shadow-sm flex items-center justify-between transition hover:-translate-y-0.5">
                         <div>
                             <span class="text-[11px] text-amber-300 font-black block">入試の内申・加点対策！</span>
@@ -349,7 +369,6 @@
                         <span class="text-2xl ml-2">⚔️</span>
                     </a>
 
-                    <!-- ③ 4択道場 -->
                     <a id="cta-dojo-link" href="#" class="bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white p-4 rounded-2xl shadow-sm flex items-center justify-between transition hover:-translate-y-0.5">
                         <div>
                             <span class="text-[11px] text-amber-100 font-bold block">主要5教科 4,200問</span>
@@ -358,7 +377,6 @@
                         <i class="fa-solid fa-bolt text-2xl text-yellow-200 ml-2"></i>
                     </a>
 
-                    <!-- ④ 番長ラボ -->
                     <a id="cta-lab-link" href="#" class="bg-gradient-to-r from-slate-900 via-blue-950 to-indigo-900 hover:from-slate-800 hover:to-blue-900 border-2 border-cyan-400 text-white p-4 rounded-2xl shadow-sm flex items-center justify-between transition hover:-translate-y-0.5">
                         <div>
                             <span class="text-[11px] text-cyan-300 font-black block">科学的根拠の勉強法</span>
@@ -386,6 +404,7 @@
             <a id="footer-dojo-link" href="#" class="hover:text-amber-300">🥋 4択道場</a>
             <a id="footer-lab-link" href="#" class="hover:text-cyan-300">🧪 番長ラボ</a>
             <a id="footer-karte-link" href="#" class="hover:text-emerald-300">📈 成長カルテ</a>
+            <a id="footer-daigaku-link" href="#" class="hover:text-indigo-300">🧭 大学羅針盤</a>
         </div>
         <p>&copy; プリント番長 高校偏差値全国マップ All Rights Reserved.</p>
     </footer>
@@ -393,7 +412,6 @@
     <!-- スクリプト -->
     <script>
         const JAPAN_MAP_LAYOUT = [
-            // 北海道・東北
             { name: "北海道", col: 10, row: 1, span: 2, region: "北海道・東北" },
             { name: "青森", col: 10, row: 2, region: "北海道・東北" },
             { name: "秋田", col: 9, row: 3, region: "北海道・東北" },
@@ -401,8 +419,6 @@
             { name: "山形", col: 9, row: 4, region: "北海道・東北" },
             { name: "宮城", col: 10, row: 4, region: "北海道・東北" },
             { name: "福島", col: 10, row: 5, region: "北海道・東北" },
-
-            // 中部北・関東
             { name: "新潟", col: 9, row: 5, region: "中部" },
             { name: "群馬", col: 8, row: 6, region: "関東" },
             { name: "栃木", col: 9, row: 6, region: "関東" },
@@ -413,16 +429,12 @@
             { name: "山梨", col: 8, row: 7, region: "中部" },
             { name: "東京", col: 9, row: 8, region: "関東" },
             { name: "神奈川", col: 9, row: 9, region: "関東" },
-
-            // 北陸・東海
             { name: "石川", col: 6, row: 4, region: "中部" },
             { name: "富山", col: 7, row: 4, region: "中部" },
             { name: "福井", col: 6, row: 5, region: "中部" },
             { name: "岐阜", col: 7, row: 5, region: "中部" },
             { name: "愛知", col: 7, row: 7, region: "中部" },
             { name: "静岡", col: 8, row: 8, region: "中部" },
-
-            // 近畿
             { name: "滋賀", col: 6, row: 6, region: "近畿" },
             { name: "京都", col: 5, row: 6, region: "近畿" },
             { name: "兵庫", col: 4, row: 6, region: "近畿" },
@@ -430,21 +442,15 @@
             { name: "奈良", col: 6, row: 7, region: "近畿" },
             { name: "三重", col: 7, row: 8, region: "近畿" },
             { name: "和歌山", col: 5, row: 8, region: "近畿" },
-
-            // 中国
             { name: "鳥取", col: 3, row: 5, region: "中国" },
             { name: "島根", col: 2, row: 5, region: "中国" },
             { name: "岡山", col: 3, row: 6, region: "中国" },
             { name: "広島", col: 2, row: 6, region: "中国" },
             { name: "山口", col: 1, row: 6, region: "中国" },
-
-            // 四国
             { name: "香川", col: 4, row: 8, region: "四国" },
             { name: "徳島", col: 4, row: 9, region: "四国" },
             { name: "愛媛", col: 3, row: 8, region: "四国" },
             { name: "高知", col: 3, row: 9, region: "四国" },
-
-            // 九州・沖縄
             { name: "福岡", col: 1, row: 8, region: "九州・沖縄" },
             { name: "大分", col: 2, row: 8, region: "九州・沖縄" },
             { name: "佐賀", col: 1, row: 9, region: "九州・沖縄" },
@@ -456,62 +462,13 @@
         ];
 
         const REGION_STYLES = {
-            "北海道・東北": {
-                card: "bg-sky-50/95 border-sky-300 hover:border-sky-500",
-                headerBorder: "border-sky-200/80",
-                dot: "bg-sky-400",
-                title: "text-sky-950",
-                box: "bg-sky-50/80 border-sky-200",
-                boxHeading: "text-sky-800 border-sky-200"
-            },
-            "関東": {
-                card: "bg-rose-50/95 border-rose-300 hover:border-rose-500",
-                headerBorder: "border-rose-200/80",
-                dot: "bg-rose-400",
-                title: "text-rose-950",
-                box: "bg-rose-50/80 border-rose-200",
-                boxHeading: "text-rose-800 border-rose-200"
-            },
-            "中部": {
-                card: "bg-emerald-50/95 border-emerald-300 hover:border-emerald-500",
-                headerBorder: "border-emerald-200/80",
-                dot: "bg-emerald-400",
-                title: "text-emerald-950",
-                box: "bg-emerald-50/80 border-emerald-200",
-                boxHeading: "text-emerald-800 border-emerald-200"
-            },
-            "近畿": {
-                card: "bg-amber-50/95 border-amber-300 hover:border-amber-500",
-                headerBorder: "border-amber-200/80",
-                dot: "bg-amber-400",
-                title: "text-amber-950",
-                box: "bg-amber-50/80 border-amber-200",
-                boxHeading: "text-amber-800 border-amber-200"
-            },
-            "中国": {
-                card: "bg-violet-50/95 border-violet-300 hover:border-violet-500",
-                headerBorder: "border-violet-200/80",
-                dot: "bg-violet-400",
-                title: "text-violet-950",
-                box: "bg-violet-50/80 border-violet-200",
-                boxHeading: "text-violet-800 border-violet-200"
-            },
-            "四国": {
-                card: "bg-teal-50/95 border-teal-300 hover:border-teal-500",
-                headerBorder: "border-teal-200/80",
-                dot: "bg-teal-400",
-                title: "text-teal-950",
-                box: "bg-teal-50/80 border-teal-200",
-                boxHeading: "text-teal-800 border-teal-200"
-            },
-            "九州・沖縄": {
-                card: "bg-orange-50/95 border-orange-300 hover:border-orange-500",
-                headerBorder: "border-orange-200/80",
-                dot: "bg-orange-400",
-                title: "text-orange-950",
-                box: "bg-orange-50/80 border-orange-200",
-                boxHeading: "text-orange-800 border-orange-200"
-            }
+            "北海道・東北": { card: "bg-sky-50/95 border-sky-300 hover:border-sky-500", headerBorder: "border-sky-200/80", dot: "bg-sky-400", title: "text-sky-950", box: "bg-sky-50/80 border-sky-200", boxHeading: "text-sky-800 border-sky-200" },
+            "関東": { card: "bg-rose-50/95 border-rose-300 hover:border-rose-500", headerBorder: "border-rose-200/80", dot: "bg-rose-400", title: "text-rose-950", box: "bg-rose-50/80 border-rose-200", boxHeading: "text-rose-800 border-rose-200" },
+            "中部": { card: "bg-emerald-50/95 border-emerald-300 hover:border-emerald-500", headerBorder: "border-emerald-200/80", dot: "bg-emerald-400", title: "text-emerald-950", box: "bg-emerald-50/80 border-emerald-200", boxHeading: "text-emerald-800 border-emerald-200" },
+            "近畿": { card: "bg-amber-50/95 border-amber-300 hover:border-amber-500", headerBorder: "border-amber-200/80", dot: "bg-amber-400", title: "text-amber-950", box: "bg-amber-50/80 border-amber-200", boxHeading: "text-amber-800 border-amber-200" },
+            "中国": { card: "bg-violet-50/95 border-violet-300 hover:border-violet-500", headerBorder: "border-violet-200/80", dot: "bg-violet-400", title: "text-violet-950", box: "bg-violet-50/80 border-violet-200", boxHeading: "text-violet-800 border-violet-200" },
+            "四国": { card: "bg-teal-50/95 border-teal-300 hover:border-teal-500", headerBorder: "border-teal-200/80", dot: "bg-teal-400", title: "text-teal-950", box: "bg-teal-50/80 border-teal-200", boxHeading: "text-teal-800 border-teal-200" },
+            "九州・沖縄": { card: "bg-orange-50/95 border-orange-300 hover:border-orange-500", headerBorder: "border-orange-200/80", dot: "bg-orange-400", title: "text-orange-950", box: "bg-orange-50/80 border-orange-200", boxHeading: "text-orange-800 border-orange-200" }
         };
 
         const PREFECTURE_NAMES = [
@@ -527,11 +484,7 @@
         const BANCHO_CHAR_ID = '1Z9N0QfPzCWQ4aMkiIafPK5Q6LiQmqeRO';
 
         function escapeAttr(str) {
-            return String(str || '')
-                .replace(/&/g, '&amp;')
-                .replace(/"/g, '&quot;')
-                .replace(/</g, '&lt;')
-                .replace(/>/g, '&gt;');
+            return String(str || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
         }
 
         function trackHensachiPdf(el) {
@@ -539,59 +492,31 @@
                 if (typeof gtag !== 'function' || !el) return;
                 const pdfName = (el.getAttribute('data-pdf-name') || '').slice(0, 100);
                 const pdfType = (el.getAttribute('data-pdf-type') || '').slice(0, 40);
-                gtag('event', 'hensachi_pdf_click', {
-                    pdf_name: pdfName,
-                    pdf_type: pdfType
-                });
+                gtag('event', 'hensachi_pdf_click', { pdf_name: pdfName, pdf_type: pdfType });
             } catch (e) {}
         }
 
         function setupSiteLinks() {
-            ['header-main-link', 'cta-main-link', 'footer-main-link'].forEach(id => {
-                const el = document.getElementById(id);
-                if (el) el.href = MAIN_SITE_URL;
-            });
-
-            ['header-dojo-link', 'cta-dojo-link', 'footer-dojo-link'].forEach(id => {
-                const el = document.getElementById(id);
-                if (el) el.href = QUIZ_DOJO_URL;
-            });
-
-            ['header-eiken-link', 'cta-eiken-link', 'footer-eiken-link'].forEach(id => {
-                const el = document.getElementById(id);
-                if (el) el.href = EIKEN_QUEST_URL;
-            });
-
-            ['header-lab-link', 'cta-lab-link', 'footer-lab-link'].forEach(id => {
-                const el = document.getElementById(id);
-                if (el) el.href = LAB_URL;
-            });
-
-            ['header-karte-link', 'cta-karte-link', 'footer-karte-link'].forEach(id => {
-                const el = document.getElementById(id);
-                if (el) el.href = KARTE_URL;
-            });
+            ['header-main-link', 'cta-main-link', 'footer-main-link'].forEach(id => { const el = document.getElementById(id); if (el) el.href = MAIN_SITE_URL; });
+            ['header-dojo-link', 'cta-dojo-link', 'footer-dojo-link'].forEach(id => { const el = document.getElementById(id); if (el) el.href = QUIZ_DOJO_URL; });
+            ['header-eiken-link', 'cta-eiken-link', 'footer-eiken-link'].forEach(id => { const el = document.getElementById(id); if (el) el.href = EIKEN_QUEST_URL; });
+            ['header-lab-link', 'cta-lab-link', 'footer-lab-link'].forEach(id => { const el = document.getElementById(id); if (el) el.href = LAB_URL; });
+            ['header-karte-link', 'cta-karte-link', 'footer-karte-link'].forEach(id => { const el = document.getElementById(id); if (el) el.href = KARTE_URL; });
+            ['header-daigaku-link', 'cta-daigaku-link', 'footer-daigaku-link'].forEach(id => { const el = document.getElementById(id); if (el) el.href = DAIGAKU_URL; });
         }
 
         function normalizePref(name) {
             if (!name) return '';
             const cleaned = String(name).replace(/[\s\u3000\u200B\uFEFF\r\n]/g, '');
-            for (const p of PREFECTURE_NAMES) {
-                if (cleaned.startsWith(p) || cleaned.includes(p)) {
-                    return p;
-                }
-            }
+            for (const p of PREFECTURE_NAMES) { if (cleaned.startsWith(p) || cleaned.includes(p)) return p; }
             return cleaned.replace(/(都|道|府|県)$/, '');
         }
 
         function cleanUrl(cell) {
             if (!cell) return '';
             let val = '';
-            if (cell.v !== undefined && cell.v !== null) {
-                val = String(cell.v);
-            } else if (cell.f !== undefined && cell.f !== null) {
-                val = String(cell.f);
-            }
+            if (cell.v !== undefined && cell.v !== null) val = String(cell.v);
+            else if (cell.f !== undefined && cell.f !== null) val = String(cell.f);
             val = val.replace(/[\s\u3000\u200B\uFEFF\r\n]/g, '');
             if (val === '-' || val === 'ー' || val === '―' || val === '－') return '';
             if (!val.startsWith('http://') && !val.startsWith('https://')) return '';
@@ -604,77 +529,47 @@
             setupSiteLinks();
             try {
                 let url = `https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID}/gviz/tq?tqx=out:json`;
-                if (SHEET_GID && SHEET_GID.trim() !== '') {
-                    url += `&gid=${SHEET_GID.trim()}`;
-                } else {
-                    url += `&sheet=偏差値`;
-                }
-
+                url += (SHEET_GID && SHEET_GID.trim() !== '') ? `&gid=${SHEET_GID.trim()}` : `&sheet=偏差値`;
                 const res = await fetch(url);
                 const text = await res.text();
                 const json = JSON.parse(text.substring(47).slice(0, -2));
                 const rows = json.table.rows;
-
                 prefDataMap.clear();
-
                 rows.forEach(r => {
                     const c = r.c || [];
                     const rawPref = c[0] ? (c[0].v ?? c[0].f ?? '') : '';
                     const prefStr = String(rawPref).trim();
                     if (!prefStr || prefStr === '都道府県' || prefStr.includes('見出し')) return;
-
-                    const prefKey = normalizePref(prefStr);
-                    const publicUrl = cleanUrl(c[1]);
-                    const privateUrl = cleanUrl(c[2]);
-                    const pastExamUrl = cleanUrl(c[3]);
-
-                    prefDataMap.set(prefKey, {
+                    prefDataMap.set(normalizePref(prefStr), {
                         fullName: prefStr,
-                        publicUrl: publicUrl,
-                        privateUrl: privateUrl,
-                        pastExamUrl: pastExamUrl
+                        publicUrl: cleanUrl(c[1]),
+                        privateUrl: cleanUrl(c[2]),
+                        pastExamUrl: cleanUrl(c[3])
                     });
                 });
-
                 renderMap();
                 renderMobileList();
                 enhanceAreaDirectoryLinks();
             } catch (err) {
-                document.getElementById('map-container').innerHTML = `
-                    <div data-nosnippet class="bg-red-50 border border-red-200 text-red-600 p-6 rounded-2xl text-center">
-                        データの読み込みに失敗しました。通信環境をご確認のうえ再読み込みしてください。
-                    </div>
-                `;
+                document.getElementById('map-container').innerHTML = `<div data-nosnippet class="bg-red-50 border border-red-200 text-red-600 p-6 rounded-2xl text-center">データの読み込みに失敗しました。通信環境をご確認のうえ再読み込みしてください。</div>`;
             }
         }
 
         function handleCharImgError(img) {
             const stage = img.dataset.stage || '0';
-            if (stage === '0') {
-                img.dataset.stage = '1';
-                img.src = `https://lh3.googleusercontent.com/d/${BANCHO_CHAR_ID}`;
-            } else {
-                img.style.display = 'none';
-                const fallbackIcon = img.nextElementSibling;
-                if (fallbackIcon) fallbackIcon.classList.remove('hidden');
-            }
+            if (stage === '0') { img.dataset.stage = '1'; img.src = `https://lh3.googleusercontent.com/d/${BANCHO_CHAR_ID}`; }
+            else { img.style.display = 'none'; const fi = img.nextElementSibling; if (fi) fi.classList.remove('hidden'); }
         }
 
         function renderMap() {
             const container = document.getElementById('map-container');
             let html = '<div class="japan-map-grid relative">';
-
             JAPAN_MAP_LAYOUT.forEach(item => {
                 const data = prefDataMap.get(normalizePref(item.name)) || { publicUrl: '', privateUrl: '', pastExamUrl: '' };
-                const hasPublic = data.publicUrl !== '';
-                const hasPrivate = data.privateUrl !== '';
-                const hasPastExam = data.pastExamUrl !== '';
+                const hasPublic = data.publicUrl !== '', hasPrivate = data.privateUrl !== '', hasPastExam = data.pastExamUrl !== '';
                 const style = REGION_STYLES[item.region] || REGION_STYLES["関東"];
-
                 const colStyle = `grid-column: ${item.col} ${item.span ? `/ span ${item.span}` : ''}; grid-row: ${item.row};`;
-                const pubTrack = `${item.name}｜公立高校 偏差値PDF`;
-                const privTrack = `${item.name}｜私立高校 偏差値PDF`;
-                const pastTrack = `${item.name}｜公立入試 過去問`;
+                const pubTrack = `${item.name}｜公立高校 偏差値PDF`, privTrack = `${item.name}｜私立高校 偏差値PDF`, pastTrack = `${item.name}｜公立入試 過去問`;
                 const okinawaRing = item.name === '沖縄' ? 'ring-2 ring-dashed ring-sky-400/70 ring-offset-4 ring-offset-sky-100/80' : '';
 
                 html += `
@@ -683,45 +578,15 @@
                             <span class="w-1.5 h-1.5 rounded-full ${style.dot} flex-shrink-0"></span>
                             <span>${item.name}</span>
                         </div>
-
                         <div class="space-y-1">
                             <div class="grid grid-cols-2 gap-1 text-[10px] font-bold">
-                                ${hasPublic ? `
-                                    <a href="${data.publicUrl}" target="_blank" rel="noopener noreferrer" onclick="trackHensachiPdf(this)" data-pdf-name="${escapeAttr(pubTrack)}" data-pdf-type="公立高校" class="bg-indigo-100/95 hover:bg-indigo-200 text-indigo-800 border border-indigo-300/80 rounded-lg py-1 text-center shadow-[0_1px_2px_rgba(79,70,229,0.08)] transition" title="${item.name} 公立高校 偏差値PDFを開く">
-                                        公立
-                                    </a>
-                                ` : `
-                                    <span class="bg-white/60 text-slate-300 border border-slate-200/60 rounded-lg py-1 text-center cursor-not-allowed select-none" title="${item.name} 公立高校偏差値は準備中です">
-                                        ―
-                                    </span>
-                                `}
-
-                                ${hasPrivate ? `
-                                    <a href="${data.privateUrl}" target="_blank" rel="noopener noreferrer" onclick="trackHensachiPdf(this)" data-pdf-name="${escapeAttr(privTrack)}" data-pdf-type="私立高校" class="bg-amber-100/95 hover:bg-amber-200 text-amber-800 border border-amber-300/80 rounded-lg py-1 text-center shadow-[0_1px_2px_rgba(217,119,6,0.08)] transition" title="${item.name} 私立高校 偏差値PDFを開く">
-                                        私立
-                                    </a>
-                                ` : `
-                                    <span class="bg-white/60 text-slate-300 border border-slate-200/60 rounded-lg py-1 text-center cursor-not-allowed select-none" title="${item.name} 私立高校偏差値は準備中です">
-                                        ―
-                                    </span>
-                                `}
+                                ${hasPublic ? `<a href="${data.publicUrl}" target="_blank" rel="noopener noreferrer" onclick="trackHensachiPdf(this)" data-pdf-name="${escapeAttr(pubTrack)}" data-pdf-type="公立高校" class="bg-indigo-100/95 hover:bg-indigo-200 text-indigo-800 border border-indigo-300/80 rounded-lg py-1 text-center shadow-[0_1px_2px_rgba(79,70,229,0.08)] transition" title="${item.name} 公立高校 偏差値PDFを開く">公立</a>` : `<span class="bg-white/60 text-slate-300 border border-slate-200/60 rounded-lg py-1 text-center cursor-not-allowed select-none" title="${item.name} 公立高校偏差値は準備中です">―</span>`}
+                                ${hasPrivate ? `<a href="${data.privateUrl}" target="_blank" rel="noopener noreferrer" onclick="trackHensachiPdf(this)" data-pdf-name="${escapeAttr(privTrack)}" data-pdf-type="私立高校" class="bg-amber-100/95 hover:bg-amber-200 text-amber-800 border border-amber-300/80 rounded-lg py-1 text-center shadow-[0_1px_2px_rgba(217,119,6,0.08)] transition" title="${item.name} 私立高校 偏差値PDFを開く">私立</a>` : `<span class="bg-white/60 text-slate-300 border border-slate-200/60 rounded-lg py-1 text-center cursor-not-allowed select-none" title="${item.name} 私立高校偏差値は準備中です">―</span>`}
                             </div>
-
-                            ${hasPastExam ? `
-                                <a href="${data.pastExamUrl}" target="_blank" rel="noopener noreferrer" onclick="trackHensachiPdf(this)" data-pdf-name="${escapeAttr(pastTrack)}" data-pdf-type="公立過去問" class="block w-full bg-emerald-100/95 hover:bg-emerald-200 text-emerald-800 border border-emerald-300/80 rounded-lg py-1 text-center text-[10px] font-bold shadow-[0_1px_2px_rgba(5,150,105,0.08)] transition tracking-tight" title="${item.name} 公立高校入試 過去問（公式サイト）を開く">
-                                    <i class="fa-solid fa-file-lines mr-0.5 text-[9px] text-emerald-600"></i>過去問
-                                </a>
-                            ` : `
-                                <span class="block w-full bg-slate-100/85 text-slate-400 border border-slate-200/80 rounded-lg py-1 text-center text-[9.5px] font-bold cursor-not-allowed select-none tracking-tighter" title="${item.name} 公立高校入試 過去問リンクは現在確認中です">
-                                    過去問 確認中
-                                </span>
-                            `}
+                            ${hasPastExam ? `<a href="${data.pastExamUrl}" target="_blank" rel="noopener noreferrer" onclick="trackHensachiPdf(this)" data-pdf-name="${escapeAttr(pastTrack)}" data-pdf-type="公立過去問" class="block w-full bg-emerald-100/95 hover:bg-emerald-200 text-emerald-800 border border-emerald-300/80 rounded-lg py-1 text-center text-[10px] font-bold shadow-[0_1px_2px_rgba(5,150,105,0.08)] transition tracking-tight" title="${item.name} 公立高校入試 過去問（公式サイト）を開く"><i class="fa-solid fa-file-lines mr-0.5 text-[9px] text-emerald-600"></i>過去問</a>` : `<span class="block w-full bg-slate-100/85 text-slate-400 border border-slate-200/80 rounded-lg py-1 text-center text-[9.5px] font-bold cursor-not-allowed select-none tracking-tighter" title="${item.name} 公立高校入試 過去問リンクは現在確認中です">過去問 確認中</span>`}
                         </div>
-                    </div>
-                `;
+                    </div>`;
             });
-
-            // 右下海上エリア：プリント番長ワンポイントアイコン
             html += `
                 <div style="grid-column: 8 / span 4; grid-row: 10 / span 3;" class="flex items-end justify-end p-2 pointer-events-none select-none">
                     <div class="animate-bob flex items-center gap-3 bg-white/90 backdrop-blur-sm border-2 border-sky-300 rounded-3xl px-4 py-3 shadow-md pointer-events-auto">
@@ -731,14 +596,10 @@
                         </div>
                         <div class="text-left">
                             <span class="inline-block bg-indigo-600 text-white text-[10px] font-black px-2 py-0.5 rounded-full mb-1">プリント番長</span>
-                            <p class="text-xs font-black text-slate-800 leading-snug">
-                                志望校の偏差値と<br>公式過去問をチェック！
-                            </p>
+                            <p class="text-xs font-black text-slate-800 leading-snug">志望校の偏差値と<br>公式過去問をチェック！</p>
                         </div>
                     </div>
-                </div>
-            `;
-
+                </div>`;
             html += '</div>';
             container.innerHTML = html;
         }
@@ -746,48 +607,29 @@
         function renderMobileList() {
             const container = document.getElementById('region-list-mobile');
             const regions = ["北海道・東北", "関東", "中部", "近畿", "中国", "四国", "九州・沖縄"];
-
             let html = '';
             regions.forEach(reg => {
                 const prefs = JAPAN_MAP_LAYOUT.filter(p => p.region === reg);
                 const style = REGION_STYLES[reg] || REGION_STYLES["関東"];
                 html += `
                     <div class="${style.box} rounded-2xl border-2 p-4 shadow-sm">
-                        <h3 class="font-black text-xs ${style.boxHeading} border-b pb-1.5 mb-2.5 flex items-center gap-1.5">
-                            <span class="w-2.5 h-2.5 rounded-full ${style.dot}"></span>
-                            <span>${reg}</span>
-                        </h3>
+                        <h3 class="font-black text-xs ${style.boxHeading} border-b pb-1.5 mb-2.5 flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full ${style.dot}"></span><span>${reg}</span></h3>
                         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
                             ${prefs.map(p => {
                                 const data = prefDataMap.get(normalizePref(p.name)) || { publicUrl: '', privateUrl: '', pastExamUrl: '' };
-                                const hasPub = data.publicUrl !== '';
-                                const hasPriv = data.privateUrl !== '';
-                                const hasPast = data.pastExamUrl !== '';
-                                const pubTrack = `${p.name}｜公立高校 偏差値PDF`;
-                                const privTrack = `${p.name}｜私立高校 偏差値PDF`;
-                                const pastTrack = `${p.name}｜公立入試 過去問`;
+                                const hasPub = data.publicUrl !== '', hasPriv = data.privateUrl !== '', hasPast = data.pastExamUrl !== '';
                                 return `
                                     <div class="bg-white border border-slate-200/90 p-2 rounded-xl flex flex-col gap-1.5 shadow-sm">
-                                        <div class="flex items-center justify-between">
-                                            <span class="text-xs font-black text-slate-800">${p.name}</span>
-                                        </div>
+                                        <div class="flex items-center justify-between"><span class="text-xs font-black text-slate-800">${p.name}</span></div>
                                         <div class="grid grid-cols-2 gap-1 text-[11px] font-bold">
-                                            ${hasPub ? `<a href="${data.publicUrl}" target="_blank" rel="noopener noreferrer" onclick="trackHensachiPdf(this)" data-pdf-name="${escapeAttr(pubTrack)}" data-pdf-type="公立高校" class="bg-indigo-100 hover:bg-indigo-200 text-indigo-800 border border-indigo-300/80 py-1 rounded-lg text-center transition">公立</a>` : `<span class="bg-slate-50 text-slate-300 border border-slate-200/60 py-1 rounded-lg text-center">―</span>`}
-                                            ${hasPriv ? `<a href="${data.privateUrl}" target="_blank" rel="noopener noreferrer" onclick="trackHensachiPdf(this)" data-pdf-name="${escapeAttr(privTrack)}" data-pdf-type="私立高校" class="bg-amber-100 hover:bg-amber-200 text-amber-800 border border-amber-300/80 py-1 rounded-lg text-center transition">私立</a>` : `<span class="bg-slate-50 text-slate-300 border border-slate-200/60 py-1 rounded-lg text-center">―</span>`}
+                                            ${hasPub ? `<a href="${data.publicUrl}" target="_blank" rel="noopener noreferrer" onclick="trackHensachiPdf(this)" data-pdf-name="${escapeAttr(p.name + '｜公立高校 偏差値PDF')}" data-pdf-type="公立高校" class="bg-indigo-100 hover:bg-indigo-200 text-indigo-800 border border-indigo-300/80 py-1 rounded-lg text-center transition">公立</a>` : `<span class="bg-slate-50 text-slate-300 border border-slate-200/60 py-1 rounded-lg text-center">―</span>`}
+                                            ${hasPriv ? `<a href="${data.privateUrl}" target="_blank" rel="noopener noreferrer" onclick="trackHensachiPdf(this)" data-pdf-name="${escapeAttr(p.name + '｜私立高校 偏差値PDF')}" data-pdf-type="私立高校" class="bg-amber-100 hover:bg-amber-200 text-amber-800 border border-amber-300/80 py-1 rounded-lg text-center transition">私立</a>` : `<span class="bg-slate-50 text-slate-300 border border-slate-200/60 py-1 rounded-lg text-center">―</span>`}
                                         </div>
-                                        ${hasPast ? `
-                                            <a href="${data.pastExamUrl}" target="_blank" rel="noopener noreferrer" onclick="trackHensachiPdf(this)" data-pdf-name="${escapeAttr(pastTrack)}" data-pdf-type="公立過去問" class="block w-full bg-emerald-100 hover:bg-emerald-200 text-emerald-800 border border-emerald-300/80 py-1 rounded-lg text-center text-[10px] font-bold transition">
-                                                <i class="fa-solid fa-file-lines mr-0.5 text-[9px] text-emerald-600"></i>過去問
-                                            </a>
-                                        ` : `
-                                            <span class="block w-full bg-slate-100 text-slate-400 border border-slate-200/80 py-1 rounded-lg text-center text-[10px] font-bold">過去問 確認中</span>
-                                        `}
-                                    </div>
-                                `;
+                                        ${hasPast ? `<a href="${data.pastExamUrl}" target="_blank" rel="noopener noreferrer" onclick="trackHensachiPdf(this)" data-pdf-name="${escapeAttr(p.name + '｜公立入試 過去問')}" data-pdf-type="公立過去問" class="block w-full bg-emerald-100 hover:bg-emerald-200 text-emerald-800 border border-emerald-300/80 py-1 rounded-lg text-center text-[10px] font-bold transition"><i class="fa-solid fa-file-lines mr-0.5 text-[9px] text-emerald-600"></i>過去問</a>` : `<span class="block w-full bg-slate-100 text-slate-400 border border-slate-200/80 py-1 rounded-lg text-center text-[10px] font-bold">過去問 確認中</span>`}
+                                    </div>`;
                             }).join('')}
                         </div>
-                    </div>
-                `;
+                    </div>`;
             });
             container.innerHTML = html;
         }
