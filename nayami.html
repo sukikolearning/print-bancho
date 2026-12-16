@@ -13,7 +13,7 @@
   <meta property="og:description" content="みんなの悩みが集まるほど木が育ち「知恵の実」が増えていく！実を触ると解決策とアクションプランが見える、お悩み解決＆A4印刷サイト。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sukikolearning.github.io/print-bancho/nayami.html">
-  <meta property="og:image" content="https://sukikolearning.github.io/print-bancho/banner_main.jpeg">
+  <meta property="og:image" content="https://sukikolearning.github.io/print-bancho/banner_nayami.jpeg">
   <meta property="og:site_name" content="プリント番長">
 
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-M9QV93TN');</script>
@@ -58,31 +58,14 @@
     @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap');
     html { scroll-behavior: smooth; }
     body { font-family: 'Noto Sans JP', sans-serif; background-color: #f8fafc; color: #0f172a; }
-
-    @keyframes fruitSway {
-      0%, 100% { transform: rotate(-2.2deg); }
-      50% { transform: rotate(2.2deg); }
-    }
-    .tree-fruit-node {
-      cursor: pointer;
-      transition: opacity 0.25s ease, transform 0.2s ease;
-    }
-    .tree-fruit-node:hover {
-      transform: scale(1.28);
-    }
-    .tree-fruit-active circle.fruit-body {
-      stroke: #fbbf24;
-      stroke-width: 3px;
-    }
+    .tree-fruit-node { cursor: pointer; transition: opacity 0.25s ease, transform 0.2s ease; }
+    .tree-fruit-node:hover { transform: scale(1.28); }
+    .tree-fruit-active circle.fruit-body { stroke: #fbbf24; stroke-width: 3px; }
     @keyframes goldPulse {
       0%, 100% { filter: drop-shadow(0 0 4px rgba(251, 191, 36, 0.7)); }
       50% { filter: drop-shadow(0 0 12px rgba(245, 158, 11, 1)); }
     }
-    .golden-fruit-glow {
-      animation: goldPulse 2.4s ease-in-out infinite;
-      cursor: pointer;
-    }
-
+    .golden-fruit-glow { animation: goldPulse 2.4s ease-in-out infinite; cursor: pointer; }
     @media print {
       @page { size: A4 portrait; margin: 10mm 11mm; }
       body { background: #ffffff !important; color: #0f172a !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
@@ -104,7 +87,7 @@
           <div class="leading-tight min-w-0">
             <div class="flex items-center gap-1.5">
               <span class="font-black text-base sm:text-lg text-slate-900 tracking-tight truncate">プリント番長</span>
-              <span class="bg-emerald-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shrink-0">Ver.1.1</span>
+              <span class="bg-emerald-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shrink-0">Ver.1.2</span>
             </div>
             <p class="text-[10px] sm:text-xs text-emerald-700 font-bold truncate">番長のお悩み相談「知恵の木」</p>
           </div>
@@ -134,6 +117,13 @@
       </nav>
     </div>
   </header>
+
+  <!-- トップメイン画像（ヘッダー直下・他ページ統一デザイン） -->
+  <section class="no-print w-full bg-gradient-to-r from-emerald-950 via-teal-900 to-emerald-950 border-b-4 border-amber-400 shadow-md">
+    <div class="max-w-5xl mx-auto overflow-hidden">
+      <img src="https://sukikolearning.github.io/print-bancho/banner_nayami.jpeg" alt="番長のお悩み相談「知恵の木」〜ひとりの悩みを、みんなの知恵に〜" class="w-full h-auto block select-none" onerror="this.closest('section').style.display='none'">
+    </div>
+  </section>
 
   <main class="no-print flex-1 max-w-6xl w-full mx-auto px-3 sm:px-6 py-4 sm:py-6 space-y-6">
 
@@ -184,9 +174,8 @@
       <div id="category-tabs" class="flex flex-wrap gap-1.5 pt-1 border-t border-slate-100"></div>
     </section>
 
-    <!-- 3. ★ メインビジュアル：育つ「知恵の木」インタラクティブステージ ★ -->
+    <!-- 3. 育つ「知恵の木」インタラクティブステージ -->
     <section id="tree-section" class="bg-white border-2 border-emerald-200 rounded-3xl shadow-md overflow-hidden">
-      <!-- 成長ゲージヘッダー -->
       <div class="bg-gradient-to-r from-emerald-50 via-teal-50 to-amber-50 border-b border-emerald-200/80 px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
         <div class="flex items-center gap-2.5">
           <span id="tree-stage-emoji" class="text-2xl">🌱</span>
@@ -209,7 +198,6 @@
         </div>
       </div>
 
-      <!-- 木のビジュアル本体（SVG ＋ ホバープレビューカード） -->
       <div id="wisdom-tree-stage" class="relative w-full bg-gradient-to-b from-sky-50 via-emerald-50/40 to-emerald-100/60 select-none overflow-hidden">
         <div id="nayami-loading" data-nosnippet class="py-24 text-center text-slate-500 text-sm font-bold">
           <i class="fa-solid fa-spinner fa-spin text-2xl text-emerald-600 mb-2 block"></i>
@@ -223,7 +211,6 @@
         <div id="tree-svg-wrap" class="hidden relative w-full max-w-4xl mx-auto">
           <svg id="wisdom-tree-svg" viewBox="0 0 800 500" class="w-full h-auto block"></svg>
 
-          <!-- ホバー／タップ時のプレビュー吹き出しカード -->
           <div id="tree-hover-card" class="hidden absolute z-30 w-72 sm:w-80 bg-white/98 backdrop-blur border-2 border-emerald-500 rounded-2xl shadow-2xl p-3.5 text-left transition-all duration-150">
             <div class="flex items-start justify-between gap-2 mb-1.5">
               <div id="hover-badges" class="flex flex-wrap gap-1 text-[10px] font-black"></div>
@@ -249,7 +236,6 @@
           </div>
         </div>
 
-        <!-- 凡例＆金の知恵の実の予告フッター -->
         <div class="bg-white/85 backdrop-blur border-t border-emerald-200/80 px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px]">
           <div id="tree-legend" class="flex flex-wrap items-center gap-2.5 font-bold text-slate-600">
             <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-blue-500 inline-block"></span>勉強・成績</span>
@@ -267,7 +253,7 @@
       </div>
     </section>
 
-    <!-- 4. ★ 黄金ルール（公開状態の共通原則が1つ以上ある時だけ自動で解禁表示） ★ -->
+    <!-- 4. 黄金ルール（公開されている原則がある時のみ表示） -->
     <section id="principles-section" class="hidden bg-gradient-to-br from-amber-50 via-white to-yellow-50 border-2 border-amber-300 rounded-3xl p-5 sm:p-6 shadow-sm space-y-4">
       <div class="flex flex-wrap items-center justify-between gap-3 border-b border-amber-200 pb-3">
         <div>
@@ -293,7 +279,7 @@
       </div>
     </section>
 
-    <!-- 5. テキストでも一覧で探せる「実のリスト」（折りたたみ・またはコンパクト一覧） -->
+    <!-- 5. 悩みと解決策リスト -->
     <section class="space-y-3">
       <div class="flex items-center justify-between">
         <h2 class="text-base sm:text-lg font-black text-slate-800 flex items-center gap-2">
@@ -307,7 +293,7 @@
       <div id="nayami-results-container"></div>
     </section>
 
-    <!-- 6. 匿名お悩み投稿フォーム（悩みの種を送る） -->
+    <!-- 6. 匿名お悩み投稿フォーム -->
     <section id="submit-section" class="bg-gradient-to-br from-amber-50 via-white to-emerald-50 border-2 border-amber-300 rounded-3xl p-5 sm:p-8 shadow-sm space-y-5">
       <div class="flex flex-col sm:flex-row items-center gap-4 border-b border-amber-200 pb-4">
         <img id="submit-char-img" alt="プリント番長" class="w-16 h-16 rounded-2xl bg-white border-2 border-amber-300 p-1 object-contain shrink-0" referrerpolicy="no-referrer">
@@ -403,7 +389,7 @@
       <a href="daigaku.html" class="hover:text-indigo-300">🧭 大学羅針盤</a>
       <span class="text-emerald-300">🌳 知恵の木</span>
     </div>
-    <p>&copy; プリント番長｜番長のお悩み相談「知恵の木」 Ver.1.1</p>
+    <p>&copy; プリント番長｜番長のお悩み相談「知恵の木」 Ver.1.2</p>
   </footer>
 
   <!-- 詳細モーダル -->
@@ -588,7 +574,6 @@
         document.getElementById('nayami-loading').classList.add('hidden');
         document.getElementById('tree-svg-wrap').classList.remove('hidden');
 
-        // 黄金ルール（公開されている原則がある場合のみ解禁表示）
         if (allPrinciples.length > 0) {
           document.getElementById('principles-section').classList.remove('hidden');
           document.getElementById('golden-seed-hint').innerHTML = `✨ 幹の「金の知恵の実（${allPrinciples.length}個の黄金ルール）」が芽吹きました！`;
@@ -631,14 +616,12 @@
       document.getElementById('tree-growth-bar').style.width = `${pct}%`;
     }
 
-    // ==================== ★ 知恵の木 SVG 描画エンジン ★ ====================
     function renderWisdomTreeSvg() {
       const svg = document.getElementById('wisdom-tree-svg');
       const tot = allKnowledge.length;
       const st = getTreeGrowthStage(tot);
       const matchSet = new Set(filteredKnowledge.map(k => k.id));
 
-      // 葉のクラスタ（成長レベルごとに大きく・豊かに）
       const clouds = [
         { x: st.cx, y: st.cy, rx: st.rx, ry: st.ry, c: '#34d399', op: 0.35 },
         { x: st.cx - st.rx * 0.42, y: st.cy + st.ry * 0.14, rx: st.rx * 0.62, ry: st.ry * 0.65, c: '#10b981', op: 0.72 },
@@ -647,7 +630,6 @@
         { x: st.cx, y: st.cy + 10, rx: st.rx * 0.82, ry: st.ry * 0.72, c: '#047857', op: 0.78 }
       ];
 
-      // 幹と枝（成長レベルに応じて太く・広く）
       const halfT = st.trunkW / 2;
       const trunkTopY = st.cy + st.ry * 0.35;
       const trunkPath = `M ${400 - halfT * 1.6} 448 Q ${400 - halfT * 0.9} 375 ${400 - halfT * 0.65} ${trunkTopY} L ${400 + halfT * 0.65} ${trunkTopY} Q ${400 + halfT * 0.9} 375 ${400 + halfT * 1.6} 448 Z`;
@@ -658,7 +640,6 @@
         <path d="M 400 ${trunkTopY + 10} Q 395 ${st.cy + 10} 400 ${st.cy - st.ry * 0.35}" fill="none" stroke="#78350f" stroke-width="${branchStroke * 0.8}" stroke-linecap="round"/>
       `;
 
-      // 悩みの実（黄金角137.508°のらせん配置：最大1,000個まで美しく重ならず配置）
       const maxPlot = Math.min(tot, 1000);
       let fruitsSvg = '';
       for (let i = 0; i < maxPlot; i++) {
@@ -688,11 +669,9 @@
           </g>`;
       }
 
-      // 幹の「金の知恵の実」（原則が公開されている時だけ幹の中心に描画！）
       let goldenFruitsSvg = '';
       if (allPrinciples.length > 0) {
-        const gShow = allPrinciples.slice(0, 10);
-        goldenFruitsSvg = gShow.map((p, idx) => {
+        goldenFruitsSvg = allPrinciples.slice(0, 10).map((p, idx) => {
           const gy = Math.min(410, trunkTopY + 35 + idx * 14);
           const gx = 400 + (idx % 2 === 0 ? -10 : 10);
           return `
@@ -704,12 +683,7 @@
       }
 
       svg.innerHTML = `
-        <defs>
-          <radialGradient id="sunGlow" cx="50%" cy="35%" r="55%">
-            <stop offset="0%" stop-color="#fef08a" stop-opacity="0.55"/>
-            <stop offset="100%" stop-color="#fef08a" stop-opacity="0"/>
-          </radialGradient>
-        </defs>
+        <defs><radialGradient id="sunGlow" cx="50%" cy="35%" r="55%"><stop offset="0%" stop-color="#fef08a" stop-opacity="0.55"/><stop offset="100%" stop-color="#fef08a" stop-opacity="0"/></radialGradient></defs>
         ${st.lv >= 3 ? `<circle cx="400" cy="200" r="320" fill="url(#sunGlow)"/>` : ''}
         <ellipse cx="400" cy="465" rx="380" ry="42" fill="#86efac" fill-opacity="0.65"/>
         <ellipse cx="400" cy="448" rx="75" ry="12" fill="#15803d" fill-opacity="0.22"/>
@@ -728,84 +702,44 @@
       activeHoverId = kid;
       const card = document.getElementById('tree-hover-card');
       const roleCls = k.role === '保護者' ? 'bg-amber-100 text-amber-900' : 'bg-sky-100 text-sky-900';
-      document.getElementById('hover-badges').innerHTML = `
-        <span class="px-2 py-0.5 rounded ${roleCls}">${esc(k.role)}</span>
-        <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">${esc(k.category)}</span>
-      `;
+      document.getElementById('hover-badges').innerHTML = `<span class="px-2 py-0.5 rounded ${roleCls}">${esc(k.role)}</span><span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">${esc(k.category)}</span>`;
       document.getElementById('hover-title').textContent = k.title;
       document.getElementById('hover-concept').textContent = k.concept || k.summary;
       document.getElementById('hover-action').textContent = k.firstStep || (k.steps[0] || '');
       document.getElementById('hover-open-btn').onclick = () => openDetailModal(k.id);
       document.getElementById('hover-print-btn').onclick = () => openKnowledgePrintPreview(k.id);
 
-      const xPct = (fx / 800) * 100;
-      const yPct = (fy / 500) * 100;
+      const xPct = (fx / 800) * 100, yPct = (fy / 500) * 100;
       if (window.innerWidth < 640) {
-        card.style.left = '50%';
-        card.style.right = 'auto';
-        card.style.top = 'auto';
-        card.style.bottom = '8px';
-        card.style.transform = 'translateX(-50%)';
+        card.style.left = '50%'; card.style.right = 'auto'; card.style.top = 'auto'; card.style.bottom = '8px'; card.style.transform = 'translateX(-50%)';
       } else {
-        card.style.bottom = 'auto';
-        card.style.transform = 'none';
-        if (xPct > 52) {
-          card.style.left = 'auto';
-          card.style.right = `${Math.max(4, 100 - xPct + 3)}%`;
-        } else {
-          card.style.right = 'auto';
-          card.style.left = `${Math.max(4, xPct + 3)}%`;
-        }
+        card.style.bottom = 'auto'; card.style.transform = 'none';
+        if (xPct > 52) { card.style.left = 'auto'; card.style.right = `${Math.max(4, 100 - xPct + 3)}%`; }
+        else { card.style.right = 'auto'; card.style.left = `${Math.max(4, xPct + 3)}%`; }
         card.style.top = `${Math.min(52, Math.max(6, yPct - 10))}%`;
       }
       card.classList.remove('hidden');
     }
 
-    function hideTreeHoverCard() {
-      activeHoverId = '';
-      document.getElementById('tree-hover-card').classList.add('hidden');
-    }
-
-    function onFruitHover(kid, fx, fy) {
-      if (window.matchMedia('(hover: hover)').matches) {
-        showTreeHoverCard(kid, fx, fy);
-      }
-    }
-
+    function hideTreeHoverCard() { activeHoverId = ''; document.getElementById('tree-hover-card').classList.add('hidden'); }
+    function onFruitHover(kid, fx, fy) { if (window.matchMedia('(hover: hover)').matches) showTreeHoverCard(kid, fx, fy); }
     function onFruitClick(kid, fx, fy, ev) {
       if (ev) ev.stopPropagation();
       const cardHidden = document.getElementById('tree-hover-card').classList.contains('hidden');
-      if (!window.matchMedia('(hover: hover)').matches && (cardHidden || activeHoverId !== kid)) {
-        showTreeHoverCard(kid, fx, fy);
-        return;
-      }
+      if (!window.matchMedia('(hover: hover)').matches && (cardHidden || activeHoverId !== kid)) { showTreeHoverCard(kid, fx, fy); return; }
       openDetailModal(kid);
     }
 
-    // ==================== 原則・絞り込み・リスト描画 ====================
     function renderPrinciples() {
-      const grid = document.getElementById('principles-grid');
-      grid.innerHTML = allPrinciples.map(p => {
-        const active = currentPrincipleId === p.id;
-        const count = allKnowledge.filter(k => k.principleId === p.id).length;
+      document.getElementById('principles-grid').innerHTML = allPrinciples.map(p => {
+        const active = currentPrincipleId === p.id, count = allKnowledge.filter(k => k.principleId === p.id).length;
         const badgeCls = p.target === '保護者' ? 'bg-amber-100 text-amber-800' : (p.target === '生徒' ? 'bg-sky-100 text-sky-800' : 'bg-emerald-100 text-emerald-800');
-        return `
-          <button type="button" onclick="selectPrincipleFilter('${esc(p.id)}')" class="text-left p-3 rounded-2xl border-2 transition cursor-pointer flex flex-col justify-between gap-1.5 ${active ? 'bg-amber-50 border-amber-500 shadow-md ring-2 ring-amber-200' : 'bg-white hover:bg-amber-50/50 border-amber-200'}">
-            <div>
-              <div class="flex items-center justify-between gap-1 mb-1">
-                <span class="text-[10px] font-black px-2 py-0.5 rounded-full ${badgeCls}">${esc(p.target)}</span>
-                <span class="text-[10px] font-bold text-slate-400">${count}件</span>
-              </div>
-              <div class="font-black text-xs text-slate-900 leading-snug">${esc(p.title)}</div>
-            </div>
-            <p class="text-[10.5px] text-slate-600 leading-snug line-clamp-2">${esc(p.summary)}</p>
-          </button>`;
+        return `<button type="button" onclick="selectPrincipleFilter('${esc(p.id)}')" class="text-left p-3 rounded-2xl border-2 transition cursor-pointer flex flex-col justify-between gap-1.5 ${active ? 'bg-amber-50 border-amber-500 shadow-md ring-2 ring-amber-200' : 'bg-white hover:bg-amber-50/50 border-amber-200'}"><div><div class="flex items-center justify-between gap-1 mb-1"><span class="text-[10px] font-black px-2 py-0.5 rounded-full ${badgeCls}">${esc(p.target)}</span><span class="text-[10px] font-bold text-slate-400">${count}件</span></div><div class="font-black text-xs text-slate-900 leading-snug">${esc(p.title)}</div></div><p class="text-[10.5px] text-slate-600 leading-snug line-clamp-2">${esc(p.summary)}</p></button>`;
       }).join('');
     }
 
     function selectPrincipleFilter(pid) {
-      currentPrincipleId = (currentPrincipleId === pid) ? '' : pid;
-      renderPrinciples();
+      currentPrincipleId = (currentPrincipleId === pid) ? '' : pid; renderPrinciples();
       const bar = document.getElementById('active-principle-bar');
       if (currentPrincipleId) {
         const p = allPrinciples.find(x => x.id === currentPrincipleId);
@@ -814,13 +748,7 @@
       } else bar.classList.add('hidden');
       applyNayamiFilters(true);
     }
-
-    function clearPrincipleFilter() {
-      currentPrincipleId = '';
-      document.getElementById('active-principle-bar').classList.add('hidden');
-      renderPrinciples();
-      applyNayamiFilters(true);
-    }
+    function clearPrincipleFilter() { currentPrincipleId = ''; document.getElementById('active-principle-bar').classList.add('hidden'); renderPrinciples(); applyNayamiFilters(true); }
 
     function renderCategoryTabs() {
       document.getElementById('category-tabs').innerHTML = CATEGORIES.map(c => {
@@ -828,14 +756,12 @@
         return `<button type="button" onclick="setCategoryFilter('${esc(c.id)}')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold border transition cursor-pointer ${active ? 'bg-emerald-600 text-white border-emerald-700 shadow-sm' : 'bg-white hover:bg-emerald-50 text-slate-700 border-slate-200'}">${c.icon} ${esc(c.label)}</button>`;
       }).join('');
     }
-
     function updateRoleTabsUI() {
       document.querySelectorAll('.role-btn').forEach(btn => {
         const active = btn.dataset.role === currentRole;
         btn.className = `role-btn px-3 py-1.5 rounded-lg text-xs font-black border transition cursor-pointer ${active ? 'bg-slate-900 text-amber-300 border-slate-900 shadow-sm' : 'bg-white hover:bg-slate-50 text-slate-700 border-slate-200'}`;
       });
     }
-
     function setRoleFilter(r) { currentRole = r; updateRoleTabsUI(); applyNayamiFilters(true); }
     function setCategoryFilter(c) { currentCategory = c; renderCategoryTabs(); applyNayamiFilters(true); }
     function debouncedApplyNayamiFilters() { if (keywordTimer) clearTimeout(keywordTimer); keywordTimer = setTimeout(() => applyNayamiFilters(true), 200); }
@@ -843,8 +769,7 @@
       currentRole = 'all'; currentCategory = 'all'; currentPrincipleId = '';
       document.getElementById('nayami-keyword').value = '';
       document.getElementById('active-principle-bar').classList.add('hidden');
-      hideTreeHoverCard();
-      updateRoleTabsUI(); renderCategoryTabs();
+      hideTreeHoverCard(); updateRoleTabsUI(); renderCategoryTabs();
       if (allPrinciples.length > 0) renderPrinciples();
       applyNayamiFilters(true);
     }
@@ -852,24 +777,19 @@
     function applyNayamiFilters(resetLimit = true) {
       if (resetLimit) visibleLimit = 20;
       const kw = document.getElementById('nayami-keyword').value.trim().toLowerCase();
-
       filteredKnowledge = allKnowledge.filter(k => {
         if (currentPrincipleId && k.principleId !== currentPrincipleId) return false;
         if (currentRole !== 'all') {
-          if (currentRole === '学生') {
-            if (!['小学生', '中学生', '高校生', '中高生', '共通'].includes(k.role)) return false;
-          } else if (currentRole === '中学生' || currentRole === '高校生') {
-            if (k.role !== currentRole && k.role !== '中高生' && k.role !== '共通') return false;
-          } else if (k.role !== currentRole && k.role !== '共通') return false;
+          if (currentRole === '学生') { if (!['小学生', '中学生', '高校生', '中高生', '共通'].includes(k.role)) return false; }
+          else if (currentRole === '中学生' || currentRole === '高校生') { if (k.role !== currentRole && k.role !== '中高生' && k.role !== '共通') return false; }
+          else if (k.role !== currentRole && k.role !== '共通') return false;
         }
         if (currentCategory !== 'all' && k.category !== currentCategory) return false;
         if (kw && !k.searchHay.includes(kw)) return false;
         return true;
       });
-
       document.getElementById('nayami-count-badge').textContent = filteredKnowledge.length;
-      renderWisdomTreeSvg();
-      renderKnowledgeList();
+      renderWisdomTreeSvg(); renderKnowledgeList();
     }
 
     function toggleTextList() {
@@ -877,75 +797,30 @@
       document.getElementById('nayami-results-container').classList.toggle('hidden', !listExpanded);
       document.getElementById('toggle-list-btn').textContent = listExpanded ? 'リストを隠す ▲' : 'リストを開く ▼';
     }
-
     function showMoreNayami() { visibleLimit += 20; renderKnowledgeList(); }
 
     function renderKnowledgeList() {
       const container = document.getElementById('nayami-results-container');
       if (!filteredKnowledge.length) {
-        container.innerHTML = `
-          <div class="bg-white border border-slate-200 rounded-2xl p-8 text-center space-y-3">
-            <div class="text-3xl">🌱</div>
-            <p class="font-bold text-slate-800 text-sm">条件に一致する「知恵の実」がまだありません</p>
-            <div class="flex flex-wrap justify-center gap-2">
-              <button type="button" onclick="resetNayamiFilters()" class="bg-slate-200 text-slate-800 text-xs font-bold px-4 py-2 rounded-xl cursor-pointer">条件リセット</button>
-              <a href="#submit-section" class="bg-amber-400 text-slate-950 text-xs font-black px-4 py-2 rounded-xl">📮 この悩みを投稿する</a>
-            </div>
-          </div>`;
+        container.innerHTML = `<div class="bg-white border border-slate-200 rounded-2xl p-8 text-center space-y-3"><div class="text-3xl">🌱</div><p class="font-bold text-slate-800 text-sm">条件に一致する「知恵の実」がまだありません</p><div class="flex flex-wrap justify-center gap-2"><button type="button" onclick="resetNayamiFilters()" class="bg-slate-200 text-slate-800 text-xs font-bold px-4 py-2 rounded-xl cursor-pointer">条件リセット</button><a href="#submit-section" class="bg-amber-400 text-slate-950 text-xs font-black px-4 py-2 rounded-xl">📮 この悩みを投稿する</a></div></div>`;
         return;
       }
-
-      const items = filteredKnowledge.slice(0, visibleLimit);
-      const remaining = filteredKnowledge.length - items.length;
-
+      const items = filteredKnowledge.slice(0, visibleLimit), remaining = filteredKnowledge.length - items.length;
       const cardsHtml = items.map(k => {
-        const roleCls = k.role === '保護者' ? 'bg-amber-50 text-amber-800 border-amber-200' : 'bg-sky-50 text-sky-800 border-sky-200';
-        const isHelpful = helpfulSet.has(k.id);
-        const col = CAT_COLORS[k.category] || { fill: '#10b981' };
-        return `
-          <article onclick="openDetailModal('${esc(k.id)}')" class="bg-white border border-slate-200 hover:border-emerald-400 rounded-2xl p-4 shadow-sm hover:shadow-md transition cursor-pointer flex flex-col justify-between gap-2.5">
-            <div class="space-y-1.5">
-              <div class="flex flex-wrap items-center gap-1.5 text-[10.5px] font-black">
-                <span class="w-2.5 h-2.5 rounded-full inline-block" style="background-color:${col.fill};"></span>
-                <span class="px-2 py-0.5 rounded border ${roleCls}">${esc(k.role)}</span>
-                <span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200">${esc(k.category)}</span>
-                ${k.featured ? '<span class="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200">★ 定番</span>' : ''}
-              </div>
-              <h3 class="font-black text-sm sm:text-base text-slate-900 leading-snug">${esc(k.title)}</h3>
-              <p class="text-xs text-slate-600 line-clamp-2">${esc(k.concept || k.summary)}</p>
-            </div>
-            <div class="flex items-center justify-between pt-2 border-t border-slate-100 text-xs">
-              <div class="flex items-center gap-1.5">
-                <button type="button" onclick="toggleHelpful('${esc(k.id)}', event)" class="px-2 py-1 rounded-lg border font-bold text-[10.5px] cursor-pointer ${isHelpful ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-slate-50 text-slate-600 border-slate-200'}">👍 ${isHelpful ? '済' : '参考になった'}</button>
-                <button type="button" onclick="event.stopPropagation(); openKnowledgePrintPreview('${esc(k.id)}')" title="A4印刷" class="px-2 py-1 rounded-lg border border-slate-200 bg-slate-50 text-slate-600 text-[10.5px] font-bold cursor-pointer"><i class="fa-solid fa-print"></i></button>
-              </div>
-              <span class="font-black text-emerald-700 text-xs">ヒントを見る →</span>
-            </div>
-          </article>`;
+        const roleCls = k.role === '保護者' ? 'bg-amber-50 text-amber-800 border-amber-200' : 'bg-sky-50 text-sky-800 border-sky-200', isHelpful = helpfulSet.has(k.id), col = CAT_COLORS[k.category] || { fill: '#10b981' };
+        return `<article onclick="openDetailModal('${esc(k.id)}')" class="bg-white border border-slate-200 hover:border-emerald-400 rounded-2xl p-4 shadow-sm hover:shadow-md transition cursor-pointer flex flex-col justify-between gap-2.5"><div class="space-y-1.5"><div class="flex flex-wrap items-center gap-1.5 text-[10.5px] font-black"><span class="w-2.5 h-2.5 rounded-full inline-block" style="background-color:${col.fill};"></span><span class="px-2 py-0.5 rounded border ${roleCls}">${esc(k.role)}</span><span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200">${esc(k.category)}</span>${k.featured ? '<span class="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200">★ 定番</span>' : ''}</div><h3 class="font-black text-sm sm:text-base text-slate-900 leading-snug">${esc(k.title)}</h3><p class="text-xs text-slate-600 line-clamp-2">${esc(k.concept || k.summary)}</p></div><div class="flex items-center justify-between pt-2 border-t border-slate-100 text-xs"><div class="flex items-center gap-1.5"><button type="button" onclick="toggleHelpful('${esc(k.id)}', event)" class="px-2 py-1 rounded-lg border font-bold text-[10.5px] cursor-pointer ${isHelpful ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-slate-50 text-slate-600 border-slate-200'}">👍 ${isHelpful ? '済' : '参考になった'}</button><button type="button" onclick="event.stopPropagation(); openKnowledgePrintPreview('${esc(k.id)}')" title="A4印刷" class="px-2 py-1 rounded-lg border border-slate-200 bg-slate-50 text-slate-600 text-[10.5px] font-bold cursor-pointer"><i class="fa-solid fa-print"></i></button></div><span class="font-black text-emerald-700 text-xs">ヒントを見る →</span></div></article>`;
       }).join('');
-
       const moreBtn = remaining > 0 ? `<div class="mt-4 text-center"><button type="button" onclick="showMoreNayami()" class="bg-emerald-600 hover:bg-emerald-700 text-white font-black text-xs px-6 py-2.5 rounded-xl shadow cursor-pointer">さらに ${Math.min(20, remaining)} 件を表示する（残り ${remaining} 件）</button></div>` : '';
       container.innerHTML = `<div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">${cardsHtml}</div>${moreBtn}`;
     }
 
     function openDetailModal(id) {
-      const k = allKnowledge.find(x => x.id === id);
-      if (!k) return;
-      const pObj = allPrinciples.find(p => p.id === k.principleId);
-      const isHelpful = helpfulSet.has(k.id);
+      const k = allKnowledge.find(x => x.id === id); if (!k) return;
+      const pObj = allPrinciples.find(p => p.id === k.principleId), isHelpful = helpfulSet.has(k.id);
       const relatedItems = k.relatedIds.length > 0 ? k.relatedIds.map(rid => allKnowledge.find(x => x.id === rid)).filter(Boolean) : allKnowledge.filter(x => x.id !== k.id && x.category === k.category).slice(0, 3);
-
       document.getElementById('modal-print-btn').onclick = () => openKnowledgePrintPreview(k.id);
       document.getElementById('detail-modal-body').innerHTML = `
-        <div class="space-y-2">
-          <div class="flex flex-wrap items-center gap-1.5 text-xs font-black">
-            <span class="px-2.5 py-0.5 rounded-md bg-amber-100 text-amber-900 border border-amber-200">${esc(k.role)}</span>
-            ${k.gradeInfo ? `<span class="px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700 border border-slate-200">${esc(k.gradeInfo)}</span>` : ''}
-            <span class="px-2.5 py-0.5 rounded-md bg-emerald-100 text-emerald-800 border border-emerald-200">${esc(k.category)}</span>
-            ${pObj ? `<span class="px-2.5 py-0.5 rounded-md bg-indigo-50 text-indigo-800 border border-indigo-200">👑 ${esc(pObj.title)}</span>` : ''}
-          </div>
-          <h2 class="text-xl sm:text-2xl font-black text-slate-900 leading-snug">${esc(k.title)}</h2>
-        </div>
+        <div class="space-y-2"><div class="flex flex-wrap items-center gap-1.5 text-xs font-black"><span class="px-2.5 py-0.5 rounded-md bg-amber-100 text-amber-900 border border-amber-200">${esc(k.role)}</span>${k.gradeInfo ? `<span class="px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700 border border-slate-200">${esc(k.gradeInfo)}</span>` : ''}<span class="px-2.5 py-0.5 rounded-md bg-emerald-100 text-emerald-800 border border-emerald-200">${esc(k.category)}</span>${pObj ? `<span class="px-2.5 py-0.5 rounded-md bg-indigo-50 text-indigo-800 border border-indigo-200">👑 ${esc(pObj.title)}</span>` : ''}</div><h2 class="text-xl sm:text-2xl font-black text-slate-900 leading-snug">${esc(k.title)}</h2></div>
         <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-1"><div class="text-xs font-black text-slate-500">💭 こんなお悩みはありませんか？</div><p class="text-sm text-slate-800 leading-relaxed font-medium">${esc(k.summary)}</p></div>
         <div class="space-y-1.5"><h3 class="text-sm font-black text-slate-900 flex items-center gap-1.5"><span class="bg-emerald-600 text-white w-5 h-5 rounded-full inline-flex items-center justify-center text-xs">1</span>まず考えたいこと（背景・原因）</h3><p class="text-xs sm:text-sm text-slate-700 leading-relaxed pl-6">${esc(k.background)}</p></div>
         <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-4 space-y-2.5"><h3 class="text-sm font-black text-emerald-950 flex items-center gap-1.5"><span class="bg-emerald-600 text-white w-5 h-5 rounded-full inline-flex items-center justify-center text-xs">2</span>解決の考え方 ＆ 具体的なヒント</h3><p class="text-xs sm:text-sm font-bold text-emerald-900 leading-relaxed">${esc(k.concept)}</p><ol class="space-y-1.5 text-xs sm:text-sm text-slate-800 pl-1">${k.steps.map((st, idx) => `<li class="flex items-start gap-2 bg-white/90 border border-emerald-100 rounded-xl p-2.5"><span class="font-black text-emerald-700 shrink-0">${idx + 1}.</span><span>${esc(st)}</span></li>`).join('')}</ol></div>
@@ -954,7 +829,6 @@
         ${(k.tool1 || k.tool2) ? `<div class="space-y-2"><div class="text-xs font-black text-slate-700">🔗 プリント番長のおすすめツール（この悩みの処方箋）</div><div class="flex flex-wrap gap-2">${k.tool1 && k.tool1.url ? `<a href="${esc(k.tool1.url)}" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-black px-4 py-2 rounded-xl shadow-sm transition">${esc(k.tool1.label)} ➔</a>` : ''}${k.tool2 && k.tool2.url ? `<a href="${esc(k.tool2.url)}" class="bg-white hover:bg-indigo-50 text-indigo-700 border border-indigo-300 text-xs font-black px-4 py-2 rounded-xl shadow-sm transition">${esc(k.tool2.label)} ➔</a>` : ''}</div></div>` : ''}
         <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-slate-200"><button type="button" id="modal-helpful-${esc(k.id)}" onclick="toggleHelpful('${esc(k.id)}')" class="${isHelpful ? 'px-4 py-2 rounded-xl text-xs font-black border-2 bg-emerald-600 text-white border-emerald-600 cursor-pointer' : 'px-4 py-2 rounded-xl text-xs font-black border-2 bg-white hover:bg-emerald-50 text-emerald-800 border-emerald-300 cursor-pointer'}">${isHelpful ? '👍 役に立った！（保存済み）' : '👍 このヒントは役に立った！'}</button><div class="text-[11px] text-slate-400">${k.ref ? `参考：${esc(k.ref)} ｜ ` : ''}※状況に応じて試せるヒントです</div></div>
         ${relatedItems.length > 0 ? `<div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-2"><div class="text-xs font-black text-slate-700">🌳 あわせて読みたい関連する悩み</div><div class="space-y-1.5">${relatedItems.map(r => `<button type="button" onclick="openDetailModal('${esc(r.id)}')" class="w-full text-left bg-white hover:bg-emerald-50 border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold text-slate-800 flex items-center justify-between cursor-pointer"><span>${esc(r.title)}</span><i class="fa-solid fa-chevron-right text-[10px] text-emerald-600"></i></button>`).join('')}</div></div>` : ''}`;
-
       document.getElementById('detail-modal').classList.remove('hidden');
       trackEvent('nayami_view', { knowledge_id: k.id, category: k.category });
     }
@@ -970,10 +844,7 @@
     function buildPrintFooter() {
       return `
         <div class="print-avoid-break mt-5 pt-3 border-t-2 border-emerald-700 flex items-center justify-between gap-4">
-          <div class="flex items-center gap-2.5">
-            ${makePrintCharTag(NAYAMI_CONFIG.CHAR_NORMAL, 'w-11 h-11 rounded-lg border border-slate-300 object-contain bg-amber-50 shrink-0')}
-            <div class="text-[10px] text-slate-600 leading-snug"><p class="font-black text-slate-900">プリント番長｜番長のお悩み相談「知恵の木」</p><p>※ご家庭・個人の学習・進路整理目的のみご利用いただけます。商用利用・無断転載・再販売禁止。</p><p class="text-slate-400">${NAYAMI_CONFIG.SELF_URL}</p></div>
-          </div>
+          <div class="flex items-center gap-2.5">${makePrintCharTag(NAYAMI_CONFIG.CHAR_NORMAL, 'w-11 h-11 rounded-lg border border-slate-300 object-contain bg-amber-50 shrink-0')}<div class="text-[10px] text-slate-600 leading-snug"><p class="font-black text-slate-900">プリント番長｜番長のお悩み相談「知恵の木」</p><p>※ご家庭・個人の学習・進路整理目的のみご利用いただけます。商用利用・無断転載・再販売禁止。</p><p class="text-slate-400">${NAYAMI_CONFIG.SELF_URL}</p></div></div>
           <div class="flex items-center gap-2 shrink-0"><div class="text-right text-[9px] font-bold text-slate-600 leading-tight">他の悩み・<br>無料プリントはこちら</div><div class="qr-nayami-box relative w-16 h-16 border border-emerald-500 rounded p-0.5 bg-white flex items-center justify-center"></div></div>
         </div>`;
     }
