@@ -7,10 +7,10 @@
     <link rel="icon" type="image/jpeg" href="favicon.jpg">
     <link rel="apple-touch-icon" href="favicon.jpg">
     <link rel="canonical" href="https://sukikolearning.github.io/print-bancho/">
-    <meta name="description" content="塾いらずの無料学習プリントサイト「プリント番長」。小・中・高校生の英語・数学・国語・理科・社会の教科書解説PDFと練習問題（別冊解答付き）を無料ダウンロード！4択道場、英検クエスト（4級〜準2級プラス）、科学的勉強法「番長ラボ」、全国高校偏差値マップ、偏差値推移グラフ「成長カルテ」、大学検索＆志望校プリント「大学羅針盤」も公開中。">
-    <meta name="keywords" content="プリント番長,無料学習プリント,中学生 練習問題 無料,定期テスト 対策 プリント,高校受験 対策,英検対策 無料,4択道場,番長ラボ,高校 偏差値 一覧,成長カルテ,大学羅針盤,大学 偏差値 検索">
+    <meta name="description" content="塾いらずの無料学習プリントサイト「プリント番長」。小・中・高校生の英語・数学・国語・理科・社会の教科書解説PDFと練習問題（別冊解答付き）を無料ダウンロード！4択道場、英検クエスト、科学的勉強法「番長ラボ」、全国高校偏差値マップ、成長カルテ、大学羅針盤、番長のお悩み相談「知恵の木」も公開中。">
+    <meta name="keywords" content="プリント番長,無料学習プリント,中学生 練習問題 無料,定期テスト 対策 プリント,高校受験 対策,英検対策 無料,4択道場,番長ラボ,高校 偏差値 一覧,成長カルテ,大学羅針盤,知恵の木,お悩み相談">
     <meta property="og:title" content="プリント番長｜塾いらずの無料学習プリント・定期テスト＆受験・英検対策">
-    <meta property="og:description" content="教科書PDF＋レベル別無料問題＆別冊解答をダウンロード。4択道場、英検クエスト、番長ラボ、高校偏差値マップ、成長カルテ、大学羅針盤で自宅学習を徹底応援！">
+    <meta property="og:description" content="教科書PDF＋レベル別無料問題＆別冊解答をダウンロード。4択道場、英検クエスト、番長ラボ、高校偏差値マップ、成長カルテ、大学羅針盤、知恵の木で自宅学習を徹底応援！">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://sukikolearning.github.io/print-bancho/">
     <meta property="og:site_name" content="プリント番長">
@@ -33,37 +33,26 @@
       "name": "プリント番長",
       "alternateName": "塾いらずの無料学習プリント プリント番長",
       "url": "https://sukikolearning.github.io/print-bancho/",
-      "description": "おうちで学べる無料学習プリントサイト。教科書解説PDF、練習問題と別冊解答、4択道場クイズ、英検クエスト、科学的勉強法「番長ラボ」、全国高校偏差値マップ、成長カルテ、大学羅針盤を提供。"
+      "description": "おうちで学べる無料学習プリントサイト。教科書解説PDF、練習問題と別冊解答、4択道場クイズ、英検クエスト、科学的勉強法「番長ラボ」、全国高校偏差値マップ、成長カルテ、大学羅針盤、番長のお悩み相談「知恵の木」を提供。"
     }
     </script>
 
-    <!-- ======================================================== -->
-    <!-- ★★★ 【固定の設定値】 ★★★ -->
-    <!-- ======================================================== -->
+    <!-- 固定の設定値 -->
     <script>
-        // ① スプレッドシートのID（固定）
         const SPREADSHEET_ID = '17HijRPzcvCQKrCTjwrlR0BwkqeNGCFrGJRGiwWFlG2k';
-
-        // ② 各種固定ページURL（GitHub Pages 完全統一版）
         const HENNSACHI_PAGE_URL = 'https://sukikolearning.github.io/print-bancho/hensachi.html';
         const QUIZ_DOJO_URL      = 'https://sukikolearning.github.io/print-bancho/dojo.html';
         const EIKEN_QUEST_URL    = 'https://sukikolearning.github.io/print-bancho/eiken.html';
         const LAB_URL            = 'https://sukikolearning.github.io/print-bancho/lab.html';
         const KARTE_URL          = 'https://sukikolearning.github.io/print-bancho/karte.html';
         const DAIGAKU_URL        = 'https://sukikolearning.github.io/print-bancho/daigaku.html';
-
-        // ③ リクエスト送信用URL（固定）
-        const REQUEST_API_URL = 'https://script.google.com/macros/s/AKfycbxYHA0V3rguPS-y-rEkhv-ZvDKytg8DK2iVnoj2Bslz_r2NG0_2WFcq87dcCtEyRUNwkg/exec';
-
-        // ④ トップメイン画像URL（固定）
+        const NAYAMI_URL         = 'https://sukikolearning.github.io/print-bancho/nayami.html';
+        const REQUEST_API_URL    = 'https://script.google.com/macros/s/AKfycbxYHA0V3rguPS-y-rEkhv-ZvDKytg8DK2iVnoj2Bslz_r2NG0_2WFcq87dcCtEyRUNwkg/exec';
         const TOP_BANNER_IMAGE_URL = 'https://sukikolearning.github.io/print-bancho/banner_main.jpeg';
-
-        // ⑤ プリント番長 公式キャラクター画像URL（固定）
         const CHAR_IMG_NORMAL = 'https://drive.google.com/file/d/12e93yD6cXHQD6K_vnV5uenGF2eAnszU5/view?usp=drive_link';
         const CHAR_IMG_HAPPY  = 'https://drive.google.com/file/d/1Z9N0QfPzCWQ4aMkiIafPK5Q6LiQmqeRO/view?usp=drive_link';
         const CHAR_IMG_JUMP   = 'https://drive.google.com/file/d/10XKcxDLA4a_wv16ZJ5E_cve_Po1GvoEj/view?usp=drive_link';
     </script>
-    <!-- ======================================================== -->
 
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700;800;900&display=swap" rel="stylesheet">
@@ -71,10 +60,7 @@
     <style>
         html { scroll-behavior: smooth; }
         body { font-family: 'Noto Sans JP', 'Inter', sans-serif; }
-        @keyframes bounceSubtle {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-4px); }
-        }
+        @keyframes bounceSubtle { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
         .animate-float { animation: bounceSubtle 2.6s ease-in-out infinite; }
     </style>
 </head>
@@ -91,36 +77,22 @@
                 <div>
                     <div class="flex items-center gap-2">
                         <span id="site-title-header" class="text-xl sm:text-2xl font-black tracking-tight text-indigo-900 leading-tight whitespace-nowrap">プリント番長</span>
-                        <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs px-2 py-0.5 rounded-md shadow-sm whitespace-nowrap">Ver.5.0</span>
+                        <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs px-2 py-0.5 rounded-md shadow-sm whitespace-nowrap">Ver.5.1</span>
                     </div>
                     <span class="text-xs text-indigo-600 font-bold whitespace-nowrap block">おうちで学べる、みんなの無料学習プリント</span>
                 </div>
             </div>
-            
-            <!-- ナビゲーションメニュー（統一クリーンデザイン） -->
+
             <nav class="hidden lg:flex items-center space-x-1 text-xs font-bold text-slate-600">
-                <a href="#prints" class="px-2.5 py-1.5 rounded-lg hover:bg-indigo-50 hover:text-indigo-700 transition whitespace-nowrap">無料プリント</a>
-                <a id="nav-eiken-link" href="#" class="px-2.5 py-1.5 rounded-lg hover:bg-amber-50 hover:text-amber-800 transition whitespace-nowrap flex items-center gap-1">
-                    <span class="text-amber-500">⚔️</span>
-                    <span>英検クエスト</span>
-                </a>
-                <a id="nav-dojo-link" href="#" class="px-2.5 py-1.5 rounded-lg hover:bg-orange-50 hover:text-orange-700 transition whitespace-nowrap flex items-center gap-1">
-                    <i class="fa-solid fa-bolt text-orange-500"></i>
-                    <span>4択道場</span>
-                </a>
-                <a id="nav-lab-link" href="#" class="px-2.5 py-1.5 rounded-lg hover:bg-cyan-50 hover:text-cyan-800 transition whitespace-nowrap flex items-center gap-1">
-                    <span>🧪</span>
-                    <span>番長ラボ</span>
-                </a>
-                <a id="nav-karte-link" href="#" class="px-2.5 py-1.5 rounded-lg hover:bg-emerald-50 hover:text-emerald-800 transition whitespace-nowrap flex items-center gap-1">
-                    <span>📈</span>
-                    <span>成長カルテ</span>
-                </a>
-                <a id="nav-hennsachi-link" href="#" class="px-2.5 py-1.5 rounded-lg hover:bg-sky-50 hover:text-sky-700 transition whitespace-nowrap">高校偏差値</a>
-                <a id="nav-daigaku-link" href="#" class="px-2.5 py-1.5 rounded-lg hover:bg-violet-50 text-indigo-700 bg-indigo-50/70 transition whitespace-nowrap flex items-center gap-1">
-                    <span>🧭</span>
-                    <span>大学羅針盤</span>
-                    <span class="bg-indigo-600 text-white text-[9px] px-1.5 py-0.2 rounded-full font-black">NEW</span>
+                <a href="#prints" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 hover:text-indigo-700 transition whitespace-nowrap">無料プリント</a>
+                <a id="nav-eiken-link" href="#" class="px-2 py-1.5 rounded-lg hover:bg-amber-50 hover:text-amber-800 transition whitespace-nowrap flex items-center gap-1"><span class="text-amber-500">⚔️</span><span>英検クエスト</span></a>
+                <a id="nav-dojo-link" href="#" class="px-2 py-1.5 rounded-lg hover:bg-orange-50 hover:text-orange-700 transition whitespace-nowrap flex items-center gap-1"><i class="fa-solid fa-bolt text-orange-500"></i><span>4択道場</span></a>
+                <a id="nav-lab-link" href="#" class="px-2 py-1.5 rounded-lg hover:bg-cyan-50 hover:text-cyan-800 transition whitespace-nowrap flex items-center gap-1"><span>🧪</span><span>番長ラボ</span></a>
+                <a id="nav-karte-link" href="#" class="px-2 py-1.5 rounded-lg hover:bg-emerald-50 hover:text-emerald-800 transition whitespace-nowrap flex items-center gap-1"><span>📈</span><span>成長カルテ</span></a>
+                <a id="nav-hennsachi-link" href="#" class="px-2 py-1.5 rounded-lg hover:bg-sky-50 hover:text-sky-700 transition whitespace-nowrap">高校偏差値</a>
+                <a id="nav-daigaku-link" href="#" class="px-2 py-1.5 rounded-lg hover:bg-violet-50 hover:text-indigo-700 transition whitespace-nowrap flex items-center gap-1"><span>🧭</span><span>大学羅針盤</span></a>
+                <a id="nav-nayami-link" href="#" class="px-2.5 py-1.5 rounded-lg hover:bg-emerald-50 text-emerald-800 bg-emerald-50/80 transition whitespace-nowrap flex items-center gap-1">
+                    <span>🌳</span><span>知恵の木</span><span class="bg-emerald-600 text-white text-[9px] px-1.5 py-0.2 rounded-full font-black">NEW</span>
                 </a>
                 <a href="#faq" class="px-2 py-1.5 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition whitespace-nowrap hidden xl:inline">FAQ</a>
                 <a href="#request-section" class="px-2 py-1.5 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition whitespace-nowrap hidden xl:inline">リクエスト</a>
@@ -136,9 +108,9 @@
             </div>
         </section>
 
-        <!-- 上部 H1 キャッチ ＋ クイックショートカット（統一白カード×テーマカラーアイコン）＋ 今日の勉強トリビア -->
+        <!-- 上部 H1 キャッチ ＋ クイックショートカット ＋ 知恵の木導線 ＋ 今日の勉強トリビア -->
         <section class="bg-white border-b border-slate-200 py-6 px-4 sm:px-6">
-            <div class="max-w-6xl mx-auto space-y-5">
+            <div class="max-w-6xl mx-auto space-y-4">
                 <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-5 text-center sm:text-left">
                     <div id="char-normal-wrap" class="hidden flex-shrink-0 w-20 h-20 sm:w-24 sm:h-24 bg-indigo-50/70 border-2 border-indigo-100 rounded-2xl p-1 shadow-sm flex items-center justify-center">
                         <img id="char-normal-img" src="" referrerpolicy="no-referrer" alt="プリント番長 公式キャラクター 案内ポーズ" class="w-full h-full object-contain" onerror="handleImgFallback(this, 'hide-wrap')">
@@ -151,130 +123,97 @@
                             定期テスト・中学/高校/大学受験・英検に！<span class="text-indigo-600">塾いらずの無料学習プリント</span>「プリント番長」
                         </h1>
                         <p class="text-xs sm:text-sm text-slate-500 mt-1 leading-relaxed">
-                            教科書解説PDFと練習問題、英検RPG、4択クイズ、科学勉強法「番長ラボ」、高校偏差値マップ、成長カルテ、大学検索「大学羅針盤」を完全無料公開中！
+                            教科書解説PDFと練習問題、英検RPG、4択クイズ、科学勉強法「番長ラボ」、高校偏差値マップ、成長カルテ、大学羅針盤、お悩み相談「知恵の木」を完全無料公開中！
                         </p>
                     </div>
                 </div>
 
-                <!-- 統一クイックショートカット（2列×4段 / 4列×2段・クリーンEdTech統一スタイル） -->
+                <!-- 統一クイックショートカット（2列×4段） -->
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-2.5 sm:gap-3">
-                    <!-- 1. 学習プリント -->
                     <a href="#prints" class="group bg-white hover:bg-indigo-50/50 border border-slate-200 hover:border-indigo-300 rounded-2xl px-3.5 py-3 flex items-center justify-between transition shadow-sm hover:shadow hover:-translate-y-0.5">
                         <div class="flex items-center space-x-2.5 min-w-0">
-                            <div class="w-10 h-10 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center text-base flex-shrink-0 transition group-hover:bg-indigo-600 group-hover:text-white">
-                                <i class="fa-solid fa-file-pdf"></i>
-                            </div>
-                            <div class="min-w-0">
-                                <span class="text-[10px] font-bold text-indigo-600 block leading-tight">PDF無料DL</span>
-                                <span class="text-xs sm:text-sm font-black text-slate-900 truncate block">学習プリント</span>
-                            </div>
+                            <div class="w-10 h-10 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center text-base flex-shrink-0 transition group-hover:bg-indigo-600 group-hover:text-white"><i class="fa-solid fa-file-pdf"></i></div>
+                            <div class="min-w-0"><span class="text-[10px] font-bold text-indigo-600 block leading-tight">PDF無料DL</span><span class="text-xs sm:text-sm font-black text-slate-900 truncate block">学習プリント</span></div>
                         </div>
                         <i class="fa-solid fa-chevron-down text-[11px] text-slate-400 group-hover:text-indigo-600 flex-shrink-0 ml-1"></i>
                     </a>
 
-                    <!-- 2. 英検クエスト -->
                     <a id="top-eiken-link" href="#" class="group bg-white hover:bg-amber-50/50 border border-slate-200 hover:border-amber-300 rounded-2xl px-3.5 py-3 flex items-center justify-between transition shadow-sm hover:shadow hover:-translate-y-0.5">
                         <div class="flex items-center space-x-2.5 min-w-0">
-                            <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-base flex-shrink-0 transition group-hover:bg-amber-500 group-hover:text-white">
-                                ⚔️
-                            </div>
-                            <div class="min-w-0">
-                                <span class="text-[10px] font-bold text-amber-700 block leading-tight truncate">4級〜準2級+ 2,070問</span>
-                                <span class="text-xs sm:text-sm font-black text-slate-900 truncate block">英検クエスト</span>
-                            </div>
+                            <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-base flex-shrink-0 transition group-hover:bg-amber-500 group-hover:text-white">⚔️</div>
+                            <div class="min-w-0"><span class="text-[10px] font-bold text-amber-700 block leading-tight truncate">5級〜準2級+ 2,570問</span><span class="text-xs sm:text-sm font-black text-slate-900 truncate block">英検クエスト</span></div>
                         </div>
                         <i class="fa-solid fa-arrow-right text-[11px] text-slate-400 group-hover:text-amber-600 flex-shrink-0 ml-1"></i>
                     </a>
 
-                    <!-- 3. 4択道場 -->
                     <a id="top-dojo-link" href="#" class="group bg-white hover:bg-orange-50/50 border border-slate-200 hover:border-orange-300 rounded-2xl px-3.5 py-3 flex items-center justify-between transition shadow-sm hover:shadow hover:-translate-y-0.5">
                         <div class="flex items-center space-x-2.5 min-w-0">
-                            <div class="w-10 h-10 rounded-xl bg-orange-100 text-orange-600 flex items-center justify-center text-base flex-shrink-0 transition group-hover:bg-orange-500 group-hover:text-white">
-                                <i class="fa-solid fa-bolt"></i>
-                            </div>
-                            <div class="min-w-0">
-                                <span class="text-[10px] font-bold text-orange-600 block leading-tight">5教科 4,200問</span>
-                                <span class="text-xs sm:text-sm font-black text-slate-900 truncate block">4択道場</span>
-                            </div>
+                            <div class="w-10 h-10 rounded-xl bg-orange-100 text-orange-600 flex items-center justify-center text-base flex-shrink-0 transition group-hover:bg-orange-500 group-hover:text-white"><i class="fa-solid fa-bolt"></i></div>
+                            <div class="min-w-0"><span class="text-[10px] font-bold text-orange-600 block leading-tight">5教科 4,200問</span><span class="text-xs sm:text-sm font-black text-slate-900 truncate block">4択道場</span></div>
                         </div>
                         <i class="fa-solid fa-arrow-right text-[11px] text-slate-400 group-hover:text-orange-600 flex-shrink-0 ml-1"></i>
                     </a>
 
-                    <!-- 4. 番長ラボ -->
                     <a id="top-lab-link" href="#" class="group bg-white hover:bg-cyan-50/50 border border-slate-200 hover:border-cyan-300 rounded-2xl px-3.5 py-3 flex items-center justify-between transition shadow-sm hover:shadow hover:-translate-y-0.5">
                         <div class="flex items-center space-x-2.5 min-w-0">
-                            <div class="w-10 h-10 rounded-xl bg-cyan-100 text-cyan-700 flex items-center justify-center text-base flex-shrink-0 transition group-hover:bg-cyan-600 group-hover:text-white">
-                                🧪
-                            </div>
-                            <div class="min-w-0">
-                                <span class="text-[10px] font-bold text-cyan-700 block leading-tight">科学的勉強法</span>
-                                <span class="text-xs sm:text-sm font-black text-slate-900 truncate block">番長ラボ</span>
-                            </div>
+                            <div class="w-10 h-10 rounded-xl bg-cyan-100 text-cyan-700 flex items-center justify-center text-base flex-shrink-0 transition group-hover:bg-cyan-600 group-hover:text-white">🧪</div>
+                            <div class="min-w-0"><span class="text-[10px] font-bold text-cyan-700 block leading-tight">科学的勉強法</span><span class="text-xs sm:text-sm font-black text-slate-900 truncate block">番長ラボ</span></div>
                         </div>
                         <i class="fa-solid fa-arrow-right text-[11px] text-slate-400 group-hover:text-cyan-700 flex-shrink-0 ml-1"></i>
                     </a>
 
-                    <!-- 5. 高校偏差値マップ -->
                     <a id="top-hennsachi-link" href="#" class="group bg-white hover:bg-sky-50/50 border border-slate-200 hover:border-sky-300 rounded-2xl px-3.5 py-3 flex items-center justify-between transition shadow-sm hover:shadow hover:-translate-y-0.5">
                         <div class="flex items-center space-x-2.5 min-w-0">
-                            <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center text-base flex-shrink-0 transition group-hover:bg-sky-600 group-hover:text-white">
-                                <i class="fa-solid fa-map-location-dot"></i>
-                            </div>
-                            <div class="min-w-0">
-                                <span class="text-[10px] font-bold text-sky-700 block leading-tight">全国47都道府県</span>
-                                <span class="text-xs sm:text-sm font-black text-slate-900 truncate block">高校偏差値マップ</span>
-                            </div>
+                            <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center text-base flex-shrink-0 transition group-hover:bg-sky-600 group-hover:text-white"><i class="fa-solid fa-map-location-dot"></i></div>
+                            <div class="min-w-0"><span class="text-[10px] font-bold text-sky-700 block leading-tight">全国47都道府県</span><span class="text-xs sm:text-sm font-black text-slate-900 truncate block">高校偏差値マップ</span></div>
                         </div>
                         <i class="fa-solid fa-arrow-right text-[11px] text-slate-400 group-hover:text-sky-600 flex-shrink-0 ml-1"></i>
                     </a>
 
-                    <!-- 6. 成長カルテ -->
                     <a id="top-karte-link" href="#" class="group bg-white hover:bg-emerald-50/50 border border-slate-200 hover:border-emerald-300 rounded-2xl px-3.5 py-3 flex items-center justify-between transition shadow-sm hover:shadow hover:-translate-y-0.5">
                         <div class="flex items-center space-x-2.5 min-w-0">
-                            <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-base flex-shrink-0 transition group-hover:bg-emerald-600 group-hover:text-white">
-                                📈
-                            </div>
-                            <div class="min-w-0">
-                                <span class="text-[10px] font-bold text-emerald-700 block leading-tight truncate">小・中・高 偏差値記録</span>
-                                <span class="text-xs sm:text-sm font-black text-slate-900 truncate block">成長カルテ</span>
-                            </div>
+                            <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-base flex-shrink-0 transition group-hover:bg-emerald-600 group-hover:text-white">📈</div>
+                            <div class="min-w-0"><span class="text-[10px] font-bold text-emerald-700 block leading-tight truncate">小・中・高 偏差値記録</span><span class="text-xs sm:text-sm font-black text-slate-900 truncate block">成長カルテ</span></div>
                         </div>
                         <i class="fa-solid fa-arrow-right text-[11px] text-slate-400 group-hover:text-emerald-600 flex-shrink-0 ml-1"></i>
                     </a>
 
-                    <!-- 7. 大学羅針盤 -->
-                    <a id="top-daigaku-link" href="#" class="group bg-white hover:bg-violet-50/50 border border-indigo-200 hover:border-indigo-400 rounded-2xl px-3.5 py-3 flex items-center justify-between transition shadow-sm hover:shadow hover:-translate-y-0.5 relative">
+                    <a id="top-daigaku-link" href="#" class="group bg-white hover:bg-violet-50/50 border border-slate-200 hover:border-indigo-300 rounded-2xl px-3.5 py-3 flex items-center justify-between transition shadow-sm hover:shadow hover:-translate-y-0.5">
                         <div class="flex items-center space-x-2.5 min-w-0">
-                            <div class="w-10 h-10 rounded-xl bg-violet-100 text-violet-700 flex items-center justify-center text-base flex-shrink-0 transition group-hover:bg-indigo-600 group-hover:text-white">
-                                🧭
-                            </div>
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1">
-                                    <span class="bg-indigo-600 text-white text-[9px] font-black px-1.5 py-0.2 rounded">NEW</span>
-                                    <span class="text-[10px] font-bold text-violet-700 truncate">全国大学検索</span>
-                                </div>
-                                <span class="text-xs sm:text-sm font-black text-slate-900 truncate block">大学羅針盤</span>
-                            </div>
+                            <div class="w-10 h-10 rounded-xl bg-violet-100 text-violet-700 flex items-center justify-center text-base flex-shrink-0 transition group-hover:bg-indigo-600 group-hover:text-white">🧭</div>
+                            <div class="min-w-0"><span class="text-[10px] font-bold text-violet-700 block leading-tight truncate">全国大学検索</span><span class="text-xs sm:text-sm font-black text-slate-900 truncate block">大学羅針盤</span></div>
                         </div>
                         <i class="fa-solid fa-arrow-right text-[11px] text-slate-400 group-hover:text-indigo-600 flex-shrink-0 ml-1"></i>
                     </a>
 
-                    <!-- 8. おすすめプリンター -->
                     <a href="#printer" class="group bg-white hover:bg-rose-50/50 border border-slate-200 hover:border-rose-300 rounded-2xl px-3.5 py-3 flex items-center justify-between transition shadow-sm hover:shadow hover:-translate-y-0.5">
                         <div class="flex items-center space-x-2.5 min-w-0">
-                            <div class="w-10 h-10 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center text-base flex-shrink-0 transition group-hover:bg-rose-600 group-hover:text-white">
-                                <i class="fa-solid fa-print"></i>
-                            </div>
-                            <div class="min-w-0">
-                                <span class="text-[10px] font-bold text-rose-600 block leading-tight truncate">おうち印刷向け</span>
-                                <span class="text-xs sm:text-sm font-black text-slate-900 truncate block">おすすめプリンター</span>
-                            </div>
+                            <div class="w-10 h-10 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center text-base flex-shrink-0 transition group-hover:bg-rose-600 group-hover:text-white"><i class="fa-solid fa-print"></i></div>
+                            <div class="min-w-0"><span class="text-[10px] font-bold text-rose-600 block leading-tight truncate">おうち印刷向け</span><span class="text-xs sm:text-sm font-black text-slate-900 truncate block">おすすめプリンター</span></div>
                         </div>
                         <i class="fa-solid fa-chevron-down text-[11px] text-slate-400 group-hover:text-rose-600 flex-shrink-0 ml-1"></i>
                     </a>
                 </div>
 
-                <!-- 今日の勉強トリビア（番長ラボ連動・1行表示） -->
+                <!-- ★ NEW：番長のお悩み相談「知恵の木」導線バー ★ -->
+                <a id="top-nayami-link" href="#" class="bg-gradient-to-r from-emerald-800 via-teal-800 to-emerald-900 hover:from-emerald-700 hover:to-teal-800 border-2 border-emerald-400 text-white rounded-2xl px-4 py-3 flex items-center justify-between gap-3 shadow-sm hover:shadow transition group">
+                    <div class="flex items-center gap-3 min-w-0">
+                        <span class="w-10 h-10 rounded-xl bg-white/15 text-2xl flex items-center justify-center flex-shrink-0">🌳</span>
+                        <div class="min-w-0">
+                            <div class="flex flex-wrap items-center gap-1.5">
+                                <span class="bg-amber-400 text-slate-950 text-[10px] font-black px-2 py-0.5 rounded-full">NEW・匿名OK</span>
+                                <span class="font-black text-xs sm:text-sm text-amber-200">番長のお悩み相談「知恵の木」〜ひとりの悩みを、みんなの知恵に〜</span>
+                            </div>
+                            <p class="text-[11px] text-emerald-100 truncate mt-0.5">「勉強しない」「進路がわからない」「親子の声かけ」…木の実を触って解決ヒントを見る＆悩みを匿名投稿！</p>
+                        </div>
+                    </div>
+                    <span class="bg-white text-emerald-900 font-black text-xs px-3 py-1.5 rounded-xl shrink-0 hidden sm:inline-flex items-center gap-1 group-hover:bg-amber-300 transition">
+                        <span>知恵の木を見る</span>
+                        <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                    </span>
+                </a>
+
+                <!-- 今日の勉強トリビア -->
                 <div id="daily-trivia-bar" class="bg-slate-50 border border-slate-200 rounded-2xl px-3.5 py-2.5 flex items-center justify-between gap-2.5 shadow-sm">
                     <a id="daily-trivia-link" href="#" onclick="trackTriviaClick()" class="flex items-center gap-2.5 min-w-0 flex-1 group">
                         <span class="bg-cyan-100 text-cyan-800 border border-cyan-200 text-[10px] sm:text-xs font-black px-2.5 py-1 rounded-lg flex-shrink-0 flex items-center gap-1">
@@ -351,33 +290,21 @@
                     </div>
                 </div>
 
-                <!-- 教科ボタン -->
                 <div class="flex justify-center mb-6 overflow-x-auto pb-1">
                     <div id="subjects-tabs-container" class="flex flex-wrap justify-center gap-2.5 py-1 px-1"></div>
                 </div>
 
-                <!-- 難易度ガイド -->
                 <div class="bg-slate-50/80 border border-slate-200 rounded-2xl p-4 sm:p-5 mb-8 max-w-3xl mx-auto">
                     <div class="text-xs font-bold text-slate-500 mb-3 flex items-center justify-center">
                         <i class="fa-solid fa-circle-info text-indigo-600 mr-1.5"></i> 練習問題の難易度（レベル・偏差値）の目安
                     </div>
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                        <div class="flex items-center justify-center sm:justify-start space-x-2.5">
-                            <span class="bg-emerald-50 text-emerald-700 text-xs font-bold px-3 py-1 rounded-md border border-emerald-200">基礎レベル</span>
-                            <span class="text-xs text-slate-600 font-medium">偏差値 30〜45 目安</span>
-                        </div>
-                        <div class="flex items-center justify-center sm:justify-start space-x-2.5">
-                            <span class="bg-sky-50 text-sky-700 text-xs font-bold px-3 py-1 rounded-md border border-sky-200">標準レベル</span>
-                            <span class="text-xs text-slate-600 font-medium">偏差値 45〜60 目安</span>
-                        </div>
-                        <div class="flex items-center justify-center sm:justify-start space-x-2.5">
-                            <span class="bg-purple-50 text-purple-700 text-xs font-bold px-3 py-1 rounded-md border border-purple-200">応用レベル</span>
-                            <span class="text-xs text-slate-600 font-medium">偏差値 60以上 目安</span>
-                        </div>
+                        <div class="flex items-center justify-center sm:justify-start space-x-2.5"><span class="bg-emerald-50 text-emerald-700 text-xs font-bold px-3 py-1 rounded-md border border-emerald-200">基礎レベル</span><span class="text-xs text-slate-600 font-medium">偏差値 30〜45 目安</span></div>
+                        <div class="flex items-center justify-center sm:justify-start space-x-2.5"><span class="bg-sky-50 text-sky-700 text-xs font-bold px-3 py-1 rounded-md border border-sky-200">標準レベル</span><span class="text-xs text-slate-600 font-medium">偏差値 45〜60 目安</span></div>
+                        <div class="flex items-center justify-center sm:justify-start space-x-2.5"><span class="bg-purple-50 text-purple-700 text-xs font-bold px-3 py-1 rounded-md border border-purple-200">応用レベル</span><span class="text-xs text-slate-600 font-medium">偏差値 60以上 目安</span></div>
                     </div>
                 </div>
 
-                <!-- 単元カード一覧 -->
                 <div id="units-container" class="space-y-4 max-w-4xl mx-auto">
                     <div class="text-center py-12 text-slate-500">
                         <i class="fa-solid fa-spinner fa-spin text-3xl mb-3 block text-indigo-600"></i>
@@ -387,149 +314,104 @@
             </div>
         </section>
 
-        <!-- 6大特設学習・進路ツール（統一ブライトカード・2列×3段グリッド） -->
+        <!-- 特設学習・進路・お悩みツール -->
         <section class="py-14 bg-slate-50 border-b border-slate-200 px-4 sm:px-6 lg:px-8">
             <div class="max-w-5xl mx-auto">
                 <div class="text-center mb-8">
                     <span class="text-indigo-600 font-bold text-xs uppercase tracking-wider block mb-1">LEARNING &amp; CAREER TOOLS</span>
                     <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">プリント番長の無料学習・進路ツール</h2>
-                    <p class="text-xs sm:text-sm text-slate-500 mt-1">アプリ感覚のクイズ・科学勉強法から、高校・大学の志望校検索＆偏差値管理まですべて登録不要！</p>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-1">アプリ感覚のクイズ・科学勉強法から、高校・大学の志望校検索＆偏差値管理・お悩み相談まですべて登録不要！</p>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <!-- ① 英検クエスト -->
                     <a id="banner-eiken-link" href="#" class="group bg-white border border-slate-200 border-t-4 border-t-amber-400 hover:border-amber-400 rounded-2xl p-5 shadow-sm hover:shadow-md transition hover:-translate-y-0.5 flex flex-col justify-between gap-4">
                         <div class="flex items-start gap-3.5">
-                            <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl flex-shrink-0">
-                                ⚔️
-                            </div>
+                            <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl flex-shrink-0">⚔️</div>
                             <div class="min-w-0 flex-1">
-                                <div class="flex flex-wrap items-center gap-1.5 mb-1">
-                                    <span class="bg-amber-50 text-amber-800 border border-amber-200 text-[10px] font-black px-2 py-0.5 rounded-full">4級〜準2級+ 全2,070問</span>
-                                    <span class="text-[11px] font-bold text-slate-400">音声・要約・面接対応</span>
-                                </div>
+                                <div class="flex flex-wrap items-center gap-1.5 mb-1"><span class="bg-amber-50 text-amber-800 border border-amber-200 text-[10px] font-black px-2 py-0.5 rounded-full">5級〜準2級+ 全2,570問</span><span class="text-[11px] font-bold text-slate-400">計画カレンダー＆面接対応</span></div>
                                 <h3 class="text-base sm:text-lg font-black text-slate-900 group-hover:text-amber-700 transition">英検クエスト｜完全攻略RPG</h3>
-                                <p class="text-xs text-slate-600 mt-1 leading-relaxed">ネイティブ音声リスニング・新形式ライティング要約・二次面接3コマ描写まで本格対策！</p>
+                                <p class="text-xs text-slate-600 mt-1 leading-relaxed">ネイティブ音声・新形式ライティング要約・二次面接・逆算合格カレンダー印刷まで本格対策！</p>
                             </div>
                         </div>
-                        <div class="flex justify-end">
-                            <span class="inline-flex items-center gap-1.5 bg-amber-50 group-hover:bg-amber-500 text-amber-800 group-hover:text-white border border-amber-200 font-black text-xs px-4 py-2 rounded-xl transition">
-                                <span>挑戦する</span>
-                                <i class="fa-solid fa-arrow-right text-[11px]"></i>
-                            </span>
-                        </div>
+                        <div class="flex justify-end"><span class="inline-flex items-center gap-1.5 bg-amber-50 group-hover:bg-amber-500 text-amber-800 group-hover:text-white border border-amber-200 font-black text-xs px-4 py-2 rounded-xl transition"><span>挑戦する</span><i class="fa-solid fa-arrow-right text-[11px]"></i></span></div>
                     </a>
 
-                    <!-- ② 4択道場 -->
                     <a id="banner-dojo-link" href="#" class="group bg-white border border-slate-200 border-t-4 border-t-orange-500 hover:border-orange-400 rounded-2xl p-5 shadow-sm hover:shadow-md transition hover:-translate-y-0.5 flex flex-col justify-between gap-4">
                         <div class="flex items-start gap-3.5">
-                            <div class="w-12 h-12 rounded-2xl bg-orange-100 text-orange-600 flex items-center justify-center text-2xl flex-shrink-0">
-                                <i class="fa-solid fa-bolt"></i>
-                            </div>
+                            <div class="w-12 h-12 rounded-2xl bg-orange-100 text-orange-600 flex items-center justify-center text-2xl flex-shrink-0"><i class="fa-solid fa-bolt"></i></div>
                             <div class="min-w-0 flex-1">
-                                <div class="flex flex-wrap items-center gap-1.5 mb-1">
-                                    <span class="bg-orange-50 text-orange-700 border border-orange-200 text-[10px] font-black px-2 py-0.5 rounded-full">主要5教科 4,200問</span>
-                                    <span class="text-[11px] font-bold text-slate-400">忘却曲線復習＆弱点印刷</span>
-                                </div>
+                                <div class="flex flex-wrap items-center gap-1.5 mb-1"><span class="bg-orange-50 text-orange-700 border border-orange-200 text-[10px] font-black px-2 py-0.5 rounded-full">主要5教科 4,200問</span><span class="text-[11px] font-bold text-slate-400">忘却曲線復習＆弱点印刷</span></div>
                                 <h3 class="text-base sm:text-lg font-black text-slate-900 group-hover:text-orange-600 transition">4択道場｜スキマ時間クイズ</h3>
                                 <p class="text-xs text-slate-600 mt-1 leading-relaxed">スマホでサクサク解いて、間違えた問題だけ「自分専用のA4弱点プリント」として印刷可能！</p>
                             </div>
                         </div>
-                        <div class="flex justify-end">
-                            <span class="inline-flex items-center gap-1.5 bg-orange-50 group-hover:bg-orange-500 text-orange-700 group-hover:text-white border border-orange-200 font-black text-xs px-4 py-2 rounded-xl transition">
-                                <span>道場へ行く</span>
-                                <i class="fa-solid fa-arrow-right text-[11px]"></i>
-                            </span>
-                        </div>
+                        <div class="flex justify-end"><span class="inline-flex items-center gap-1.5 bg-orange-50 group-hover:bg-orange-500 text-orange-700 group-hover:text-white border border-orange-200 font-black text-xs px-4 py-2 rounded-xl transition"><span>道場へ行く</span><i class="fa-solid fa-arrow-right text-[11px]"></i></span></div>
                     </a>
 
-                    <!-- ③ 番長ラボ -->
                     <a id="banner-lab-link" href="#" class="group bg-white border border-slate-200 border-t-4 border-t-cyan-500 hover:border-cyan-400 rounded-2xl p-5 shadow-sm hover:shadow-md transition hover:-translate-y-0.5 flex flex-col justify-between gap-4">
                         <div class="flex items-start gap-3.5">
-                            <div class="w-12 h-12 rounded-2xl bg-cyan-100 text-cyan-700 flex items-center justify-center text-2xl flex-shrink-0">
-                                🧪
-                            </div>
+                            <div class="w-12 h-12 rounded-2xl bg-cyan-100 text-cyan-700 flex items-center justify-center text-2xl flex-shrink-0">🧪</div>
                             <div class="min-w-0 flex-1">
-                                <div class="flex flex-wrap items-center gap-1.5 mb-1">
-                                    <span class="bg-cyan-50 text-cyan-800 border border-cyan-200 text-[10px] font-black px-2 py-0.5 rounded-full">論文・メタ分析 36研究</span>
-                                    <span class="text-[11px] font-bold text-slate-400">科学的根拠ベース</span>
-                                </div>
+                                <div class="flex flex-wrap items-center gap-1.5 mb-1"><span class="bg-cyan-50 text-cyan-800 border border-cyan-200 text-[10px] font-black px-2 py-0.5 rounded-full">論文・メタ分析 36研究</span><span class="text-[11px] font-bold text-slate-400">科学的根拠ベース</span></div>
                                 <h3 class="text-base sm:text-lg font-black text-slate-900 group-hover:text-cyan-700 transition">番長ラボ｜本当に伸びる勉強法</h3>
                                 <p class="text-xs text-slate-600 mt-1 leading-relaxed">記憶定着・集中力・睡眠・モチベーションなど世界の最新研究をわかりやすく解説。</p>
                             </div>
                         </div>
-                        <div class="flex justify-end">
-                            <span class="inline-flex items-center gap-1.5 bg-cyan-50 group-hover:bg-cyan-600 text-cyan-800 group-hover:text-white border border-cyan-200 font-black text-xs px-4 py-2 rounded-xl transition">
-                                <span>ラボを開く</span>
-                                <i class="fa-solid fa-arrow-right text-[11px]"></i>
-                            </span>
-                        </div>
+                        <div class="flex justify-end"><span class="inline-flex items-center gap-1.5 bg-cyan-50 group-hover:bg-cyan-600 text-cyan-800 group-hover:text-white border border-cyan-200 font-black text-xs px-4 py-2 rounded-xl transition"><span>ラボを開く</span><i class="fa-solid fa-arrow-right text-[11px]"></i></span></div>
                     </a>
 
-                    <!-- ④ 高校偏差値マップ -->
                     <a id="banner-hennsachi-link" href="#" class="group bg-white border border-slate-200 border-t-4 border-t-sky-500 hover:border-sky-400 rounded-2xl p-5 shadow-sm hover:shadow-md transition hover:-translate-y-0.5 flex flex-col justify-between gap-4">
                         <div class="flex items-start gap-3.5">
-                            <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-600 flex items-center justify-center text-2xl flex-shrink-0">
-                                <i class="fa-solid fa-map-location-dot"></i>
-                            </div>
+                            <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-600 flex items-center justify-center text-2xl flex-shrink-0"><i class="fa-solid fa-map-location-dot"></i></div>
                             <div class="min-w-0 flex-1">
-                                <div class="flex flex-wrap items-center gap-1.5 mb-1">
-                                    <span class="bg-sky-50 text-sky-700 border border-sky-200 text-[10px] font-black px-2 py-0.5 rounded-full">全国47都道府県</span>
-                                    <span class="text-[11px] font-bold text-slate-400">公立・私立PDF＆過去問</span>
-                                </div>
+                                <div class="flex flex-wrap items-center gap-1.5 mb-1"><span class="bg-sky-50 text-sky-700 border border-sky-200 text-[10px] font-black px-2 py-0.5 rounded-full">全国47都道府県</span><span class="text-[11px] font-bold text-slate-400">公立・私立PDF＆過去問</span></div>
                                 <h3 class="text-base sm:text-lg font-black text-slate-900 group-hover:text-sky-700 transition">高校偏差値全国マップ</h3>
                                 <p class="text-xs text-slate-600 mt-1 leading-relaxed">7地方に色分けされた日本地図から、公立・私立高校の偏差値一覧と公式過去問を一発確認！</p>
                             </div>
                         </div>
-                        <div class="flex justify-end">
-                            <span class="inline-flex items-center gap-1.5 bg-sky-50 group-hover:bg-sky-600 text-sky-700 group-hover:text-white border border-sky-200 font-black text-xs px-4 py-2 rounded-xl transition">
-                                <span>マップを開く</span>
-                                <i class="fa-solid fa-arrow-right text-[11px]"></i>
-                            </span>
-                        </div>
+                        <div class="flex justify-end"><span class="inline-flex items-center gap-1.5 bg-sky-50 group-hover:bg-sky-600 text-sky-700 group-hover:text-white border border-sky-200 font-black text-xs px-4 py-2 rounded-xl transition"><span>マップを開く</span><i class="fa-solid fa-arrow-right text-[11px]"></i></span></div>
                     </a>
 
-                    <!-- ⑤ 成長カルテ -->
                     <a id="banner-karte-link" href="#" class="group bg-white border border-slate-200 border-t-4 border-t-emerald-500 hover:border-emerald-400 rounded-2xl p-5 shadow-sm hover:shadow-md transition hover:-translate-y-0.5 flex flex-col justify-between gap-4">
                         <div class="flex items-start gap-3.5">
-                            <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl flex-shrink-0">
-                                📈
-                            </div>
+                            <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl flex-shrink-0">📈</div>
                             <div class="min-w-0 flex-1">
-                                <div class="flex flex-wrap items-center gap-1.5 mb-1">
-                                    <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-black px-2 py-0.5 rounded-full">小・中・高対応</span>
-                                    <span class="text-[11px] font-bold text-slate-400">推移グラフ＆A4出力</span>
-                                </div>
+                                <div class="flex flex-wrap items-center gap-1.5 mb-1"><span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-black px-2 py-0.5 rounded-full">小・中・高対応</span><span class="text-[11px] font-bold text-slate-400">推移グラフ＆A4出力</span></div>
                                 <h3 class="text-base sm:text-lg font-black text-slate-900 group-hover:text-emerald-700 transition">成長カルテ｜偏差値記録＆推移</h3>
                                 <p class="text-xs text-slate-600 mt-1 leading-relaxed">模試の偏差値をグラフで記録し、目標校までの距離と伸ばすべき教科がひと目で分かる！</p>
                             </div>
                         </div>
-                        <div class="flex justify-end">
-                            <span class="inline-flex items-center gap-1.5 bg-emerald-50 group-hover:bg-emerald-600 text-emerald-700 group-hover:text-white border border-emerald-200 font-black text-xs px-4 py-2 rounded-xl transition">
-                                <span>カルテを開く</span>
-                                <i class="fa-solid fa-arrow-right text-[11px]"></i>
-                            </span>
-                        </div>
+                        <div class="flex justify-end"><span class="inline-flex items-center gap-1.5 bg-emerald-50 group-hover:bg-emerald-600 text-emerald-700 group-hover:text-white border border-emerald-200 font-black text-xs px-4 py-2 rounded-xl transition"><span>カルテを開く</span><i class="fa-solid fa-arrow-right text-[11px]"></i></span></div>
                     </a>
 
-                    <!-- ⑥ 大学羅針盤 -->
                     <a id="banner-daigaku-link" href="#" class="group bg-white border border-indigo-200 border-t-4 border-t-indigo-600 hover:border-indigo-400 rounded-2xl p-5 shadow-sm hover:shadow-md transition hover:-translate-y-0.5 flex flex-col justify-between gap-4">
                         <div class="flex items-start gap-3.5">
-                            <div class="w-12 h-12 rounded-2xl bg-violet-100 text-violet-700 flex items-center justify-center text-2xl flex-shrink-0">
-                                🧭
-                            </div>
+                            <div class="w-12 h-12 rounded-2xl bg-violet-100 text-violet-700 flex items-center justify-center text-2xl flex-shrink-0">🧭</div>
                             <div class="min-w-0 flex-1">
-                                <div class="flex flex-wrap items-center gap-1.5 mb-1">
-                                    <span class="bg-indigo-600 text-white text-[10px] font-black px-2 py-0.5 rounded-full">NEW</span>
-                                    <span class="bg-violet-50 text-violet-700 border border-violet-200 text-[10px] font-black px-2 py-0.5 rounded-full">全国検索＆A4志望校印刷</span>
-                                </div>
+                                <div class="flex flex-wrap items-center gap-1.5 mb-1"><span class="bg-violet-50 text-violet-700 border border-violet-200 text-[10px] font-black px-2 py-0.5 rounded-full">全国検索＆A4志望校印刷</span><span class="text-[11px] font-bold text-slate-400">24分野・偏差値8ランク</span></div>
                                 <h3 class="text-base sm:text-lg font-black text-slate-900 group-hover:text-indigo-700 transition">大学羅針盤｜大学検索＆比較</h3>
                                 <p class="text-xs text-slate-600 mt-1 leading-relaxed">キミの未来につながる大学を探そう。県内・隣県・学部・偏差値8ランクから検索＆壁貼り印刷！</p>
                             </div>
                         </div>
-                        <div class="flex justify-end">
-                            <span class="inline-flex items-center gap-1.5 bg-indigo-50 group-hover:bg-indigo-600 text-indigo-700 group-hover:text-white border border-indigo-200 font-black text-xs px-4 py-2 rounded-xl transition">
-                                <span>大学を探す</span>
+                        <div class="flex justify-end"><span class="inline-flex items-center gap-1.5 bg-indigo-50 group-hover:bg-indigo-600 text-indigo-700 group-hover:text-white border border-indigo-200 font-black text-xs px-4 py-2 rounded-xl transition"><span>大学を探す</span><i class="fa-solid fa-arrow-right text-[11px]"></i></span></div>
+                    </a>
+
+                    <!-- ⑦ 番長のお悩み相談「知恵の木」（全幅カード） -->
+                    <a id="banner-nayami-link" href="#" class="md:col-span-2 group bg-white border-2 border-emerald-200 border-t-4 border-t-emerald-600 hover:border-emerald-400 rounded-2xl p-5 shadow-sm hover:shadow-md transition hover:-translate-y-0.5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl flex-shrink-0">🌳</div>
+                            <div class="min-w-0 flex-1">
+                                <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                                    <span class="bg-emerald-600 text-white text-[10px] font-black px-2 py-0.5 rounded-full">NEW</span>
+                                    <span class="bg-amber-50 text-amber-800 border border-amber-200 text-[10px] font-black px-2 py-0.5 rounded-full">匿名投稿 ＆ A4印刷対応</span>
+                                </div>
+                                <h3 class="text-base sm:text-lg font-black text-slate-900 group-hover:text-emerald-700 transition">番長のお悩み相談「知恵の木」｜ひとりの悩みを、みんなの知恵に。</h3>
+                                <p class="text-xs text-slate-600 mt-1 leading-relaxed">勉強しない・進路がわからない・親子の接し方など、みんなの悩みが実になって育つ大きな木！実を触ると解決策とアクションプランが見つかります。</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-end shrink-0">
+                            <span class="inline-flex items-center gap-1.5 bg-emerald-600 group-hover:bg-emerald-700 text-white font-black text-xs px-5 py-2.5 rounded-xl shadow-sm transition">
+                                <span>知恵の木を開く</span>
                                 <i class="fa-solid fa-arrow-right text-[11px]"></i>
                             </span>
                         </div>
@@ -553,36 +435,24 @@
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                     <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center hover:shadow-md transition">
-                        <div class="w-12 h-12 bg-emerald-100 text-emerald-700 rounded-2xl flex items-center justify-center text-xl font-bold mx-auto mb-4">
-                            <i class="fa-solid fa-book-open"></i>
-                        </div>
+                        <div class="w-12 h-12 bg-emerald-100 text-emerald-700 rounded-2xl flex items-center justify-center text-xl font-bold mx-auto mb-4"><i class="fa-solid fa-book-open"></i></div>
                         <span class="bg-emerald-50 text-emerald-700 text-[11px] font-bold px-2.5 py-0.5 rounded-full border border-emerald-200 mb-2 inline-block">STEP 1</span>
                         <h3 class="text-lg font-bold text-slate-900 mb-2">まずは「教科書PDF」</h3>
-                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed text-left">
-                            いきなり練習問題を解くのではなく、単元の重要ルールや解き方のコツを図解した専用の解説書を読んで、基礎知識をしっかりインプットします。
-                        </p>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed text-left">いきなり練習問題を解くのではなく、単元の重要ルールや解き方のコツを図解した専用の解説書を読んで、基礎知識をしっかりインプットします。</p>
                     </div>
 
                     <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center hover:shadow-md transition">
-                        <div class="w-12 h-12 bg-indigo-100 text-indigo-700 rounded-2xl flex items-center justify-center text-xl font-bold mx-auto mb-4">
-                            <i class="fa-solid fa-pen-ruler"></i>
-                        </div>
+                        <div class="w-12 h-12 bg-indigo-100 text-indigo-700 rounded-2xl flex items-center justify-center text-xl font-bold mx-auto mb-4"><i class="fa-solid fa-pen-ruler"></i></div>
                         <span class="bg-indigo-50 text-indigo-700 text-[11px] font-bold px-2.5 py-0.5 rounded-full border border-indigo-200 mb-2 inline-block">STEP 2</span>
                         <h3 class="text-lg font-bold text-slate-900 mb-2">レベル別「問題プリント」</h3>
-                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed text-left">
-                            自分の実力に合わせて「基礎・標準・応用」から選んで練習。無理のないレベルからスタートし、段階を踏んで自信と学力を伸ばせます。
-                        </p>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed text-left">自分の実力に合わせて「基礎・標準・応用」から選んで練習。無理のないレベルからスタートし、段階を踏んで自信と学力を伸ばせます。</p>
                     </div>
 
                     <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center hover:shadow-md transition">
-                        <div class="w-12 h-12 bg-amber-100 text-amber-700 rounded-2xl flex items-center justify-center text-xl font-bold mx-auto mb-4">
-                            <i class="fa-solid fa-circle-check"></i>
-                        </div>
+                        <div class="w-12 h-12 bg-amber-100 text-amber-700 rounded-2xl flex items-center justify-center text-xl font-bold mx-auto mb-4"><i class="fa-solid fa-circle-check"></i></div>
                         <span class="bg-amber-50 text-amber-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full border border-amber-200 mb-2 inline-block">STEP 3</span>
                         <h3 class="text-lg font-bold text-slate-900 mb-2">安心の「別冊」解答解説</h3>
-                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed text-left">
-                            問題と解答が完全に別ファイルになっているので、問題を解く前に答えが見えません。親御さんの丸つけ管理にも安心です。
-                        </p>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed text-left">問題と解答が完全に別ファイルになっているので、問題を解く前に答えが見えません。親御さんの丸つけ管理にも安心です。</p>
                     </div>
                 </div>
             </div>
@@ -593,12 +463,8 @@
             <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center mb-8">
                     <div class="inline-flex flex-wrap items-center justify-center gap-2 mb-2">
-                        <span class="bg-indigo-100 text-indigo-700 border border-indigo-200 text-[11px] font-extrabold px-2.5 py-0.5 rounded-full">
-                            🖨️ 自宅のプリント学習環境づくり
-                        </span>
-                        <span class="bg-slate-100 text-slate-600 border border-slate-300 text-[11px] font-bold px-2.5 py-0.5 rounded-md">
-                            PR｜本コーナーはアフィリエイト広告を利用しています
-                        </span>
+                        <span class="bg-indigo-100 text-indigo-700 border border-indigo-200 text-[11px] font-extrabold px-2.5 py-0.5 rounded-full">🖨️ 自宅のプリント学習環境づくり</span>
+                        <span class="bg-slate-100 text-slate-600 border border-slate-300 text-[11px] font-bold px-2.5 py-0.5 rounded-md">PR｜本コーナーはアフィリエイト広告を利用しています</span>
                     </div>
                     <h2 class="text-xl sm:text-3xl font-black text-slate-900 leading-snug">
                         おうち学習がもっと続く！<span class="text-indigo-600">省スペース＆自動両面印刷</span>おすすめプリンター2選
@@ -608,16 +474,13 @@
                     </p>
                 </div>
 
-                <!-- 2機種比較カード -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
                     <!-- ① キヤノン PIXUS TS5530 -->
                     <div class="bg-white rounded-3xl border-2 border-rose-200/90 shadow-sm hover:shadow-md transition p-6 flex flex-col justify-between">
                         <div>
                             <div class="flex items-start justify-between gap-3 mb-4">
                                 <div class="flex items-center gap-3">
-                                    <div class="w-12 h-12 rounded-2xl bg-rose-50 border border-rose-200 text-rose-600 flex items-center justify-center text-xl flex-shrink-0">
-                                        <i class="fa-solid fa-print"></i>
-                                    </div>
+                                    <div class="w-12 h-12 rounded-2xl bg-rose-50 border border-rose-200 text-rose-600 flex items-center justify-center text-xl flex-shrink-0"><i class="fa-solid fa-print"></i></div>
                                     <div>
                                         <span class="inline-block bg-rose-100 text-rose-800 text-[10px] font-black px-2 py-0.5 rounded-md mb-1">Canon（キヤノン）・2025年秋モデル</span>
                                         <h3 class="text-lg sm:text-xl font-black text-slate-900">PIXUS TS5530</h3>
@@ -632,18 +495,9 @@
                             </div>
 
                             <ul class="space-y-2 text-xs sm:text-sm text-slate-600 mb-5 leading-relaxed">
-                                <li class="flex items-start gap-2">
-                                    <i class="fa-solid fa-check text-rose-500 mt-1 flex-shrink-0"></i>
-                                    <span><strong>用紙をセットしたままにしやすい前面カセット</strong>（A4普通紙100枚収納）。ホコリが入りにくく見た目もスッキリ。</span>
-                                </li>
-                                <li class="flex items-start gap-2">
-                                    <i class="fa-solid fa-check text-rose-500 mt-1 flex-shrink-0"></i>
-                                    <span><strong>コンパクトサイズ</strong>：幅374 × 奥行355 × 高さ168mm（約5.3kg）。印刷開始までの待機時間も短い設計です。</span>
-                                </li>
-                                <li class="flex items-start gap-2">
-                                    <i class="fa-solid fa-check text-rose-500 mt-1 flex-shrink-0"></i>
-                                    <span>スマホからのQRコード接続に対応しており、タブレットやスマホで選んだプリントをすぐ印刷できます。</span>
-                                </li>
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-rose-500 mt-1 flex-shrink-0"></i><span><strong>用紙をセットしたままにしやすい前面カセット</strong>（A4普通紙100枚収納）。ホコリが入りにくく見た目もスッキリ。</span></li>
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-rose-500 mt-1 flex-shrink-0"></i><span><strong>コンパクトサイズ</strong>：幅374 × 奥行355 × 高さ168mm（約5.3kg）。印刷開始までの待機時間も短い設計です。</span></li>
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-rose-500 mt-1 flex-shrink-0"></i><span>スマホからのQRコード接続に対応しており、タブレットやスマホで選んだプリントをすぐ印刷できます。</span></li>
                             </ul>
                         </div>
 
@@ -671,9 +525,7 @@
                         <div>
                             <div class="flex items-start justify-between gap-3 mb-4">
                                 <div class="flex items-center gap-3">
-                                    <div class="w-12 h-12 rounded-2xl bg-blue-50 border border-blue-200 text-blue-600 flex items-center justify-center text-xl flex-shrink-0">
-                                        <i class="fa-solid fa-print"></i>
-                                    </div>
+                                    <div class="w-12 h-12 rounded-2xl bg-blue-50 border border-blue-200 text-blue-600 flex items-center justify-center text-xl flex-shrink-0"><i class="fa-solid fa-print"></i></div>
                                     <div>
                                         <span class="inline-block bg-blue-100 text-blue-800 text-[10px] font-black px-2 py-0.5 rounded-md mb-1">EPSON（エプソン）</span>
                                         <h3 class="text-lg sm:text-xl font-black text-slate-900">カラリオ EW-456A</h3>
@@ -688,18 +540,9 @@
                             </div>
 
                             <ul class="space-y-2 text-xs sm:text-sm text-slate-600 mb-5 leading-relaxed">
-                                <li class="flex items-start gap-2">
-                                    <i class="fa-solid fa-check text-blue-500 mt-1 flex-shrink-0"></i>
-                                    <span><strong>なくなった色だけ交換できる4色独立インク</strong>。黒を多く使う学習プリント印刷でも無駄が出にくく経済的です。</span>
-                                </li>
-                                <li class="flex items-start gap-2">
-                                    <i class="fa-solid fa-check text-blue-500 mt-1 flex-shrink-0"></i>
-                                    <span><strong>よりスリム＆軽量</strong>：収納時 幅375 × 奥行300 × 高さ170mm（約4.3kg）。本棚や学習机の空きスペースに置きやすいサイズです。</span>
-                                </li>
-                                <li class="flex items-start gap-2">
-                                    <i class="fa-solid fa-check text-blue-500 mt-1 flex-shrink-0"></i>
-                                    <span>くっきりブラック（顔料黒）採用で問題文や小文字も読みやすく、1.44型カラー液晶とスマホアプリで簡単に初期設定できます。</span>
-                                </li>
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-blue-500 mt-1 flex-shrink-0"></i><span><strong>なくなった色だけ交換できる4色独立インク</strong>。黒を多く使う学習プリント印刷でも無駄が出にくく経済的です。</span></li>
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-blue-500 mt-1 flex-shrink-0"></i><span><strong>よりスリム＆軽量</strong>：収納時 幅375 × 奥行300 × 高さ170mm（約4.3kg）。本棚や学習机の空きスペースに置きやすいサイズです。</span></li>
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-blue-500 mt-1 flex-shrink-0"></i><span>くっきりブラック（顔料黒）採用で問題文や小文字も読みやすく、1.44型カラー液晶とスマホアプリで簡単に初期設定できます。</span></li>
                             </ul>
                         </div>
 
@@ -723,7 +566,6 @@
                     </div>
                 </div>
 
-                <!-- かんたん比較まとめ表 -->
                 <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
                     <div class="bg-slate-800 text-white px-4 py-2.5 text-xs sm:text-sm font-black flex items-center gap-2">
                         <i class="fa-solid fa-scale-balanced text-amber-300"></i>
@@ -731,44 +573,17 @@
                     </div>
                     <div class="overflow-x-auto">
                         <table class="w-full text-left border-collapse text-xs sm:text-sm">
-                            <thead>
-                                <tr class="bg-slate-50 border-b border-slate-200 text-slate-700">
-                                    <th class="py-2.5 px-4 font-bold">比較ポイント</th>
-                                    <th class="py-2.5 px-4 font-black text-rose-700">キヤノン PIXUS TS5530</th>
-                                    <th class="py-2.5 px-4 font-black text-blue-700">エプソン カラリオ EW-456A</th>
-                                </tr>
-                            </thead>
+                            <thead><tr class="bg-slate-50 border-b border-slate-200 text-slate-700"><th class="py-2.5 px-4 font-bold">比較ポイント</th><th class="py-2.5 px-4 font-black text-rose-700">キヤノン PIXUS TS5530</th><th class="py-2.5 px-4 font-black text-blue-700">エプソン カラリオ EW-456A</th></tr></thead>
                             <tbody class="divide-y divide-slate-100 text-slate-600">
-                                <tr>
-                                    <td class="py-2.5 px-4 font-bold text-slate-800 whitespace-nowrap">自動両面印刷</td>
-                                    <td class="py-2.5 px-4 font-bold text-emerald-700">○ 対応（A4等）</td>
-                                    <td class="py-2.5 px-4 font-bold text-emerald-700">○ 対応（A4等）</td>
-                                </tr>
-                                <tr>
-                                    <td class="py-2.5 px-4 font-bold text-slate-800 whitespace-nowrap">収納サイズ / 重さ</td>
-                                    <td class="py-2.5 px-4">幅374×奥行355×高168mm / 約5.3kg</td>
-                                    <td class="py-2.5 px-4">幅375×奥行300×高170mm / 約4.3kg</td>
-                                </tr>
-                                <tr>
-                                    <td class="py-2.5 px-4 font-bold text-slate-800 whitespace-nowrap">給紙方法</td>
-                                    <td class="py-2.5 px-4"><strong>前面カセット</strong>（ホコリに強い）</td>
-                                    <td class="py-2.5 px-4"><strong>背面トレイ</strong>（奥行きスリム）</td>
-                                </tr>
-                                <tr>
-                                    <td class="py-2.5 px-4 font-bold text-slate-800 whitespace-nowrap">インク交換</td>
-                                    <td class="py-2.5 px-4">4色（ヘッド一体型カートリッジ）</td>
-                                    <td class="py-2.5 px-4">4色（<strong>1色ずつ交換できる独立型</strong>）</td>
-                                </tr>
-                                <tr>
-                                    <td class="py-2.5 px-4 font-bold text-slate-800 whitespace-nowrap">こんなご家庭に◎</td>
-                                    <td class="py-2.5 px-4">用紙をセットしっぱなしにしたい・新しいモデルを選びたい</td>
-                                    <td class="py-2.5 px-4">置き場所の奥行きを抑えたい・黒だけ独立交換したい</td>
-                                </tr>
+                                <tr><td class="py-2.5 px-4 font-bold text-slate-800 whitespace-nowrap">自動両面印刷</td><td class="py-2.5 px-4 font-bold text-emerald-700">○ 対応（A4等）</td><td class="py-2.5 px-4 font-bold text-emerald-700">○ 対応（A4等）</td></tr>
+                                <tr><td class="py-2.5 px-4 font-bold text-slate-800 whitespace-nowrap">収納サイズ / 重さ</td><td class="py-2.5 px-4">幅374×奥行355×高168mm / 約5.3kg</td><td class="py-2.5 px-4">幅375×奥行300×高170mm / 約4.3kg</td></tr>
+                                <tr><td class="py-2.5 px-4 font-bold text-slate-800 whitespace-nowrap">給紙方法</td><td class="py-2.5 px-4"><strong>前面カセット</strong>（ホコリに強い）</td><td class="py-2.5 px-4"><strong>背面トレイ</strong>（奥行きスリム）</td></tr>
+                                <tr><td class="py-2.5 px-4 font-bold text-slate-800 whitespace-nowrap">インク交換</td><td class="py-2.5 px-4">4色（ヘッド一体型カートリッジ）</td><td class="py-2.5 px-4">4色（<strong>1色ずつ交換できる独立型</strong>）</td></tr>
+                                <tr><td class="py-2.5 px-4 font-bold text-slate-800 whitespace-nowrap">こんなご家庭に◎</td><td class="py-2.5 px-4">用紙をセットしっぱなしにしたい・新しいモデルを選びたい</td><td class="py-2.5 px-4">置き場所の奥行きを抑えたい・黒だけ独立交換したい</td></tr>
                             </tbody>
                         </table>
                     </div>
                 </div>
-
                 <p class="text-[11px] text-slate-400 text-center mt-4 leading-relaxed">
                     ※ 上記の仕様はメーカー公式情報に基づきます。実際の価格・在庫状況・セット内容・対応OSや純正インク型番は各販売ページの最新情報をご確認ください。
                 </p>
@@ -815,21 +630,17 @@
                                 <option value="プリントの見切れ・はみ出し・重複の報告">📄 プリントの見切れ・はみ出し・重複の報告</option>
                             </select>
                         </div>
-
                         <div>
                             <label class="block text-xs font-bold text-slate-700 mb-1.5">学年・教科・単元名など</label>
                             <input type="text" id="fb-target" placeholder="例：中2 英語の「比較」/ 中1 英語 Unit 3 の応用問題 など" class="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
                         </div>
-
                         <div>
                             <label class="block text-xs font-bold text-slate-700 mb-1.5">詳しい内容・メッセージ <span class="text-rose-500">*</span></label>
                             <textarea id="fb-content" rows="4" required placeholder="例：定期テスト対策に、過去形の標準〜応用問題をたくさん解きたいです！いつも使ってます、応援してます！" class="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
                         </div>
-
                         <div class="pt-2 text-center">
                             <button type="submit" id="fb-submit-btn" class="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-8 py-3 rounded-xl shadow transition text-sm flex items-center justify-center space-x-2 mx-auto">
-                                <i class="fa-solid fa-paper-plane"></i>
-                                <span>番長にリクエストを送る</span>
+                                <i class="fa-solid fa-paper-plane"></i><span>番長にリクエストを送る</span>
                             </button>
                         </div>
                     </form>
@@ -853,20 +664,12 @@
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
                     <div class="bg-white rounded-2xl border border-slate-200 p-5">
-                        <h3 class="font-extrabold text-slate-900 mb-2 flex items-center">
-                            <i class="fa-solid fa-file-pdf text-indigo-600 mr-2"></i> 無料プリント教材の特長（英語・数学・国語・理科・社会）
-                        </h3>
-                        <p>
-                            小学生・中学生・高校生向けの重要単元を厳選し、教科書レベルの基礎から偏差値60以上を目指す応用問題まで無料PDFで公開しています。問題プリントと解答・解説が別冊になっているため、家庭学習での丸つけやテスト直前の反復演習に最適です。
-                        </p>
+                        <h3 class="font-extrabold text-slate-900 mb-2 flex items-center"><i class="fa-solid fa-file-pdf text-indigo-600 mr-2"></i> 無料プリント教材の特長（英語・数学・国語・理科・社会）</h3>
+                        <p>小学生・中学生・高校生向けの重要単元を厳選し、教科書レベルの基礎から偏差値60以上を目指す応用問題まで無料PDFで公開しています。問題プリントと解答・解説が別冊になっているため、家庭学習での丸つけやテスト直前の反復演習に最適です。</p>
                     </div>
                     <div class="bg-white rounded-2xl border border-slate-200 p-5">
-                        <h3 class="font-extrabold text-slate-900 mb-2 flex items-center">
-                            <i class="fa-solid fa-bolt text-amber-500 mr-2"></i> 道場・英検・ラボ・偏差値マップ・成長カルテ・大学羅針盤
-                        </h3>
-                        <p>
-                            スキマ時間には主要5教科4,200問の「4択道場」や、英検4級〜準2級プラス（計2,070問）対応の「英検クエスト」、最新研究に基づく「番長ラボ」が無料で利用可能。さらに全国47都道府県の「高校偏差値マップ」、小・中・高対応の偏差値推移記録「成長カルテ」、全国大学検索＆A4志望校プリント作成「大学羅針盤」もご活用いただけます。
-                        </p>
+                        <h3 class="font-extrabold text-slate-900 mb-2 flex items-center"><i class="fa-solid fa-bolt text-amber-500 mr-2"></i> 道場・英検・ラボ・進路ツール・知恵の木</h3>
+                        <p>スキマ時間には主要5教科4,200問の「4択道場」や、英検5級〜準2級プラス（計2,570問）対応の「英検クエスト」、最新研究に基づく「番長ラボ」が無料で利用可能。さらに「高校偏差値マップ」「成長カルテ」「大学羅針盤」、勉強や進路の悩みを共有・印刷できる「知恵の木」もご活用いただけます。</p>
                     </div>
                 </div>
             </div>
@@ -877,13 +680,8 @@
     <footer class="bg-slate-900 text-slate-400 py-12">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
             <div class="flex items-center space-x-3">
-                <div class="bg-indigo-600 text-white p-2.5 rounded-xl flex items-center justify-center">
-                    <i class="fa-solid fa-graduation-cap text-lg"></i>
-                </div>
-                <div>
-                    <span class="text-white font-black text-lg block leading-tight">プリント番長</span>
-                    <span class="text-xs text-slate-500">おうちで学べる、小・中・高の無料学習プリント</span>
-                </div>
+                <div class="bg-indigo-600 text-white p-2.5 rounded-xl flex items-center justify-center"><i class="fa-solid fa-graduation-cap text-lg"></i></div>
+                <div><span class="text-white font-black text-lg block leading-tight">プリント番長</span><span class="text-xs text-slate-500">おうちで学べる、小・中・高の無料学習プリント</span></div>
             </div>
             <div class="flex flex-wrap justify-center gap-4 text-xs font-bold text-slate-400">
                 <a id="foot-eiken" href="#" class="hover:text-amber-300">⚔️ 英検クエスト</a>
@@ -892,12 +690,11 @@
                 <a id="foot-hensachi" href="#" class="hover:text-amber-300">🗺️ 高校偏差値マップ</a>
                 <a id="foot-karte" href="#" class="hover:text-emerald-300">📈 成長カルテ</a>
                 <a id="foot-daigaku" href="#" class="hover:text-sky-300">🧭 大学羅針盤</a>
+                <a id="foot-nayami" href="#" class="hover:text-emerald-300">🌳 知恵の木</a>
                 <a href="#printer" class="hover:text-white">🖨️ おすすめプリンター</a>
                 <button type="button" onclick="openPrivacyModal()" class="hover:text-white underline decoration-slate-600">プライバシーポリシー・広告表記</button>
             </div>
-            <p class="text-xs text-slate-500 text-center md:text-left">
-                &copy; プリント番長 All Rights Reserved. 塾に通わなくても学べる無料プリント教材.
-            </p>
+            <p class="text-xs text-slate-500 text-center md:text-left">&copy; プリント番長 All Rights Reserved. 塾に通わなくても学べる無料プリント教材.</p>
         </div>
     </footer>
 
@@ -906,18 +703,14 @@
         <div class="bg-white rounded-3xl p-6 sm:p-8 max-w-md w-full shadow-2xl text-center transform transition-all">
             <div id="modal-char-wrap" class="w-24 h-24 mx-auto mb-3 flex items-center justify-center">
                 <img id="modal-char-img" src="" referrerpolicy="no-referrer" alt="プリント番長 お礼" class="w-full h-full object-contain" onerror="this.style.display='none'; document.getElementById('modal-fallback-icon').style.display='flex';">
-                <div id="modal-fallback-icon" style="display:none" class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full items-center justify-center text-3xl">
-                    <i class="fa-solid fa-circle-check"></i>
-                </div>
+                <div id="modal-fallback-icon" style="display:none" class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full items-center justify-center text-3xl"><i class="fa-solid fa-circle-check"></i></div>
             </div>
             <h3 class="text-xl font-extrabold text-slate-900 mb-2">リクエストを送信しました！</h3>
             <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-6">
                 温かいメッセージ・リクエストありがとうございます！<br>
                 いただいたご意見をもとに、新しい問題の追加やプリントの改善を進めてまいります。一緒に良いサイトにしていきましょう！
             </p>
-            <button onclick="closeModal()" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2.5 rounded-xl text-sm transition">
-                閉じる
-            </button>
+            <button onclick="closeModal()" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2.5 rounded-xl text-sm transition">閉じる</button>
         </div>
     </div>
 
@@ -926,378 +719,148 @@
         <div class="bg-white rounded-3xl p-6 sm:p-8 max-w-2xl w-full max-h-[85vh] overflow-y-auto shadow-2xl text-left">
             <div class="flex items-center justify-between border-b border-slate-200 pb-3 mb-4">
                 <h3 class="text-lg font-black text-slate-900">プライバシーポリシー・広告表記・免責事項</h3>
-                <button type="button" onclick="closePrivacyModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center text-sm">
-                    <i class="fa-solid fa-xmark"></i>
-                </button>
+                <button type="button" onclick="closePrivacyModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center text-sm"><i class="fa-solid fa-xmark"></i></button>
             </div>
             <div class="space-y-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
-                <div>
-                    <h4 class="font-bold text-slate-900 mb-1">1. アクセス解析ツールについて</h4>
-                    <p>当サイト「プリント番長」では、サイトの利用状況の把握とサービス品質向上のため、Googleによるアクセス解析ツール「Googleアナリティクス（GA4）」および「Googleタグマネージャー（GTM）」を利用しています。トラフィックデータの収集のためにCookieが使用されますが、このデータは匿名で収集されており、個人を特定するものではありません。Cookieを無効にすることで収集を拒否することも可能です。</p>
-                </div>
-                <div>
-                    <h4 class="font-bold text-slate-900 mb-1">2. アフィリエイトプログラム・広告表記について</h4>
-                    <p>当サイトは、Amazonアソシエイト・プログラム、楽天アフィリエイト、Yahoo!ショッピング等の各種アフィリエイトプログラム（もしもアフィリエイト等を含む）に参加し、適格販売により紹介料を得る場合があります。紹介リンクには「PR」等の広告表記を行っております。</p>
-                </div>
-                <div>
-                    <h4 class="font-bold text-slate-900 mb-1">3. ブラウザ保存データ・お問い合わせについて</h4>
-                    <p>「4択道場」「英検クエスト」「成長カルテ」「大学羅針盤」の学習履歴や偏差値記録・志望校リストは、ご利用者のブラウザ内（localStorage）に保存されます。リクエストフォームから送信された内容は、教材改善・追加対応の目的のみに利用いたします。</p>
-                </div>
-                <div>
-                    <h4 class="font-bold text-slate-900 mb-1">4. 免責事項</h4>
-                    <p>当サイトからリンクやバナーなどによって他のサイトへ移動された場合、移動先サイトで提供される情報、商品価格・在庫・サービス等について一切の責任を負いません。学習プリント・偏差値情報等については正確性に配慮して作成しておりますが、最新の入試要項・出題基準等は必ず公的機関や各公式サイトをご確認のうえご活用ください。</p>
-                </div>
+                <div><h4 class="font-bold text-slate-900 mb-1">1. アクセス解析ツールについて</h4><p>当サイト「プリント番長」では、サイトの利用状況の把握とサービス品質向上のため、Googleによるアクセス解析ツール「Googleアナリティクス（GA4）」および「Googleタグマネージャー（GTM）」を利用しています。トラフィックデータの収集のためにCookieが使用されますが、このデータは匿名で収集されており、個人を特定するものではありません。Cookieを無効にすることで収集を拒否することも可能です。</p></div>
+                <div><h4 class="font-bold text-slate-900 mb-1">2. アフィリエイトプログラム・広告表記について</h4><p>当サイトは、Amazonアソシエイト・プログラム、楽天アフィリエイト、Yahoo!ショッピング等の各種アフィリエイトプログラム（もしもアフィリエイト等を含む）に参加し、適格販売により紹介料を得る場合があります。紹介リンクには「PR」等の広告表記を行っております。</p></div>
+                <div><h4 class="font-bold text-slate-900 mb-1">3. ブラウザ保存データ・お問い合わせ・お悩み投稿について</h4><p>「4択道場」「英検クエスト」「成長カルテ」「大学羅針盤」「知恵の木」の学習履歴や偏差値記録・志望校リスト・参考になった履歴は、ご利用者のブラウザ内（localStorage）に保存されます。リクエストや知恵の木フォームから送信された内容は、教材改善・匿名公開ナレッジの作成目的のみに利用いたします。</p></div>
+                <div><h4 class="font-bold text-slate-900 mb-1">4. 免責事項</h4><p>当サイトからリンクやバナーなどによって他のサイトへ移動された場合、移動先サイトで提供される情報、商品価格・在庫・サービス等について一切の責任を負いません。学習プリント・偏差値情報等については正確性に配慮して作成しておりますが、最新の入試要項・出題基準等は必ず公的機関や各公式サイトをご確認のうえご活用ください。</p></div>
             </div>
-            <div class="mt-6 text-center">
-                <button type="button" onclick="closePrivacyModal()" class="bg-slate-900 hover:bg-slate-800 text-white font-bold px-8 py-2.5 rounded-xl text-sm transition">
-                    閉じる
-                </button>
-            </div>
+            <div class="mt-6 text-center"><button type="button" onclick="closePrivacyModal()" class="bg-slate-900 hover:bg-slate-800 text-white font-bold px-8 py-2.5 rounded-xl text-sm transition">閉じる</button></div>
         </div>
     </div>
 
-    <!-- スクリプト -->
     <script>
         const SUBJECT_MASTER = {
-            english: {
-                key: 'english', name: '英語', icon: 'fa-globe', order: 1,
-                activeBtn:  'bg-emerald-600 text-white border-emerald-700 shadow-sm ring-2 ring-emerald-200',
-                idleBtn:    'bg-emerald-50/80 text-emerald-800 border-emerald-200 hover:bg-emerald-100',
-                activeIcon: 'text-white', idleIcon: 'text-emerald-600',
-                unitBadge:  'bg-emerald-100 text-emerald-700 border border-emerald-200',
-                cardHover:  'hover:border-emerald-300'
-            },
-            math: {
-                key: 'math', name: '数学', icon: 'fa-calculator', order: 2,
-                activeBtn:  'bg-rose-600 text-white border-rose-700 shadow-sm ring-2 ring-rose-200',
-                idleBtn:    'bg-rose-50/80 text-rose-800 border-rose-200 hover:bg-rose-100',
-                activeIcon: 'text-white', idleIcon: 'text-rose-600',
-                unitBadge:  'bg-rose-100 text-rose-700 border border-rose-200',
-                cardHover:  'hover:border-rose-300'
-            },
-            japanese: {
-                key: 'japanese', name: '国語', icon: 'fa-book', order: 3,
-                activeBtn:  'bg-blue-600 text-white border-blue-700 shadow-sm ring-2 ring-blue-200',
-                idleBtn:    'bg-blue-50/80 text-blue-800 border-blue-200 hover:bg-blue-100',
-                activeIcon: 'text-white', idleIcon: 'text-blue-600',
-                unitBadge:  'bg-blue-100 text-blue-700 border border-blue-200',
-                cardHover:  'hover:border-blue-300'
-            },
-            science: {
-                key: 'science', name: '理科', icon: 'fa-flask', order: 4,
-                activeBtn:  'bg-purple-600 text-white border-purple-700 shadow-sm ring-2 ring-purple-200',
-                idleBtn:    'bg-purple-50/80 text-purple-800 border-purple-200 hover:bg-purple-100',
-                activeIcon: 'text-white', idleIcon: 'text-purple-600',
-                unitBadge:  'bg-purple-100 text-purple-700 border border-purple-200',
-                cardHover:  'hover:border-purple-300'
-            },
-            society: {
-                key: 'society', name: '社会', icon: 'fa-landmark', order: 5,
-                activeBtn:  'bg-yellow-400 text-slate-900 border-yellow-500 shadow-sm ring-2 ring-yellow-200',
-                idleBtn:    'bg-yellow-50/90 text-yellow-900 border-yellow-300 hover:bg-yellow-100',
-                activeIcon: 'text-slate-900', idleIcon: 'text-yellow-600',
-                unitBadge:  'bg-yellow-100 text-yellow-800 border border-yellow-300',
-                cardHover:  'hover:border-yellow-400'
-            }
+            english: { key: 'english', name: '英語', icon: 'fa-globe', order: 1, activeBtn: 'bg-emerald-600 text-white border-emerald-700 shadow-sm ring-2 ring-emerald-200', idleBtn: 'bg-emerald-50/80 text-emerald-800 border-emerald-200 hover:bg-emerald-100', activeIcon: 'text-white', idleIcon: 'text-emerald-600', unitBadge: 'bg-emerald-100 text-emerald-700 border border-emerald-200', cardHover: 'hover:border-emerald-300' },
+            math: { key: 'math', name: '数学', icon: 'fa-calculator', order: 2, activeBtn: 'bg-rose-600 text-white border-rose-700 shadow-sm ring-2 ring-rose-200', idleBtn: 'bg-rose-50/80 text-rose-800 border-rose-200 hover:bg-rose-100', activeIcon: 'text-white', idleIcon: 'text-rose-600', unitBadge: 'bg-rose-100 text-rose-700 border border-rose-200', cardHover: 'hover:border-rose-300' },
+            japanese: { key: 'japanese', name: '国語', icon: 'fa-book', order: 3, activeBtn: 'bg-blue-600 text-white border-blue-700 shadow-sm ring-2 ring-blue-200', idleBtn: 'bg-blue-50/80 text-blue-800 border-blue-200 hover:bg-blue-100', activeIcon: 'text-white', idleIcon: 'text-blue-600', unitBadge: 'bg-blue-100 text-blue-700 border border-blue-200', cardHover: 'hover:border-blue-300' },
+            science: { key: 'science', name: '理科', icon: 'fa-flask', order: 4, activeBtn: 'bg-purple-600 text-white border-purple-700 shadow-sm ring-2 ring-purple-200', idleBtn: 'bg-purple-50/80 text-purple-800 border-purple-200 hover:bg-purple-100', activeIcon: 'text-white', idleIcon: 'text-purple-600', unitBadge: 'bg-purple-100 text-purple-700 border border-purple-200', cardHover: 'hover:border-purple-300' },
+            society: { key: 'society', name: '社会', icon: 'fa-landmark', order: 5, activeBtn: 'bg-yellow-400 text-slate-900 border-yellow-500 shadow-sm ring-2 ring-yellow-200', idleBtn: 'bg-yellow-50/90 text-yellow-900 border-yellow-300 hover:bg-yellow-100', activeIcon: 'text-slate-900', idleIcon: 'text-yellow-600', unitBadge: 'bg-yellow-100 text-yellow-800 border border-yellow-300', cardHover: 'hover:border-yellow-400' }
         };
+        const DEFAULT_SUB_STYLE = { icon: 'fa-book', order: 99, activeBtn: 'bg-indigo-600 text-white border-indigo-700 shadow-sm', idleBtn: 'bg-slate-100 text-slate-600 border-slate-200 hover:bg-slate-200', activeIcon: 'text-white', idleIcon: 'text-slate-500', unitBadge: 'bg-indigo-100 text-indigo-700 border border-indigo-200', cardHover: 'hover:border-indigo-300' };
+        const TARGET_SHEETS = [{ name: '英語', key: 'english' }, { name: '数学', key: 'math' }, { name: '国語', key: 'japanese' }, { name: '理科', key: 'science' }, { name: '社会', key: 'society' }];
+        const LEVEL_CONFIG = { '基礎': { badge: 'bg-emerald-50 text-emerald-700 border-emerald-200', order: 1 }, '標準': { badge: 'bg-sky-50 text-sky-700 border-sky-200', order: 2 }, '応用': { badge: 'bg-purple-50 text-purple-700 border-purple-200', order: 3 } };
 
-        const DEFAULT_SUB_STYLE = {
-            icon: 'fa-book', order: 99,
-            activeBtn:  'bg-indigo-600 text-white border-indigo-700 shadow-sm',
-            idleBtn:    'bg-slate-100 text-slate-600 border-slate-200 hover:bg-slate-200',
-            activeIcon: 'text-white', idleIcon: 'text-slate-500',
-            unitBadge:  'bg-indigo-100 text-indigo-700 border border-indigo-200',
-            cardHover:  'hover:border-indigo-300'
-        };
-
-        const TARGET_SHEETS = [
-            { name: '英語', key: 'english' },
-            { name: '数学', key: 'math' },
-            { name: '国語', key: 'japanese' },
-            { name: '理科', key: 'science' },
-            { name: '社会', key: 'society' }
-        ];
-
-        const LEVEL_CONFIG = {
-            '基礎': { badge: 'bg-emerald-50 text-emerald-700 border-emerald-200', order: 1 },
-            '標準': { badge: 'bg-sky-50 text-sky-700 border-sky-200', order: 2 },
-            '応用': { badge: 'bg-purple-50 text-purple-700 border-purple-200', order: 3 }
-        };
-
-        let allGroupedUnits = [];
-        let allFaqs = [];
-        let availableGrades = [];
-        let availableSubjects = [];
-        let currentGrade = '';
-        let currentSubject = '';
-
-        // 番長ラボ 日替わりトリビア用データ
-        let labTriviaList = [
-            {
-                id: 'LAB-001',
-                title: '教科書を閉じて思い出す方が記憶に定着する！',
-                summary: '何度も読み返すより思い出す練習（想起練習）が効果的です'
-            }
-        ];
+        let allGroupedUnits = [], allFaqs = [], availableGrades = [], availableSubjects = [], currentGrade = '', currentSubject = '';
+        let labTriviaList = [{ id: 'LAB-001', title: '教科書を閉じて思い出す方が記憶に定着する！', summary: '何度も読み返すより思い出す練習（想起練習）が効果的です' }];
         let currentTriviaIdx = 0;
 
         function getTodayTriviaIndex(len) {
             if (len <= 1) return 0;
-            const now = new Date();
-            const jst = new Date(now.getTime() + 9 * 60 * 60 * 1000);
+            const jst = new Date(Date.now() + 9 * 60 * 60 * 1000);
             const seed = jst.getUTCFullYear() * 372 + (jst.getUTCMonth() + 1) * 31 + jst.getUTCDate();
             return (seed * 17 + 5) % len;
         }
-
         function renderTriviaBar(idx) {
-            if (!labTriviaList || labTriviaList.length === 0) return;
+            if (!labTriviaList || !labTriviaList.length) return;
             currentTriviaIdx = ((idx % labTriviaList.length) + labTriviaList.length) % labTriviaList.length;
-            const item = labTriviaList[currentTriviaIdx];
-            const targetUrl = `${LAB_URL}?id=${encodeURIComponent(item.id)}`;
-            const linkEl = document.getElementById('daily-trivia-link');
-            const moreEl = document.getElementById('daily-trivia-more');
-            const textEl = document.getElementById('daily-trivia-text');
-            if (linkEl) linkEl.href = targetUrl;
-            if (moreEl) moreEl.href = targetUrl;
-            if (textEl) {
-                const line = item.summary ? `${item.title}｜${item.summary}` : item.title;
-                textEl.textContent = line;
-                textEl.title = line;
-            }
+            const item = labTriviaList[currentTriviaIdx], targetUrl = `${LAB_URL}?id=${encodeURIComponent(item.id)}`;
+            const linkEl = document.getElementById('daily-trivia-link'), moreEl = document.getElementById('daily-trivia-more'), textEl = document.getElementById('daily-trivia-text');
+            if (linkEl) linkEl.href = targetUrl; if (moreEl) moreEl.href = targetUrl;
+            if (textEl) { const line = item.summary ? `${item.title}｜${item.summary}` : item.title; textEl.textContent = line; textEl.title = line; }
         }
-
         function pickNextTrivia() {
             if (!labTriviaList || labTriviaList.length <= 1) return;
             let nextIdx = Math.floor(Math.random() * labTriviaList.length);
-            if (nextIdx === currentTriviaIdx) {
-                nextIdx = (currentTriviaIdx + 1) % labTriviaList.length;
-            }
+            if (nextIdx === currentTriviaIdx) nextIdx = (currentTriviaIdx + 1) % labTriviaList.length;
             renderTriviaBar(nextIdx);
         }
-
-        function trackTriviaClick() {
-            try {
-                if (typeof gtag !== 'function') return;
-                const item = labTriviaList[currentTriviaIdx];
-                gtag('event', 'trivia_click', {
-                    article_id: item ? item.id : '',
-                    article_title: item ? item.title.slice(0, 80) : ''
-                });
-            } catch (e) {}
-        }
-
-        function trackPrinterClick(modelName, mallName) {
-            try {
-                if (typeof gtag !== 'function') return;
-                gtag('event', 'printer_click', {
-                    printer_model: modelName,
-                    shop_mall: mallName
-                });
-            } catch (e) {}
-        }
-
-        function openPrivacyModal() {
-            const m = document.getElementById('privacy-modal');
-            if (m) m.classList.remove('hidden');
-        }
-
-        function closePrivacyModal() {
-            const m = document.getElementById('privacy-modal');
-            if (m) m.classList.add('hidden');
-        }
+        function trackTriviaClick() { try { if (typeof gtag !== 'function') return; const item = labTriviaList[currentTriviaIdx]; gtag('event', 'trivia_click', { article_id: item ? item.id : '', article_title: item ? item.title.slice(0, 80) : '' }); } catch (e) {} }
+        function trackPrinterClick(modelName, mallName) { try { if (typeof gtag !== 'function') return; gtag('event', 'printer_click', { printer_model: modelName, shop_mall: mallName }); } catch (e) {} }
+        function openPrivacyModal() { const m = document.getElementById('privacy-modal'); if (m) m.classList.remove('hidden'); }
+        function closePrivacyModal() { const m = document.getElementById('privacy-modal'); if (m) m.classList.add('hidden'); }
 
         async function fetchLabTrivia() {
             renderTriviaBar(0);
             try {
-                const url = `https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID}/gviz/tq?tqx=out:json&headers=1&sheet=${encodeURIComponent('番長ラボ')}`;
-                const res = await fetch(url);
+                const res = await fetch(`https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID}/gviz/tq?tqx=out:json&headers=1&sheet=${encodeURIComponent('番長ラボ')}`);
                 if (!res.ok) return;
-                const text = await res.text();
-                if (text.includes('status":"error"')) return;
-                const json = JSON.parse(text.substring(47).slice(0, -2));
-                const rows = json.table ? json.table.rows : [];
+                const text = await res.text(); if (text.includes('status":"error"')) return;
+                const rows = (JSON.parse(text.substring(47).slice(0, -2)).table || {}).rows || [];
                 const loaded = [];
                 rows.forEach(r => {
-                    const c = r.c || [];
-                    const id = c[0] && c[0].v != null ? String(c[0].v).trim() : '';
-                    const title = c[5] && c[5].v != null ? String(c[5].v).trim() : '';
-                    const summary = c[6] && c[6].v != null ? String(c[6].v).trim() : '';
-                    const status = c[16] && c[16].v != null ? String(c[16].v).trim() : '';
-                    if (!id || id === '記事ID' || !title) return;
-                    if (status && status !== '公開') return;
+                    const c = r.c || [], id = c[0] && c[0].v != null ? String(c[0].v).trim() : '', title = c[5] && c[5].v != null ? String(c[5].v).trim() : '', summary = c[6] && c[6].v != null ? String(c[6].v).trim() : '', status = c[16] && c[16].v != null ? String(c[16].v).trim() : '';
+                    if (!id || id === '記事ID' || !title || (status && status !== '公開')) return;
                     loaded.push({ id, title, summary });
                 });
-                if (loaded.length > 0) {
-                    labTriviaList = loaded;
-                    renderTriviaBar(getTodayTriviaIndex(labTriviaList.length));
-                }
+                if (loaded.length > 0) { labTriviaList = loaded; renderTriviaBar(getTodayTriviaIndex(labTriviaList.length)); }
             } catch (e) {}
         }
 
-        function escapeAttr(str) {
-            return String(str || '')
-                .replace(/&/g, '&amp;')
-                .replace(/"/g, '&quot;')
-                .replace(/</g, '&lt;')
-                .replace(/>/g, '&gt;');
-        }
-
+        function escapeAttr(str) { return String(str || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
         function trackPdfClick(el) {
             try {
                 if (typeof gtag !== 'function' || !el) return;
-                const pdfName    = (el.getAttribute('data-pdf-name') || '').slice(0, 100);
-                const pdfGrade   = (el.getAttribute('data-pdf-grade') || '').slice(0, 40);
-                const pdfSubject = (el.getAttribute('data-pdf-subject') || '').slice(0, 40);
-                const pdfType    = (el.getAttribute('data-pdf-type') || '').slice(0, 40);
-                gtag('event', 'pdf_click', {
-                    pdf_name: pdfName,
-                    pdf_grade: pdfGrade,
-                    pdf_subject: pdfSubject,
-                    pdf_type: pdfType
-                });
+                gtag('event', 'pdf_click', { pdf_name: (el.getAttribute('data-pdf-name') || '').slice(0, 100), pdf_grade: (el.getAttribute('data-pdf-grade') || '').slice(0, 40), pdf_subject: (el.getAttribute('data-pdf-subject') || '').slice(0, 40), pdf_type: (el.getAttribute('data-pdf-type') || '').slice(0, 40) });
             } catch (e) {}
         }
 
         function getDriveImageCandidates(rawUrl) {
             if (!rawUrl || typeof rawUrl !== 'string') return [];
-            const trimmed = rawUrl.trim();
-            if (!trimmed) return [];
+            const trimmed = rawUrl.trim(); if (!trimmed) return [];
             const match = trimmed.match(/\/d\/([a-zA-Z0-9_-]+)/) || trimmed.match(/id=([a-zA-Z0-9_-]+)/);
-            if (match && match[1]) {
-                const id = match[1];
-                return [
-                    `https://lh3.googleusercontent.com/d/${id}`,
-                    `https://drive.google.com/thumbnail?id=${id}&sz=w2000`,
-                    `https://lh4.googleusercontent.com/d/${id}`,
-                    `https://drive.google.com/uc?export=view&id=${id}`
-                ];
-            }
+            if (match && match[1]) { const id = match[1]; return [`https://lh3.googleusercontent.com/d/${id}`, `https://drive.google.com/thumbnail?id=${id}&sz=w2000`, `https://lh4.googleusercontent.com/d/${id}`, `https://drive.google.com/uc?export=view&id=${id}`]; }
             return trimmed.startsWith('http') ? [trimmed] : [];
         }
-
         function handleImgFallback(imgEl, failMode = 'hide-wrap') {
             const rawList = imgEl.getAttribute('data-fallbacks');
             if (rawList) {
-                const candidates = rawList.split('|');
-                const nextIdx = Number(imgEl.getAttribute('data-fb-idx') || '0') + 1;
-                if (nextIdx < candidates.length) {
-                    imgEl.setAttribute('data-fb-idx', String(nextIdx));
-                    imgEl.src = candidates[nextIdx];
-                    return;
-                }
+                const candidates = rawList.split('|'), nextIdx = Number(imgEl.getAttribute('data-fb-idx') || '0') + 1;
+                if (nextIdx < candidates.length) { imgEl.setAttribute('data-fb-idx', String(nextIdx)); imgEl.src = candidates[nextIdx]; return; }
             }
-            if (failMode === 'hide-banner') {
-                const section = document.getElementById('hero-banner-section');
-                if (section) section.classList.add('hidden');
-            } else if (failMode === 'hide-wrap') {
-                if (imgEl.parentElement) imgEl.parentElement.classList.add('hidden');
-            } else {
-                imgEl.style.display = 'none';
-            }
+            if (failMode === 'hide-banner') { const s = document.getElementById('hero-banner-section'); if (s) s.classList.add('hidden'); }
+            else if (failMode === 'hide-wrap') { if (imgEl.parentElement) imgEl.parentElement.classList.add('hidden'); }
+            else imgEl.style.display = 'none';
         }
-
         function setImgWithFallback(imgEl, rawUrl, wrapEl = null) {
             const candidates = getDriveImageCandidates(rawUrl);
-            if (candidates.length > 0 && imgEl) {
-                imgEl.setAttribute('data-fallbacks', candidates.join('|'));
-                imgEl.setAttribute('data-fb-idx', '0');
-                imgEl.src = candidates[0];
-                if (wrapEl) wrapEl.classList.remove('hidden');
-                return true;
-            }
+            if (candidates.length > 0 && imgEl) { imgEl.setAttribute('data-fallbacks', candidates.join('|')); imgEl.setAttribute('data-fb-idx', '0'); imgEl.src = candidates[0]; if (wrapEl) wrapEl.classList.remove('hidden'); return true; }
             return false;
         }
 
-        function setupTopBanner() {
-            const rawUrl = (typeof TOP_BANNER_IMAGE_URL !== 'undefined') ? TOP_BANNER_IMAGE_URL : '';
-            setImgWithFallback(
-                document.getElementById('hero-banner-img'),
-                rawUrl,
-                document.getElementById('hero-banner-section')
-            );
-        }
-
+        function setupTopBanner() { setImgWithFallback(document.getElementById('hero-banner-img'), typeof TOP_BANNER_IMAGE_URL !== 'undefined' ? TOP_BANNER_IMAGE_URL : '', document.getElementById('hero-banner-section')); }
         function setupCharacterImages() {
-            setImgWithFallback(
-                document.getElementById('char-normal-img'),
-                typeof CHAR_IMG_NORMAL !== 'undefined' ? CHAR_IMG_NORMAL : '',
-                document.getElementById('char-normal-wrap')
-            );
-            setImgWithFallback(
-                document.getElementById('char-happy-img'),
-                typeof CHAR_IMG_HAPPY !== 'undefined' ? CHAR_IMG_HAPPY : '',
-                document.getElementById('char-happy-wrap')
-            );
+            setImgWithFallback(document.getElementById('char-normal-img'), typeof CHAR_IMG_NORMAL !== 'undefined' ? CHAR_IMG_NORMAL : '', document.getElementById('char-normal-wrap'));
+            setImgWithFallback(document.getElementById('char-happy-img'), typeof CHAR_IMG_HAPPY !== 'undefined' ? CHAR_IMG_HAPPY : '', document.getElementById('char-happy-wrap'));
             const jumpUrl = typeof CHAR_IMG_JUMP !== 'undefined' ? CHAR_IMG_JUMP : '';
-            setImgWithFallback(
-                document.getElementById('char-jump-img'),
-                jumpUrl,
-                document.getElementById('char-jump-wrap')
-            );
+            setImgWithFallback(document.getElementById('char-jump-img'), jumpUrl, document.getElementById('char-jump-wrap'));
             if (!setImgWithFallback(document.getElementById('modal-char-img'), jumpUrl)) {
-                const img = document.getElementById('modal-char-img');
-                const fb = document.getElementById('modal-fallback-icon');
-                if (img) img.style.display = 'none';
-                if (fb) fb.style.display = 'flex';
+                const img = document.getElementById('modal-char-img'), fb = document.getElementById('modal-fallback-icon');
+                if (img) img.style.display = 'none'; if (fb) fb.style.display = 'flex';
             }
         }
 
         function setupExternalLinks() {
             const hennsachiUrl = (typeof HENNSACHI_PAGE_URL !== 'undefined' && HENNSACHI_PAGE_URL.trim() !== '') ? HENNSACHI_PAGE_URL.trim() : '#';
-            ['nav-hennsachi-link', 'top-hennsachi-link', 'banner-hennsachi-link', 'foot-hensachi'].forEach(id => {
-                const el = document.getElementById(id);
-                if (el) el.href = hennsachiUrl;
-            });
-
-            ['nav-dojo-link', 'top-dojo-link', 'banner-dojo-link', 'foot-dojo'].forEach(id => {
-                const el = document.getElementById(id);
-                if (el) el.href = QUIZ_DOJO_URL;
-            });
-
-            ['nav-eiken-link', 'top-eiken-link', 'banner-eiken-link', 'foot-eiken'].forEach(id => {
-                const el = document.getElementById(id);
-                if (el) el.href = EIKEN_QUEST_URL;
-            });
-
-            ['nav-lab-link', 'top-lab-link', 'banner-lab-link', 'foot-lab'].forEach(id => {
-                const el = document.getElementById(id);
-                if (el) el.href = LAB_URL;
-            });
-
-            ['nav-karte-link', 'top-karte-link', 'banner-karte-link', 'foot-karte'].forEach(id => {
-                const el = document.getElementById(id);
-                if (el) el.href = KARTE_URL;
-            });
-
-            ['nav-daigaku-link', 'top-daigaku-link', 'banner-daigaku-link', 'foot-daigaku'].forEach(id => {
-                const el = document.getElementById(id);
-                if (el) el.href = DAIGAKU_URL;
-            });
+            ['nav-hennsachi-link', 'top-hennsachi-link', 'banner-hennsachi-link', 'foot-hensachi'].forEach(id => { const el = document.getElementById(id); if (el) el.href = hennsachiUrl; });
+            ['nav-dojo-link', 'top-dojo-link', 'banner-dojo-link', 'foot-dojo'].forEach(id => { const el = document.getElementById(id); if (el) el.href = QUIZ_DOJO_URL; });
+            ['nav-eiken-link', 'top-eiken-link', 'banner-eiken-link', 'foot-eiken'].forEach(id => { const el = document.getElementById(id); if (el) el.href = EIKEN_QUEST_URL; });
+            ['nav-lab-link', 'top-lab-link', 'banner-lab-link', 'foot-lab'].forEach(id => { const el = document.getElementById(id); if (el) el.href = LAB_URL; });
+            ['nav-karte-link', 'top-karte-link', 'banner-karte-link', 'foot-karte'].forEach(id => { const el = document.getElementById(id); if (el) el.href = KARTE_URL; });
+            ['nav-daigaku-link', 'top-daigaku-link', 'banner-daigaku-link', 'foot-daigaku'].forEach(id => { const el = document.getElementById(id); if (el) el.href = DAIGAKU_URL; });
+            ['nav-nayami-link', 'top-nayami-link', 'banner-nayami-link', 'foot-nayami'].forEach(id => { const el = document.getElementById(id); if (el) el.href = NAYAMI_URL; });
         }
 
         function parseGrade(raw) {
             const str = String(raw || '').trim();
             if (str.includes('faq') || str.includes('質問') || str.includes('リクエスト')) return { key: 'faq', name: 'FAQ', order: 999 };
             if (str.includes('設定')) return { key: 'config', name: '設定', order: 999 };
-
             if (str.includes('小1')) return { key: 'elem1', name: '小学1年生', order: 10 };
             if (str.includes('小2')) return { key: 'elem2', name: '小学2年生', order: 20 };
             if (str.includes('小3')) return { key: 'elem3', name: '小学3年生', order: 30 };
             if (str.includes('小4')) return { key: 'elem4', name: '小学4年生', order: 40 };
             if (str.includes('小5')) return { key: 'elem5', name: '小学5年生', order: 50 };
             if (str.includes('小6')) return { key: 'elem6', name: '小学6年生', order: 60 };
-
             if (str.includes('中1') || str === '1') return { key: 'jh1', name: '中学1年生', order: 110 };
             if (str.includes('中2') || str === '2') return { key: 'jh2', name: '中学2年生', order: 120 };
             if (str.includes('中3') || str === '3') return { key: 'jh3', name: '中学3年生', order: 130 };
-
             if (str.includes('高1')) return { key: 'hs1', name: '高校1年生', order: 210 };
             if (str.includes('高2')) return { key: 'hs2', name: '高校2年生', order: 220 };
             if (str.includes('高3')) return { key: 'hs3', name: '高校3年生', order: 230 };
-
             return { key: str, name: str, order: 300 };
         }
-
         function parseSubject(raw, fallbackKey = 'english') {
             const str = String(raw || '').trim().toLowerCase();
             if (str.includes('英') || str === 'english') return 'english';
@@ -1307,466 +870,134 @@
             if (str.includes('社') || str === 'society') return 'society';
             return fallbackKey;
         }
-
-        function cleanUrl(val) {
-            if (!val) return '';
-            val = String(val).trim();
-            if (val === '-' || val === 'ー' || val === '―' || val === '－') return '';
-            if (!val.startsWith('http://') && !val.startsWith('https://')) return '';
-            return val;
-        }
+        function cleanUrl(val) { if (!val) return ''; val = String(val).trim(); if (val === '-' || val === 'ー' || val === '―' || val === '－') return ''; if (!val.startsWith('http://') && !val.startsWith('https://')) return ''; return val; }
 
         async function fetchSheetRows(sheetName) {
             try {
-                const sheetParam = sheetName ? `&sheet=${encodeURIComponent(sheetName)}` : '';
-                const url = `https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID}/gviz/tq?tqx=out:json${sheetParam}`;
-                const res = await fetch(url);
-                const text = await res.text();
-                if (text.includes('status":"error"')) return null;
-                const json = JSON.parse(text.substring(47).slice(0, -2));
-                return json.table ? json.table.rows : [];
-            } catch (e) {
-                return null;
-            }
+                const res = await fetch(`https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID}/gviz/tq?tqx=out:json${sheetName ? `&sheet=${encodeURIComponent(sheetName)}` : ''}`);
+                const text = await res.text(); if (text.includes('status":"error"')) return null;
+                return (JSON.parse(text.substring(47).slice(0, -2)).table || {}).rows || [];
+            } catch (e) { return null; }
         }
 
         function injectFaqJsonLd(faqs) {
-            if (!faqs || faqs.length === 0) return;
-            const existing = document.getElementById('faq-jsonld');
-            if (existing) existing.remove();
-            const script = document.createElement('script');
-            script.type = 'application/ld+json';
-            script.id = 'faq-jsonld';
-            script.textContent = JSON.stringify({
-                '@context': 'https://schema.org',
-                '@type': 'FAQPage',
-                'mainEntity': faqs.map(item => ({
-                    '@type': 'Question',
-                    'name': item.q,
-                    'acceptedAnswer': {
-                        '@type': 'Answer',
-                        'text': item.a
-                    }
-                }))
-            });
-            document.head.appendChild(script);
+            if (!faqs || !faqs.length) return;
+            const ex = document.getElementById('faq-jsonld'); if (ex) ex.remove();
+            const s = document.createElement('script'); s.type = 'application/ld+json'; s.id = 'faq-jsonld';
+            s.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': faqs.map(item => ({ '@type': 'Question', 'name': item.q, 'acceptedAnswer': { '@type': 'Answer', 'text': item.a } })) });
+            document.head.appendChild(s);
         }
 
         async function fetchSheetData() {
-            setupTopBanner();
-            setupCharacterImages();
-            setupExternalLinks();
-            fetchLabTrivia();
-
+            setupTopBanner(); setupCharacterImages(); setupExternalLinks(); fetchLabTrivia();
             try {
-                allFaqs = [];
-                const gradeMap = new Map();
-                const subjectSet = new Set();
-                const unitMap = new Map();
-
-                let fetchedCount = 0;
-                for (const target of TARGET_SHEETS) {
-                    const rows = await fetchSheetRows(target.name);
-                    if (rows && rows.length > 0) {
-                        fetchedCount++;
-                        parseRowsIntoData(rows, target.key, unitMap);
-                    }
-                }
-
-                if (fetchedCount === 0) {
-                    const fallbackRows = await fetchSheetRows('問題') || await fetchSheetRows('');
-                    if (fallbackRows && fallbackRows.length > 0) {
-                        parseRowsIntoData(fallbackRows, 'english', unitMap);
-                    }
-                }
-
+                allFaqs = []; const gradeMap = new Map(), subjectSet = new Set(), unitMap = new Map(); let fetchedCount = 0;
+                for (const target of TARGET_SHEETS) { const rows = await fetchSheetRows(target.name); if (rows && rows.length > 0) { fetchedCount++; parseRowsIntoData(rows, target.key, unitMap); } }
+                if (fetchedCount === 0) { const fb = await fetchSheetRows('問題') || await fetchSheetRows(''); if (fb && fb.length > 0) parseRowsIntoData(fb, 'english', unitMap); }
                 const validUnits = [];
                 for (const item of unitMap.values()) {
-                    let hasDownloadablePdf = (item.textbookUrl && item.textbookUrl !== '');
-                    if (!hasDownloadablePdf) {
-                        for (const lvl of Object.keys(item.levels)) {
-                            const pairs = item.levels[lvl] || [];
-                            if (pairs.some(p => p.mondaiUrl || p.kaitoUrl)) {
-                                hasDownloadablePdf = true;
-                                break;
-                            }
-                        }
-                    }
-
-                    if (hasDownloadablePdf) {
-                        validUnits.push(item);
-                        if (!gradeMap.has(item.gradeKey)) {
-                            gradeMap.set(item.gradeKey, { key: item.gradeKey, name: item.gradeName, order: item.gradeOrder });
-                        }
-                        subjectSet.add(item.subjectKey);
-                    }
+                    let hasPdf = Boolean(item.textbookUrl && item.textbookUrl !== '');
+                    if (!hasPdf) for (const lvl of Object.keys(item.levels)) if ((item.levels[lvl] || []).some(p => p.mondaiUrl || p.kaitoUrl)) { hasPdf = true; break; }
+                    if (hasPdf) { validUnits.push(item); if (!gradeMap.has(item.gradeKey)) gradeMap.set(item.gradeKey, { key: item.gradeKey, name: item.gradeName, order: item.gradeOrder }); subjectSet.add(item.subjectKey); }
                 }
-
                 try {
                     const faqRows = await fetchSheetRows('FAQ');
-                    if (faqRows && faqRows.length > 0) {
-                        faqRows.forEach(r => {
-                            const c = r.c || [];
-                            const q = c[0] ? String(c[0].v).trim() : '';
-                            const a = c[1] ? String(c[1].v).trim() : '';
-                            if (q && q !== '質問文' && q !== '質問' && q !== 'Q' && !q.includes('見出し')) {
-                                allFaqs.push({ q, a });
-                            }
-                        });
-                    }
-                } catch(e) {}
-
+                    if (faqRows && faqRows.length > 0) faqRows.forEach(r => { const c = r.c || [], q = c[0] ? String(c[0].v).trim() : '', a = c[1] ? String(c[1].v).trim() : ''; if (q && q !== '質問文' && q !== '質問' && q !== 'Q' && !q.includes('見出し')) allFaqs.push({ q, a }); });
+                } catch (e) {}
                 allGroupedUnits = validUnits;
                 availableGrades = Array.from(gradeMap.values()).sort((a, b) => a.order - b.order);
-                availableSubjects = Array.from(subjectSet)
-                    .map(key => SUBJECT_MASTER[key] || { ...DEFAULT_SUB_STYLE, key, name: key })
-                    .sort((a, b) => a.order - b.order);
-
-                if (availableGrades.length > 0) {
-                    const defaultGrade = availableGrades.find(g => g.key === 'jh1') || availableGrades[0];
-                    currentGrade = defaultGrade.key;
-                }
-                if (availableSubjects.length > 0) {
-                    currentSubject = availableSubjects[0].key;
-                }
-
-                renderGradeTabs();
-                renderSubjectTabs();
-                renderContent();
-                renderFAQ();
-                injectFaqJsonLd(allFaqs);
+                availableSubjects = Array.from(subjectSet).map(key => SUBJECT_MASTER[key] || { ...DEFAULT_SUB_STYLE, key, name: key }).sort((a, b) => a.order - b.order);
+                if (availableGrades.length > 0) currentGrade = (availableGrades.find(g => g.key === 'jh1') || availableGrades[0]).key;
+                if (availableSubjects.length > 0) currentSubject = availableSubjects[0].key;
+                renderGradeTabs(); renderSubjectTabs(); renderContent(); renderFAQ(); injectFaqJsonLd(allFaqs);
             } catch (err) {
-                document.getElementById('units-container').innerHTML = 
-                    '<div class="bg-red-50 border border-red-200 text-red-600 p-6 rounded-xl text-center">データの読み込みに失敗しました。スプレッドシートのIDや共有設定をご確認ください。</div>';
+                document.getElementById('units-container').innerHTML = '<div class="bg-red-50 border border-red-200 text-red-600 p-6 rounded-xl text-center">データの読み込みに失敗しました。スプレッドシートのIDや共有設定をご確認ください。</div>';
             }
         }
 
         function parseRowsIntoData(rows, defaultSubjectKey, unitMap) {
             rows.forEach(r => {
-                const c = r.c || [];
-                const rawGrade = c[0] ? String(c[0].v) : '';
-                const parsedG = parseGrade(rawGrade);
-
+                const c = r.c || [], parsedG = parseGrade(c[0] ? String(c[0].v) : '');
                 if (parsedG.key === 'faq' || parsedG.key === 'config') return;
-
-                const unitVal = c[2] ? String(c[2].v).trim() : '';
-                const titleVal = c[3] ? String(c[3].v).trim() : '';
-                if (unitVal.includes('列') || titleVal.includes('タイトル') || unitVal.includes('単元番号') || unitVal === '単元') {
-                    return;
-                }
-
-                const subKey = parseSubject(c[1] ? c[1].v : '', defaultSubjectKey);
-                const textbookUrl = c[5] && c[5].v ? cleanUrl(c[5].v) : '';
-                const levelVal = c[6] && c[6].v ? String(c[6].v).trim() : '基礎';
-
-                const practicePairs = [];
-                let pairNum = 1;
-                for (let i = 7; i < c.length; i += 2) {
-                    const mondaiVal = c[i] && c[i].v ? cleanUrl(c[i].v) : '';
-                    const kaitoVal = c[i+1] && c[i+1].v ? cleanUrl(c[i+1].v) : '';
-                    if (mondaiVal || kaitoVal) {
-                        practicePairs.push({
-                            num: pairNum,
-                            mondaiUrl: mondaiVal,
-                            kaitoUrl: kaitoVal
-                        });
-                        pairNum++;
-                    }
-                }
-
+                const unitVal = c[2] ? String(c[2].v).trim() : '', titleVal = c[3] ? String(c[3].v).trim() : '';
+                if (unitVal.includes('列') || titleVal.includes('タイトル') || unitVal.includes('単元番号') || unitVal === '単元') return;
+                const subKey = parseSubject(c[1] ? c[1].v : '', defaultSubjectKey), textbookUrl = c[5] && c[5].v ? cleanUrl(c[5].v) : '', levelVal = c[6] && c[6].v ? String(c[6].v).trim() : '基礎';
+                const practicePairs = []; let pairNum = 1;
+                for (let i = 7; i < c.length; i += 2) { const m = c[i] && c[i].v ? cleanUrl(c[i].v) : '', k = c[i+1] && c[i+1].v ? cleanUrl(c[i+1].v) : ''; if (m || k) { practicePairs.push({ num: pairNum++, mondaiUrl: m, kaitoUrl: k }); } }
                 if (titleVal || unitVal) {
-                    const groupKey = `${parsedG.key}_${subKey}_${unitVal}_${titleVal}`;
-
-                    if (!unitMap.has(groupKey)) {
-                        unitMap.set(groupKey, {
-                            gradeKey: parsedG.key,
-                            gradeName: parsedG.name,
-                            gradeOrder: parsedG.order,
-                            subjectKey: subKey,
-                            unit: unitVal,
-                            title: titleVal,
-                            desc: c[4] ? String(c[4].v) : '',
-                            textbookUrl: textbookUrl,
-                            levels: {}
-                        });
-                    }
-
-                    const target = unitMap.get(groupKey);
-                    if (!target.textbookUrl && textbookUrl) target.textbookUrl = textbookUrl;
-                    if (!target.desc && c[4]) target.desc = String(c[4].v);
-
-                    if (practicePairs.length > 0) {
-                        target.levels[levelVal] = practicePairs;
-                    }
+                    const gk = `${parsedG.key}_${subKey}_${unitVal}_${titleVal}`;
+                    if (!unitMap.has(gk)) unitMap.set(gk, { gradeKey: parsedG.key, gradeName: parsedG.name, gradeOrder: parsedG.order, subjectKey: subKey, unit: unitVal, title: titleVal, desc: c[4] ? String(c[4].v) : '', textbookUrl, levels: {} });
+                    const target = unitMap.get(gk); if (!target.textbookUrl && textbookUrl) target.textbookUrl = textbookUrl; if (!target.desc && c[4]) target.desc = String(c[4].v);
+                    if (practicePairs.length > 0) target.levels[levelVal] = practicePairs;
                 }
             });
         }
 
         function renderGradeTabs() {
             const container = document.getElementById('grades-tabs-container');
-            if (availableGrades.length === 0) {
-                container.innerHTML = '<span class="text-sm text-slate-400 py-1 px-3">現在ダウンロード可能なプリントを準備中です</span>';
-                return;
-            }
-            let html = '';
-            availableGrades.forEach(g => {
-                const isActive = g.key === currentGrade;
-                html += `
-                    <button onclick="setGrade('${g.key}')" id="btn-grade-${g.key}" class="grade-tab px-6 py-2.5 rounded-lg text-sm font-bold transition whitespace-nowrap ${isActive ? 'bg-white text-indigo-600 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">
-                        ${g.name}
-                    </button>
-                `;
-            });
-            container.innerHTML = html;
+            if (!availableGrades.length) { container.innerHTML = '<span class="text-sm text-slate-400 py-1 px-3">現在ダウンロード可能なプリントを準備中です</span>'; return; }
+            container.innerHTML = availableGrades.map(g => `<button onclick="setGrade('${g.key}')" id="btn-grade-${g.key}" class="grade-tab px-6 py-2.5 rounded-lg text-sm font-bold transition whitespace-nowrap ${g.key === currentGrade ? 'bg-white text-indigo-600 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">${g.name}</button>`).join('');
         }
-
         function renderSubjectTabs() {
-            const container = document.getElementById('subjects-tabs-container');
-            const activeSubjectsForGrade = availableSubjects.filter(sub => 
-                allGroupedUnits.some(u => u.gradeKey === currentGrade && u.subjectKey === sub.key)
-            );
-
-            if (activeSubjectsForGrade.length === 0) {
-                container.innerHTML = '';
-                return;
-            }
-
-            if (!activeSubjectsForGrade.some(s => s.key === currentSubject)) {
-                currentSubject = activeSubjectsForGrade[0].key;
-            }
-
-            let html = '';
-            activeSubjectsForGrade.forEach(sub => {
-                const isActive = sub.key === currentSubject;
-                const st = SUBJECT_MASTER[sub.key] || DEFAULT_SUB_STYLE;
-                html += `
-                    <button onclick="setSubject('${sub.key}')" id="btn-sub-${sub.key}" class="sub-tab px-5 py-2.5 rounded-xl text-sm font-extrabold border-2 transition flex items-center space-x-2 ${isActive ? st.activeBtn : st.idleBtn}">
-                        <i class="fa-solid ${sub.icon} ${isActive ? st.activeIcon : st.idleIcon}"></i>
-                        <span>${sub.name}</span>
-                    </button>
-                `;
-            });
-            container.innerHTML = html;
+            const container = document.getElementById('subjects-tabs-container'), active = availableSubjects.filter(sub => allGroupedUnits.some(u => u.gradeKey === currentGrade && u.subjectKey === sub.key));
+            if (!active.length) { container.innerHTML = ''; return; }
+            if (!active.some(s => s.key === currentSubject)) currentSubject = active[0].key;
+            container.innerHTML = active.map(sub => { const isA = sub.key === currentSubject, st = SUBJECT_MASTER[sub.key] || DEFAULT_SUB_STYLE; return `<button onclick="setSubject('${sub.key}')" id="btn-sub-${sub.key}" class="sub-tab px-5 py-2.5 rounded-xl text-sm font-extrabold border-2 transition flex items-center space-x-2 ${isA ? st.activeBtn : st.idleBtn}"><i class="fa-solid ${sub.icon} ${isA ? st.activeIcon : st.idleIcon}"></i><span>${sub.name}</span></button>`; }).join('');
         }
-
         function setGrade(gradeKey) {
             currentGrade = gradeKey;
-            availableGrades.forEach(g => {
-                const btn = document.getElementById(`btn-grade-${g.key}`);
-                if (btn) {
-                    btn.className = (g.key === gradeKey) 
-                        ? "grade-tab px-6 py-2.5 rounded-lg text-sm font-bold transition whitespace-nowrap bg-white text-indigo-600 shadow-sm"
-                        : "grade-tab px-6 py-2.5 rounded-lg text-sm font-bold transition whitespace-nowrap text-slate-600 hover:text-slate-900";
-                }
-            });
-            renderSubjectTabs();
-            renderContent();
+            availableGrades.forEach(g => { const b = document.getElementById(`btn-grade-${g.key}`); if (b) b.className = (g.key === gradeKey) ? "grade-tab px-6 py-2.5 rounded-lg text-sm font-bold transition whitespace-nowrap bg-white text-indigo-600 shadow-sm" : "grade-tab px-6 py-2.5 rounded-lg text-sm font-bold transition whitespace-nowrap text-slate-600 hover:text-slate-900"; });
+            renderSubjectTabs(); renderContent();
         }
-
-        function setSubject(subKey) {
-            currentSubject = subKey;
-            renderSubjectTabs();
-            renderContent();
-        }
-
-        function toCircledNum(n) {
-            const circles = ['①','②','③','④','⑤','⑥','⑦','⑧','⑨','⑩','⑪','⑫'];
-            return circles[n - 1] || `(${n})`;
-        }
-
-        function toggleUnit(id) {
-            const content = document.getElementById(`unit-body-${id}`);
-            const arrow = document.getElementById(`unit-arrow-${id}`);
-            if (content.classList.contains('hidden')) {
-                content.classList.remove('hidden');
-                arrow.classList.add('rotate-180');
-            } else {
-                content.classList.add('hidden');
-                arrow.classList.remove('rotate-180');
-            }
-        }
+        function setSubject(subKey) { currentSubject = subKey; renderSubjectTabs(); renderContent(); }
+        function toCircledNum(n) { return ['①','②','③','④','⑤','⑥','⑦','⑧','⑨','⑩','⑪','⑫'][n - 1] || `(${n})`; }
+        function toggleUnit(id) { const c = document.getElementById(`unit-body-${id}`), a = document.getElementById(`unit-arrow-${id}`); if (c.classList.contains('hidden')) { c.classList.remove('hidden'); a.classList.add('rotate-180'); } else { c.classList.add('hidden'); a.classList.remove('rotate-180'); } }
 
         function renderContent() {
-            const container = document.getElementById('units-container');
-            const filtered = allGroupedUnits.filter(u => u.gradeKey === currentGrade && u.subjectKey === currentSubject);
-
-            if (filtered.length === 0) {
-                container.innerHTML = `
-                    <div class="bg-indigo-50/60 border border-indigo-100 rounded-2xl p-10 text-center">
-                        <h3 class="text-xl font-bold text-indigo-900 mb-2">準備中です</h3>
-                        <p class="text-indigo-700 text-sm">問題や解答のプリントがアップロードされると、ここに自動表示されます。</p>
+            const container = document.getElementById('units-container'), filtered = allGroupedUnits.filter(u => u.gradeKey === currentGrade && u.subjectKey === currentSubject);
+            if (!filtered.length) { container.innerHTML = '<div class="bg-indigo-50/60 border border-indigo-100 rounded-2xl p-10 text-center"><h3 class="text-xl font-bold text-indigo-900 mb-2">準備中です</h3><p class="text-indigo-700 text-sm">問題や解答のプリントがアップロードされると、ここに自動表示されます。</p></div>'; return; }
+            const subStyle = SUBJECT_MASTER[currentSubject] || DEFAULT_SUB_STYLE, subName = subStyle.name || currentSubject;
+            container.innerHTML = '<div class="space-y-3">' + filtered.map((item, index) => {
+                const levelNames = Object.keys(item.levels).sort((a, b) => (LEVEL_CONFIG[a] || { order: 99 }).order - (LEVEL_CONFIG[b] || { order: 99 }).order);
+                const unitLabel = [item.unit, item.title].filter(Boolean).join(' '), tbTrackName = `${item.gradeName}｜${subName}｜${unitLabel}｜教科書PDF`;
+                return `<div class="bg-white rounded-2xl shadow-sm border border-slate-200 ${subStyle.cardHover} transition overflow-hidden">
+                    <div onclick="toggleUnit(${index})" class="p-5 sm:p-6 flex items-center justify-between cursor-pointer select-none bg-white hover:bg-slate-50/80 transition">
+                        <div class="flex items-center space-x-3 sm:space-x-4"><span class="${subStyle.unitBadge} font-bold text-xs sm:text-sm px-3 py-1 rounded-full flex-shrink-0">${item.unit}</span><div><h3 class="text-base sm:text-lg font-bold text-slate-900 leading-snug">${item.title}</h3>${item.desc ? `<p class="text-xs sm:text-sm text-slate-500 mt-0.5 line-clamp-1">${item.desc}</p>` : ''}</div></div>
+                        <div class="flex items-center space-x-2 sm:space-x-3 flex-shrink-0 ml-2">${item.textbookUrl ? '<span class="text-[11px] sm:text-xs px-2 py-0.5 rounded font-black border bg-teal-600 text-white border-teal-700 shadow-sm inline-flex items-center space-x-1" title="教科書・解説PDFあり"><i class="fa-solid fa-book-open text-[10px]"></i><span>教</span></span>' : ''}<div class="hidden sm:flex items-center space-x-1.5">${levelNames.map(lvl => `<span class="text-xs px-2 py-0.5 rounded font-bold border ${(LEVEL_CONFIG[lvl] || {}).badge || 'bg-slate-100 text-slate-600 border-slate-200'}">${lvl}</span>`).join('')}</div><div id="unit-arrow-${index}" class="w-8 h-8 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center text-xs transition-transform duration-200"><i class="fa-solid fa-chevron-down"></i></div></div>
                     </div>
-                `;
-                return;
-            }
-
-            const subStyle = SUBJECT_MASTER[currentSubject] || DEFAULT_SUB_STYLE;
-            const subName = subStyle.name || currentSubject;
-
-            let html = '<div class="space-y-3">';
-            filtered.forEach((item, index) => {
-                const levelNames = Object.keys(item.levels).sort((a, b) => {
-                    const oA = (LEVEL_CONFIG[a] || { order: 99 }).order;
-                    const oB = (LEVEL_CONFIG[b] || { order: 99 }).order;
-                    return oA - oB;
-                });
-
-                const unitLabel = [item.unit, item.title].filter(Boolean).join(' ');
-                const tbTrackName = `${item.gradeName}｜${subName}｜${unitLabel}｜教科書PDF`;
-
-                html += `
-                    <div class="bg-white rounded-2xl shadow-sm border border-slate-200 ${subStyle.cardHover} transition overflow-hidden">
-                        <div onclick="toggleUnit(${index})" class="p-5 sm:p-6 flex items-center justify-between cursor-pointer select-none bg-white hover:bg-slate-50/80 transition">
-                            <div class="flex items-center space-x-3 sm:space-x-4">
-                                <span class="${subStyle.unitBadge} font-bold text-xs sm:text-sm px-3 py-1 rounded-full flex-shrink-0">
-                                    ${item.unit}
-                                </span>
-                                <div>
-                                    <h3 class="text-base sm:text-lg font-bold text-slate-900 leading-snug">${item.title}</h3>
-                                    ${item.desc ? `<p class="text-xs sm:text-sm text-slate-500 mt-0.5 line-clamp-1">${item.desc}</p>` : ''}
-                                </div>
-                            </div>
-                            
-                            <div class="flex items-center space-x-2 sm:space-x-3 flex-shrink-0 ml-2">
-                            ${item.textbookUrl ? `
-                                    <span class="text-[11px] sm:text-xs px-2 py-0.5 rounded font-black border bg-teal-600 text-white border-teal-700 shadow-sm inline-flex items-center space-x-1" title="教科書・解説PDFあり">
-                                        <i class="fa-solid fa-book-open text-[10px]"></i>
-                                        <span>教</span>
-                                    </span>
-                                ` : ''}
-                                <div class="hidden sm:flex items-center space-x-1.5">
-                                    ${levelNames.map(lvl => `
-                                        <span class="text-xs px-2 py-0.5 rounded font-bold border ${(LEVEL_CONFIG[lvl] || {}).badge || 'bg-slate-100 text-slate-600 border-slate-200'}">
-                                            ${lvl}
-                                        </span>
-                                    `).join('')}
-                                </div>
-                                <div id="unit-arrow-${index}" class="w-8 h-8 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center text-xs transition-transform duration-200">
-                                    <i class="fa-solid fa-chevron-down"></i>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div id="unit-body-${index}" class="hidden border-t border-slate-100 bg-slate-50/50 p-5 sm:p-6 space-y-4">
-                            ${item.textbookUrl ? `
-                                <div class="bg-white border border-emerald-200/80 rounded-xl p-3 sm:p-3.5 flex flex-wrap items-center justify-between gap-3 shadow-sm mb-1">
-                                    <div class="flex items-center space-x-2 text-emerald-950 text-xs sm:text-sm font-bold">
-                                        <i class="fa-solid fa-book-open text-emerald-600 flex-shrink-0"></i>
-                                        <span>まずは教科書・解説を読んで理解しよう</span>
-                                    </div>
-                                    <a href="${item.textbookUrl}" target="_blank" rel="noopener noreferrer" onclick="trackPdfClick(this)" data-pdf-name="${escapeAttr(tbTrackName)}" data-pdf-grade="${escapeAttr(item.gradeName)}" data-pdf-subject="${escapeAttr(subName)}" data-pdf-type="教科書" class="bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-bold px-3.5 py-1.5 rounded-lg text-xs transition flex items-center justify-center space-x-1.5 shadow-sm flex-shrink-0">
-                                        <i class="fa-solid fa-file-pdf text-emerald-600"></i>
-                                        <span>教科書・解説 (PDF)</span>
-                                    </a>
-                                </div>
-                            ` : ''}
-
-                            <div class="space-y-2.5">
-                                ${levelNames.map(lvl => {
-                                    const pairs = item.levels[lvl] || [];
-                                    if (pairs.length === 0) return '';
-                                    const conf = LEVEL_CONFIG[lvl] || { badge: 'bg-slate-100 text-slate-700 border-slate-200' };
-                                    
-                                    return `
-                                        <div class="bg-white border border-slate-200 rounded-xl p-3 sm:p-3.5 flex flex-col sm:flex-row sm:items-center gap-3 shadow-sm">
-                                            <div class="flex-shrink-0">
-                                                <span class="text-xs font-bold px-3 py-1 rounded-md border ${conf.badge}">
-                                                    ${lvl}
-                                                </span>
-                                            </div>
-
-                                            <div class="flex flex-wrap items-center gap-2">
-                                                ${pairs.map(pair => {
-                                                    const numSuffix = pairs.length > 1 ? toCircledNum(pair.num) : '';
-                                                    const mTrackName = `${item.gradeName}｜${subName}｜${unitLabel}｜${lvl}｜問題${numSuffix}`;
-                                                    const kTrackName = `${item.gradeName}｜${subName}｜${unitLabel}｜${lvl}｜解答${numSuffix}`;
-                                                    return `
-                                                    <div class="flex items-center space-x-1 bg-slate-50 border border-slate-200/80 p-1 rounded-lg">
-                                                        ${pair.mondaiUrl ? `
-                                                            <a href="${pair.mondaiUrl}" target="_blank" rel="noopener noreferrer" onclick="trackPdfClick(this)" data-pdf-name="${escapeAttr(mTrackName)}" data-pdf-grade="${escapeAttr(item.gradeName)}" data-pdf-subject="${escapeAttr(subName)}" data-pdf-type="問題" class="bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 font-bold px-2.5 py-1 rounded-md text-xs transition flex items-center space-x-1 shadow-sm">
-                                                                <i class="fa-solid fa-file-arrow-down text-[11px] text-indigo-500"></i>
-                                                                <span>問題${numSuffix}</span>
-                                                            </a>
-                                                        ` : ''}
-                                                        ${pair.kaitoUrl ? `
-                                                            <a href="${pair.kaitoUrl}" target="_blank" rel="noopener noreferrer" onclick="trackPdfClick(this)" data-pdf-name="${escapeAttr(kTrackName)}" data-pdf-grade="${escapeAttr(item.gradeName)}" data-pdf-subject="${escapeAttr(subName)}" data-pdf-type="解答" class="bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 font-bold px-2.5 py-1 rounded-md text-xs transition flex items-center space-x-1 shadow-sm">
-                                                                <i class="fa-solid fa-circle-check text-[11px] text-amber-500"></i>
-                                                                <span>解答${numSuffix}</span>
-                                                            </a>
-                                                        ` : ''}
-                                                    </div>
-                                                `;
-                                                }).join('')}
-                                            </div>
-                                        </div>
-                                    `;
-                                }).join('')}
-                            </div>
-                        </div>
+                    <div id="unit-body-${index}" class="hidden border-t border-slate-100 bg-slate-50/50 p-5 sm:p-6 space-y-4">
+                        ${item.textbookUrl ? `<div class="bg-white border border-emerald-200/80 rounded-xl p-3 sm:p-3.5 flex flex-wrap items-center justify-between gap-3 shadow-sm mb-1"><div class="flex items-center space-x-2 text-emerald-950 text-xs sm:text-sm font-bold"><i class="fa-solid fa-book-open text-emerald-600 flex-shrink-0"></i><span>まずは教科書・解説を読んで理解しよう</span></div><a href="${item.textbookUrl}" target="_blank" rel="noopener noreferrer" onclick="trackPdfClick(this)" data-pdf-name="${escapeAttr(tbTrackName)}" data-pdf-grade="${escapeAttr(item.gradeName)}" data-pdf-subject="${escapeAttr(subName)}" data-pdf-type="教科書" class="bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-bold px-3.5 py-1.5 rounded-lg text-xs transition flex items-center justify-center space-x-1.5 shadow-sm flex-shrink-0"><i class="fa-solid fa-file-pdf text-emerald-600"></i><span>教科書・解説 (PDF)</span></a></div>` : ''}
+                        <div class="space-y-2.5">${levelNames.map(lvl => {
+                            const pairs = item.levels[lvl] || []; if (!pairs.length) return '';
+                            const conf = LEVEL_CONFIG[lvl] || { badge: 'bg-slate-100 text-slate-700 border-slate-200' };
+                            return `<div class="bg-white border border-slate-200 rounded-xl p-3 sm:p-3.5 flex flex-col sm:flex-row sm:items-center gap-3 shadow-sm"><div class="flex-shrink-0"><span class="text-xs font-bold px-3 py-1 rounded-md border ${conf.badge}">${lvl}</span></div><div class="flex flex-wrap items-center gap-2">${pairs.map(pair => {
+                                const ns = pairs.length > 1 ? toCircledNum(pair.num) : '', mTN = `${item.gradeName}｜${subName}｜${unitLabel}｜${lvl}｜問題${ns}`, kTN = `${item.gradeName}｜${subName}｜${unitLabel}｜${lvl}｜解答${ns}`;
+                                return `<div class="flex items-center space-x-1 bg-slate-50 border border-slate-200/80 p-1 rounded-lg">${pair.mondaiUrl ? `<a href="${pair.mondaiUrl}" target="_blank" rel="noopener noreferrer" onclick="trackPdfClick(this)" data-pdf-name="${escapeAttr(mTN)}" data-pdf-grade="${escapeAttr(item.gradeName)}" data-pdf-subject="${escapeAttr(subName)}" data-pdf-type="問題" class="bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 font-bold px-2.5 py-1 rounded-md text-xs transition flex items-center space-x-1 shadow-sm"><i class="fa-solid fa-file-arrow-down text-[11px] text-indigo-500"></i><span>問題${ns}</span></a>` : ''}${pair.kaitoUrl ? `<a href="${pair.kaitoUrl}" target="_blank" rel="noopener noreferrer" onclick="trackPdfClick(this)" data-pdf-name="${escapeAttr(kTN)}" data-pdf-grade="${escapeAttr(item.gradeName)}" data-pdf-subject="${escapeAttr(subName)}" data-pdf-type="解答" class="bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 font-bold px-2.5 py-1 rounded-md text-xs transition flex items-center space-x-1 shadow-sm"><i class="fa-solid fa-circle-check text-[11px] text-amber-500"></i><span>解答${ns}</span></a>` : ''}</div>`;
+                            }).join('')}</div></div>`;
+                        }).join('')}</div>
                     </div>
-                `;
-            });
-            html += '</div>';
-            container.innerHTML = html;
+                </div>`;
+            }).join('') + '</div>';
         }
 
         function renderFAQ() {
             const container = document.getElementById('faq-container');
-            if (allFaqs.length === 0) {
-                container.innerHTML = '<div class="text-center py-6 text-slate-400 text-sm">FAQを読み込んでいます...</div>';
-                return;
-            }
-
-            let html = '';
-            allFaqs.forEach(item => {
-                html += `
-                    <div class="bg-white p-5 sm:p-6 rounded-xl shadow-sm border border-slate-200">
-                        <h3 class="font-bold text-slate-900 text-base mb-2 flex items-center">
-                            <span class="text-indigo-600 font-bold mr-2 text-lg">Q.</span>${item.q}
-                        </h3>
-                        <p class="text-slate-600 text-sm pl-6 leading-relaxed">${item.a}</p>
-                    </div>
-                `;
-            });
-            container.innerHTML = html;
+            if (!allFaqs.length) { container.innerHTML = '<div class="text-center py-6 text-slate-400 text-sm">FAQを読み込んでいます...</div>'; return; }
+            container.innerHTML = allFaqs.map(item => `<div class="bg-white p-5 sm:p-6 rounded-xl shadow-sm border border-slate-200"><h3 class="font-bold text-slate-900 text-base mb-2 flex items-center"><span class="text-indigo-600 font-bold mr-2 text-lg">Q.</span>${item.q}</h3><p class="text-slate-600 text-sm pl-6 leading-relaxed">${item.a}</p></div>`).join('');
         }
 
         async function submitFeedback(e) {
             e.preventDefault();
-            const btn = document.getElementById('fb-submit-btn');
-            const originalText = btn.innerHTML;
-            btn.disabled = true;
-            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i><span>送信中...</span>';
-
-            const payload = {
-                type: document.getElementById('fb-type').value,
-                target: document.getElementById('fb-target').value,
-                content: document.getElementById('fb-content').value
-            };
-
+            const btn = document.getElementById('fb-submit-btn'), originalText = btn.innerHTML;
+            btn.disabled = true; btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i><span>送信中...</span>';
+            const payload = { type: document.getElementById('fb-type').value, target: document.getElementById('fb-target').value, content: document.getElementById('fb-content').value };
             try {
-                if (REQUEST_API_URL && REQUEST_API_URL.includes('script.google.com')) {
-                    await fetch(REQUEST_API_URL, {
-                        method: 'POST',
-                        mode: 'no-cors',
-                        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-                        body: JSON.stringify(payload)
-                    });
-                }
-                document.getElementById('success-modal').classList.remove('hidden');
-                document.getElementById('feedback-form').reset();
-            } catch (err) {
-                alert('送信に失敗しました。インターネット接続をご確認のうえ、もう一度お試しください。');
-            } finally {
-                btn.disabled = false;
-                btn.innerHTML = originalText;
-            }
+                if (REQUEST_API_URL && REQUEST_API_URL.includes('script.google.com')) await fetch(REQUEST_API_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload) });
+                document.getElementById('success-modal').classList.remove('hidden'); document.getElementById('feedback-form').reset();
+            } catch (err) { alert('送信に失敗しました。インターネット接続をご確認のうえ、もう一度お試しください。'); }
+            finally { btn.disabled = false; btn.innerHTML = originalText; }
         }
-
-        function closeModal() {
-            document.getElementById('success-modal').classList.add('hidden');
-        }
-
+        function closeModal() { document.getElementById('success-modal').classList.add('hidden'); }
         fetchSheetData();
     </script>
 </body>
