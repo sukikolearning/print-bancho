@@ -93,7 +93,7 @@
             <div class="leading-tight min-w-0">
               <div class="flex items-center gap-1.5">
                 <span class="font-black text-base sm:text-lg text-slate-900 tracking-tight truncate">プリント番長</span>
-                <span class="bg-indigo-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shrink-0">Ver.1.4</span>
+                <span class="bg-indigo-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shrink-0">Ver.1.5</span>
               </div>
               <p class="text-[10px] sm:text-xs text-slate-500 font-bold truncate">大学羅針盤｜キミの未来につながる大学を探そう。</p>
             </div>
@@ -151,7 +151,7 @@
               大学羅針盤 <span class="text-sm sm:text-base font-bold text-indigo-200 block sm:inline sm:ml-2">— キミの未来につながる大学を探そう。</span>
             </h1>
             <p class="text-xs text-indigo-100/90 mt-1">
-              実家から通える県内・隣県の大学や、興味のある学部・偏差値ランクを一発検索！比較表や壁貼り用A4志望校プリントが作れます。
+              実家から通える県内・隣県の大学や、興味のある学部・偏差値ランクを一発検索！カードをクリックすると大学詳細や公式HPリンクが見られます。
             </p>
           </div>
           <div class="flex items-center gap-3 bg-white/10 border border-white/20 rounded-xl px-3.5 py-2.5 max-w-sm w-full md:w-auto shrink-0">
@@ -294,7 +294,7 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
         <a href="karte.html" class="bg-white border border-teal-200 hover:border-teal-400 rounded-xl p-3.5 transition shadow-sm group"><div class="font-black text-teal-700 mb-1 group-hover:underline"><i class="fa-solid fa-chart-line mr-1"></i>成長カルテ</div><p class="text-slate-600 leading-relaxed">模試の偏差値推移をグラフ化！目標との距離を可視化してA4記録出力。</p></a>
         <a href="index.html" class="bg-white border border-rose-200 hover:border-rose-400 rounded-xl p-3.5 transition shadow-sm group"><div class="font-black text-rose-700 mb-1 group-hover:underline"><i class="fa-solid fa-file-pdf mr-1"></i>無料学習プリント</div><p class="text-slate-600 leading-relaxed">基礎・苦手単元を紙プリントで即復習！中高の総点検に最適。</p></a>
-        <a href="eiken.html" class="bg-white border border-emerald-200 hover:border-emerald-400 rounded-xl p-3.5 transition shadow-sm group"><div class="font-black text-emerald-700 mb-1 group-hover:underline"><i class="fa-solid fa-shield-halved mr-1"></i>英検クエスト</div><p class="text-slate-600 leading-relaxed">推薦・一般入試の英語外部検定利用にも対応！準2級プラスまで全2,070問。</p></a>
+        <a href="eiken.html" class="bg-white border border-emerald-200 hover:border-emerald-400 rounded-xl p-3.5 transition shadow-sm group"><div class="font-black text-emerald-700 mb-1 group-hover:underline"><i class="fa-solid fa-shield-halved mr-1"></i>英検クエスト</div><p class="text-slate-600 leading-relaxed">推薦・一般入試の英語外部検定利用にも対応！準2級プラスまで全2,570問。</p></a>
         <a href="lab.html" class="bg-white border border-purple-200 hover:border-purple-400 rounded-xl p-3.5 transition shadow-sm group"><div class="font-black text-purple-700 mb-1 group-hover:underline"><i class="fa-solid fa-flask mr-1"></i>番長ラボ＆高校偏差値</div><p class="text-slate-600 leading-relaxed">科学論文ベースの暗記・勉強法36選。中学からの<span class="font-bold text-sky-700">高校偏差値マップ</span>も公開中。</p></a>
       </div>
     </section>
@@ -328,12 +328,21 @@
         <div><p class="font-bold text-white">プリント番長｜大学羅針盤</p><p class="text-slate-400">キミの未来につながる大学を探そう。完全無料・登録不要</p></div>
       </div>
       <div class="flex flex-wrap items-center justify-center gap-3 font-medium">
-        <a href="index.html" class="hover:text-white">無料プリント</a><a href="dojo.html" class="hover:text-white">4択道場</a><a href="eiken.html" class="hover:text-white">英検クエスト</a><a href="lab.html" class="hover:text-white">番長ラボ</a><a href="hensachi.html" class="hover:text-white">高校偏差値マップ</a><a href="karte.html" class="hover:text-white">成長カルテ</a><a href="daigaku.html" class="text-indigo-300 font-bold">大学羅針盤</a>
+        <a href="index.html" class="hover:text-white">無料プリント</a><a href="dojo.html" class="hover:text-white">4択道場</a><a href="eiken.html" class="hover:text-white">英検クエスト</a><a href="lab.html" class="hover:text-white">番長ラボ</a><a href="hensachi.html" class="hover:text-white">高校偏差値マップ</a><a href="karte.html" class="hover:text-white">成長カルテ</a><a href="daigaku.html" class="text-indigo-300 font-bold">大学羅針盤</a><a href="nayami.html" class="hover:text-white">知恵の木</a>
       </div>
     </div>
   </footer>
 
-  <div id="compare-modal" class="no-print hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
+  <!-- 大学詳細モーダル -->
+  <div id="detail-modal" onclick="if(event.target===this) closeModal('detail-modal')" class="no-print hidden fixed inset-0 z-50 bg-slate-900/65 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-2xl w-full max-h-[90vh] flex flex-col overflow-hidden">
+      <div id="detail-modal-header" class="flex items-start justify-between gap-3 px-5 py-4 border-b border-slate-200 bg-slate-50"></div>
+      <div id="detail-modal-body" class="p-4 sm:p-6 overflow-y-auto flex-1 space-y-4"></div>
+      <div id="detail-modal-footer" class="px-5 py-3.5 border-t border-slate-200 bg-slate-50 flex flex-wrap items-center justify-between gap-2"></div>
+    </div>
+  </div>
+
+  <div id="compare-modal" onclick="if(event.target===this) closeModal('compare-modal')" class="no-print hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
     <div class="bg-white rounded-2xl shadow-2xl max-w-5xl w-full max-h-[90vh] flex flex-col overflow-hidden">
       <div class="flex items-center justify-between px-5 py-4 border-b border-slate-200 bg-slate-50">
         <h2 class="font-black text-base sm:text-lg text-slate-900"><i class="fa-solid fa-scale-balanced mr-2 text-indigo-600"></i>選択大学の横並び比較表</h2>
@@ -346,7 +355,7 @@
     </div>
   </div>
 
-  <div id="wishlist-modal" class="no-print hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
+  <div id="wishlist-modal" onclick="if(event.target===this) closeModal('wishlist-modal')" class="no-print hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
     <div class="bg-white rounded-2xl shadow-2xl max-w-4xl w-full max-h-[90vh] flex flex-col overflow-hidden">
       <div class="flex items-center justify-between px-5 py-4 border-b border-slate-200 bg-amber-50/70">
         <div><h2 class="font-black text-base sm:text-lg text-slate-900"><i class="fa-solid fa-star mr-2 text-amber-500"></i>マイ志望校リスト（ブラウザ保存）</h2><p class="text-[11px] text-slate-600">志望順位や自分だけの目標メモを入力して、壁貼り用A4シートを印刷できます</p></div>
@@ -374,7 +383,7 @@
     </div>
   </div>
 
-  <div id="print-preview-modal" class="no-print hidden fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-2 sm:p-5">
+  <div id="print-preview-modal" onclick="if(event.target===this) closeModal('print-preview-modal')" class="no-print hidden fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-2 sm:p-5">
     <div class="bg-slate-100 rounded-2xl shadow-2xl max-w-4xl w-full max-h-[94vh] flex flex-col overflow-hidden">
       <div class="flex flex-wrap items-center justify-between gap-2 px-5 py-3.5 bg-white border-b border-slate-200">
         <div><h2 class="font-black text-sm sm:text-base text-slate-900"><i class="fa-solid fa-file-lines mr-1.5 text-indigo-600"></i>A4専用プリント プレビュー</h2><p class="text-[11px] text-slate-500">「PDFに保存」またはご自宅のプリンターでA4縦印刷できます</p></div>
@@ -527,6 +536,7 @@
     let viewMode = 'card';
     let compareIds = [];
     let wishlist = [];
+    let currentDetailProgramId = null;
     let profileSettings = { title: 'マイ志望校＆合格宣言シート', name: '', motto: '' };
 
     const STORAGE_KEY_WISHLIST = 'print_bancho_univ_wishlist_v1';
@@ -547,6 +557,12 @@
       trackEvent('visit_daigaku');
       await loadDatabase();
       applyFilters(true);
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        ['detail-modal', 'compare-modal', 'wishlist-modal', 'print-preview-modal'].forEach(id => closeModal(id));
+      }
     });
 
     function initFilterUI() {
@@ -878,6 +894,14 @@
       return 'bg-amber-50 text-amber-700 border-amber-200';
     }
 
+    function isSafeHttpUrl(url) {
+      return typeof url === 'string' && /^https?:\/\//i.test(url.trim());
+    }
+
+    function buildGoogleSearchUrl(query) {
+      return `https://www.google.com/search?q=${encodeURIComponent(query)}`;
+    }
+
     function renderResults() {
       const container = document.getElementById('results-container');
       const rangeNote = document.getElementById('display-range-note');
@@ -903,7 +927,7 @@
         <div class="bg-indigo-50 border border-indigo-200 rounded-2xl p-3.5 sm:p-4 mb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-indigo-950">
           <div>
             <span class="inline-block bg-indigo-600 text-white font-black px-2 py-0.5 rounded mr-1.5">⚡ 軽量表示モード</span>
-            <strong>ブラウザのフリーズを防ぐため、初期表示は先頭 ${displayRecords.length} 件のみ表示しています</strong>（全 ${filteredRecords.length.toLocaleString()} 件中）。上の「都道府県・地方・学問分野・キーワード」から絞り込んでください！
+            <strong>ブラウザのフリーズを防ぐため、初期表示は先頭 ${displayRecords.length} 件のみ表示しています</strong>（全 ${filteredRecords.length.toLocaleString()} 件中）。上の条件から絞り込み、カードをクリックすると詳細＆公式HPが見られます！
           </div>
         </div>` : '';
 
@@ -931,9 +955,11 @@
         const typeClass = getTypeBadgeClass(r.univType);
         const regStyle = REGION_STYLES[r.region] || { dot: '#94a3b8', bg: '#f8fafc', border: '#cbd5e1', text: '#475569' };
         const rk = r.rankMeta;
+        const hasOfficial = isSafeHttpUrl(r.officialUrl);
+        const hasExam = isSafeHttpUrl(r.examUrl);
 
         return `
-          <article class="bg-white border border-slate-200 hover:border-indigo-300 rounded-2xl p-4 sm:p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between gap-3">
+          <article onclick="openDetailModal('${escapeAttr(r.programId)}')" class="group bg-white border border-slate-200 hover:border-indigo-400 rounded-2xl p-4 sm:p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between gap-3 cursor-pointer">
             <div>
               <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
                 <div class="flex flex-wrap items-center gap-1.5">
@@ -943,9 +969,9 @@
                     ${escapeHtml(r.pref)} ${escapeHtml(r.city)}
                   </span>
                 </div>
-                ${matchBadge}
+                ${matchBadge || `<span class="text-[11px] font-bold text-slate-400 group-hover:text-indigo-600 transition">詳細を見る <i class="fa-solid fa-chevron-right text-[9px]"></i></span>`}
               </div>
-              <h3 class="font-black text-lg text-slate-900 leading-snug">${escapeHtml(r.univName)}</h3>
+              <h3 class="font-black text-lg text-slate-900 group-hover:text-indigo-700 leading-snug transition">${escapeHtml(r.univName)}</h3>
               <p class="font-bold text-sm text-indigo-700 mb-1">${escapeHtml(r.faculty)} ${escapeHtml(r.dept)}</p>
               <div class="flex flex-wrap items-center gap-1.5 text-[11px] text-slate-500 mb-3">
                 ${r.campus ? `<span class="bg-slate-100 px-2 py-0.5 rounded">${escapeHtml(r.campus)}</span>` : ''}
@@ -960,12 +986,16 @@
             </div>
             <div class="space-y-2 pt-2 border-t border-slate-100">
               <div class="grid grid-cols-2 gap-2">
-                <button onclick="toggleCompare('${escapeAttr(r.programId)}')" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${isCompared ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white hover:bg-slate-50 text-slate-700 border-slate-300'}"><i class="fa-solid ${isCompared ? 'fa-check' : 'fa-plus'} mr-1"></i>${isCompared ? '比較中' : '比較に追加'}</button>
-                <button onclick="toggleWishlist('${escapeAttr(r.programId)}')" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${isWished ? 'bg-amber-500 text-white border-amber-500' : 'bg-amber-50 hover:bg-amber-100 text-amber-800 border-amber-300'}"><i class="fa-solid fa-star mr-1"></i>${isWished ? '志望校済' : '志望校登録'}</button>
+                <button onclick="event.stopPropagation(); toggleCompare('${escapeAttr(r.programId)}')" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${isCompared ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white hover:bg-slate-50 text-slate-700 border-slate-300'}"><i class="fa-solid ${isCompared ? 'fa-check' : 'fa-plus'} mr-1"></i>${isCompared ? '比較中' : '比較に追加'}</button>
+                <button onclick="event.stopPropagation(); toggleWishlist('${escapeAttr(r.programId)}')" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${isWished ? 'bg-amber-500 text-white border-amber-500' : 'bg-amber-50 hover:bg-amber-100 text-amber-800 border-amber-300'}"><i class="fa-solid fa-star mr-1"></i>${isWished ? '志望校済' : '志望校登録'}</button>
               </div>
-              <div class="flex items-center justify-between text-[11px] font-bold pt-0.5">
-                ${r.officialUrl ? `<a href="${escapeAttr(r.officialUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackEvent('daigaku_official_click', {univ: '${escapeAttr(r.univName)}'})" class="text-slate-600 hover:text-indigo-600"><i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>大学公式HP</a>` : '<span></span>'}
-                ${r.examUrl ? `<a href="${escapeAttr(r.examUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackEvent('daigaku_official_click', {univ: '${escapeAttr(r.univName)}_exam'})" class="text-indigo-600 hover:underline"><i class="fa-solid fa-file-lines mr-1"></i>入試情報を見る</a>` : ''}
+              <div class="flex items-center justify-between gap-2 text-[11px] font-bold pt-0.5">
+                ${hasOfficial
+                  ? `<a href="${escapeAttr(r.officialUrl)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation(); trackOfficialClick('${escapeAttr(r.programId)}', 'official')" class="inline-flex items-center gap-1 text-slate-700 hover:text-indigo-700 bg-slate-100 hover:bg-indigo-50 px-2 py-1 rounded-md transition"><i class="fa-solid fa-arrow-up-right-from-square"></i>大学公式HP</a>`
+                  : `<span class="text-indigo-600 group-hover:underline inline-flex items-center gap-1"><i class="fa-solid fa-circle-info"></i>詳細・公式情報を見る</span>`}
+                ${hasExam
+                  ? `<a href="${escapeAttr(r.examUrl)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation(); trackOfficialClick('${escapeAttr(r.programId)}', 'exam')" class="inline-flex items-center gap-1 text-indigo-700 hover:text-indigo-900 bg-indigo-50 hover:bg-indigo-100 px-2 py-1 rounded-md transition"><i class="fa-solid fa-file-lines"></i>入試情報</a>`
+                  : (hasOfficial ? `<span class="text-indigo-600 group-hover:underline">詳細を見る <i class="fa-solid fa-chevron-right text-[9px]"></i></span>` : '<span></span>')}
               </div>
             </div>
           </article>`;
@@ -983,11 +1013,11 @@
         const rk = r.rankMeta;
 
         return `
-          <tr class="border-b border-slate-100 hover:bg-slate-50/80 transition">
+          <tr onclick="openDetailModal('${escapeAttr(r.programId)}')" class="border-b border-slate-100 hover:bg-indigo-50/40 transition cursor-pointer">
             <td class="py-3 px-3 font-black text-slate-400 text-center">${i + 1}</td>
             <td class="py-3 px-3"><span class="px-2 py-0.5 rounded border text-[10px] font-black ${typeClass}">${escapeHtml(r.univType)}</span></td>
             <td class="py-3 px-3">
-              <div class="font-black text-slate-900">${escapeHtml(r.univName)}</div>
+              <div class="font-black text-slate-900 hover:text-indigo-700">${escapeHtml(r.univName)}</div>
               <div class="text-xs font-bold text-indigo-700">${escapeHtml(r.faculty)} ${escapeHtml(r.dept)}</div>
               ${matchBadge ? `<div class="mt-1">${matchBadge}</div>` : ''}
             </td>
@@ -1002,8 +1032,9 @@
             <td class="py-3 px-3 text-center font-bold text-slate-700">${escapeHtml(r.kyote || '—')}</td>
             <td class="py-3 px-3">
               <div class="flex items-center justify-center gap-1.5">
-                <button onclick="toggleCompare('${escapeAttr(r.programId)}')" title="比較に追加" class="px-2 py-1 rounded text-[11px] font-bold border cursor-pointer ${isCompared ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-slate-700 border-slate-300'}">比較</button>
-                <button onclick="toggleWishlist('${escapeAttr(r.programId)}')" title="志望校登録" class="px-2 py-1 rounded text-[11px] font-bold border cursor-pointer ${isWished ? 'bg-amber-500 text-white border-amber-500' : 'bg-amber-50 text-amber-800 border-amber-300'}">★</button>
+                <button onclick="event.stopPropagation(); openDetailModal('${escapeAttr(r.programId)}')" title="詳細・公式HP" class="px-2 py-1 rounded text-[11px] font-bold border bg-slate-100 hover:bg-indigo-50 text-slate-700 border-slate-300 cursor-pointer">詳細</button>
+                <button onclick="event.stopPropagation(); toggleCompare('${escapeAttr(r.programId)}')" title="比較に追加" class="px-2 py-1 rounded text-[11px] font-bold border cursor-pointer ${isCompared ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-slate-700 border-slate-300'}">比較</button>
+                <button onclick="event.stopPropagation(); toggleWishlist('${escapeAttr(r.programId)}')" title="志望校登録" class="px-2 py-1 rounded text-[11px] font-bold border cursor-pointer ${isWished ? 'bg-amber-500 text-white border-amber-500' : 'bg-amber-50 text-amber-800 border-amber-300'}">★</button>
               </div>
             </td>
           </tr>`;
@@ -1020,6 +1051,127 @@
         </div>`;
     }
 
+    function trackOfficialClick(programId, kind) {
+      const rec = allRecords.find(r => r.programId === programId);
+      const name = rec ? rec.univName : programId;
+      trackEvent('daigaku_official_click', { univ: kind === 'exam' ? `${name}_exam` : name });
+    }
+
+    function openDetailModal(programId) {
+      const rec = allRecords.find(r => r.programId === programId);
+      if (!rec) return;
+      currentDetailProgramId = programId;
+      renderDetailModal(rec);
+      trackEvent('daigaku_detail_view', { univ: rec.univName, faculty: rec.faculty });
+      document.getElementById('detail-modal').classList.remove('hidden');
+    }
+
+    function renderDetailModal(r) {
+      const isCompared = compareIds.includes(r.programId);
+      const isWished = wishlist.some(w => w.programId === r.programId);
+      const typeClass = getTypeBadgeClass(r.univType);
+      const regStyle = REGION_STYLES[r.region] || { dot: '#94a3b8', bg: '#f8fafc', border: '#cbd5e1', text: '#475569' };
+      const matchBadge = getMatchBadge(r.henMid);
+      const rk = r.rankMeta;
+
+      const hasOfficial = isSafeHttpUrl(r.officialUrl);
+      const hasExam = isSafeHttpUrl(r.examUrl);
+      const searchOfficialUrl = buildGoogleSearchUrl(`${r.univName} 公式ホームページ`);
+      const searchFacultyUrl = buildGoogleSearchUrl(`${r.univName} ${r.faculty} 入試`);
+
+      document.getElementById('detail-modal-header').innerHTML = `
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-1.5 mb-1.5">
+            <span class="px-2 py-0.5 rounded-md border text-[11px] font-black ${typeClass}">${escapeHtml(r.univType)}</span>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[11px] font-bold" style="background-color:${regStyle.bg}; border-color:${regStyle.border}; color:${regStyle.text};">
+              <span class="w-1.5 h-1.5 rounded-full inline-block" style="background-color:${regStyle.dot};"></span>
+              ${escapeHtml(r.region)} / ${escapeHtml(r.pref)} ${escapeHtml(r.city)}
+            </span>
+            ${matchBadge}
+          </div>
+          <h2 class="font-black text-lg sm:text-xl text-slate-900 leading-snug">${escapeHtml(r.univName)}</h2>
+          <p class="font-bold text-sm text-indigo-700">${escapeHtml(r.faculty)} ${escapeHtml(r.dept)}</p>
+        </div>
+        <button onclick="closeModal('detail-modal')" class="w-8 h-8 rounded-lg hover:bg-slate-200 text-slate-500 flex items-center justify-center shrink-0 cursor-pointer"><i class="fa-solid fa-xmark text-lg"></i></button>`;
+
+      document.getElementById('detail-modal-body').innerHTML = `
+        <div class="grid grid-cols-3 gap-2.5 bg-slate-50 border border-slate-200 rounded-xl p-3 text-center">
+          <div>
+            <div class="text-[11px] text-slate-500 font-bold mb-0.5">偏差値目安</div>
+            <div class="text-lg sm:text-xl font-black text-slate-900">${escapeHtml(r.hensachi || '—')}</div>
+            ${rk ? `<span class="inline-block text-[10px] font-bold px-2 py-0.2 rounded border mt-0.5" style="background-color:${rk.bg}; border-color:${rk.border}; color:${rk.text};">${rk.label} (${rk.sub})</span>` : ''}
+          </div>
+          <div class="border-x border-slate-200">
+            <div class="text-[11px] text-slate-500 font-bold mb-0.5">共通テスト得点率</div>
+            <div class="text-lg sm:text-xl font-black text-slate-900">${escapeHtml(r.kyote || '—')}</div>
+          </div>
+          <div>
+            <div class="text-[11px] text-slate-500 font-bold mb-0.5">主な入試方式</div>
+            <div class="text-xs sm:text-sm font-black text-slate-800 mt-1">${escapeHtml(r.examType || '一般選抜')}</div>
+          </div>
+        </div>
+
+        <div class="bg-indigo-50/70 border border-indigo-200 rounded-xl p-4 space-y-2.5">
+          <div class="text-xs font-black text-indigo-950 flex items-center gap-1.5">
+            <i class="fa-solid fa-globe text-indigo-600"></i>
+            <span>大学公式ホームページ・入試情報へアクセス</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            ${hasOfficial
+              ? `<a href="${escapeAttr(r.officialUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackOfficialClick('${escapeAttr(r.programId)}', 'official')" class="flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs sm:text-sm px-4 py-3 rounded-xl shadow-sm transition"><i class="fa-solid fa-building-columns"></i><span>大学公式ホームページを開く</span><i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i></a>`
+              : `<a href="${escapeAttr(searchOfficialUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackOfficialClick('${escapeAttr(r.programId)}', 'search_official')" class="flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs sm:text-sm px-4 py-3 rounded-xl shadow-sm transition"><i class="fa-solid fa-magnifying-glass"></i><span>公式サイトをWeb検索する</span><i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i></a>`}
+            ${hasExam
+              ? `<a href="${escapeAttr(r.examUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackOfficialClick('${escapeAttr(r.programId)}', 'exam')" class="flex items-center justify-center gap-2 bg-white hover:bg-indigo-50 text-indigo-700 border border-indigo-300 font-bold text-xs sm:text-sm px-4 py-3 rounded-xl shadow-sm transition"><i class="fa-solid fa-file-lines"></i><span>入試情報・募集要項を見る</span><i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i></a>`
+              : `<a href="${escapeAttr(searchFacultyUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackOfficialClick('${escapeAttr(r.programId)}', 'search_exam')" class="flex items-center justify-center gap-2 bg-white hover:bg-indigo-50 text-indigo-700 border border-indigo-300 font-bold text-xs sm:text-sm px-4 py-3 rounded-xl shadow-sm transition"><i class="fa-solid fa-magnifying-glass"></i><span>学部・入試情報を検索する</span><i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i></a>`}
+          </div>
+          ${(!hasOfficial || !hasExam) ? `<p class="text-[11px] text-indigo-800/80">※直接URLが未登録の項目は、公式情報をすぐ調べられる検索リンクを表示しています。</p>` : ''}
+        </div>
+
+        <div class="border border-slate-200 rounded-xl overflow-hidden text-xs">
+          <table class="w-full border-collapse">
+            <tbody>
+              <tr class="border-b border-slate-200"><th class="bg-slate-50 text-left font-bold text-slate-600 px-3.5 py-2.5 w-32">キャンパス</th><td class="px-3.5 py-2.5 text-slate-900 font-medium">${escapeHtml(r.campus || '—')}</td></tr>
+              <tr class="border-b border-slate-200"><th class="bg-slate-50 text-left font-bold text-slate-600 px-3.5 py-2.5">所在地</th><td class="px-3.5 py-2.5 text-slate-900">${escapeHtml(r.pref)} ${escapeHtml(r.city)}</td></tr>
+              <tr class="border-b border-slate-200"><th class="bg-slate-50 text-left font-bold text-slate-600 px-3.5 py-2.5">学問分野</th><td class="px-3.5 py-2.5 text-slate-900">${escapeHtml(r.field || '—')}</td></tr>
+              <tr class="border-b border-slate-200"><th class="bg-slate-50 text-left font-bold text-slate-600 px-3.5 py-2.5">取得学位</th><td class="px-3.5 py-2.5 text-slate-900">${escapeHtml(r.degree || '—')}</td></tr>
+              <tr><th class="bg-slate-50 text-left font-bold text-slate-600 px-3.5 py-2.5">年度 / 更新</th><td class="px-3.5 py-2.5 text-slate-600">${escapeHtml(r.year || '—')} ${r.updated ? `（${escapeHtml(r.updated)}）` : ''}</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-xs">
+          <span class="text-slate-600 font-bold"><i class="fa-solid fa-layer-group mr-1 text-indigo-600"></i>この大学の別の学部・学科も見てみる？</span>
+          <button onclick="filterByUniversity('${escapeAttr(r.programId)}')" class="bg-white hover:bg-indigo-50 text-indigo-700 border border-indigo-300 font-bold px-3 py-1.5 rounded-lg transition cursor-pointer">
+            同じ大学の他学部をさがす →
+          </button>
+        </div>`;
+
+      document.getElementById('detail-modal-footer').innerHTML = `
+        <div class="flex items-center gap-2 w-full sm:w-auto">
+          <button onclick="toggleCompare('${escapeAttr(r.programId)}')" class="flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${isCompared ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white hover:bg-slate-100 text-slate-700 border-slate-300'}"><i class="fa-solid ${isCompared ? 'fa-check' : 'fa-plus'} mr-1"></i>${isCompared ? '比較リスト追加済み' : '比較に追加'}</button>
+          <button onclick="toggleWishlist('${escapeAttr(r.programId)}')" class="flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${isWished ? 'bg-amber-500 text-white border-amber-500' : 'bg-amber-50 hover:bg-amber-100 text-amber-800 border-amber-300'}"><i class="fa-solid fa-star mr-1"></i>${isWished ? 'マイ志望校登録済み' : 'マイ志望校に登録'}</button>
+        </div>
+        <button onclick="closeModal('detail-modal')" class="w-full sm:w-auto px-4 py-2 rounded-xl text-xs font-bold bg-slate-200 hover:bg-slate-300 text-slate-700 cursor-pointer">閉じる</button>`;
+    }
+
+    function filterByUniversity(programId) {
+      const rec = allRecords.find(r => r.programId === programId);
+      if (!rec) return;
+      document.getElementById('filter-keyword').value = rec.univName;
+      closeModal('detail-modal');
+      applyFilters(true);
+      const bar = document.getElementById('data-status-bar');
+      if (bar) bar.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function syncOpenDetailModal() {
+      const modal = document.getElementById('detail-modal');
+      if (modal && !modal.classList.contains('hidden') && currentDetailProgramId) {
+        const rec = allRecords.find(r => r.programId === currentDetailProgramId);
+        if (rec) renderDetailModal(rec);
+      }
+    }
+
     function toggleCompare(programId) {
       const idx = compareIds.indexOf(programId);
       if (idx >= 0) compareIds.splice(idx, 1);
@@ -1028,10 +1180,10 @@
         compareIds.push(programId);
         trackEvent('daigaku_compare_click', { program_id: programId });
       }
-      updateCompareBar(); renderResults();
+      updateCompareBar(); renderResults(); syncOpenDetailModal();
     }
 
-    function clearCompare() { compareIds = []; updateCompareBar(); renderResults(); }
+    function clearCompare() { compareIds = []; updateCompareBar(); renderResults(); syncOpenDetailModal(); }
 
     function updateCompareBar() {
       const bar = document.getElementById('compare-floating-bar');
@@ -1050,7 +1202,7 @@
         { label: '偏差値目安', fn: r => `<span class="text-base font-black">${escapeHtml(r.hensachi || '—')}</span>` },
         { label: '共テ得点率', fn: r => `<span class="font-bold">${escapeHtml(r.kyote || '—')}</span>` },
         { label: '入試方式', fn: r => escapeHtml(r.examType || '—') },
-        { label: '公式リンク', fn: r => r.officialUrl ? `<a href="${escapeAttr(r.officialUrl)}" target="_blank" rel="noopener noreferrer" class="text-indigo-600 underline text-xs font-bold">公式サイトへ</a>` : '—' }
+        { label: '公式リンク', fn: r => isSafeHttpUrl(r.officialUrl) ? `<a href="${escapeAttr(r.officialUrl)}" target="_blank" rel="noopener noreferrer" class="text-indigo-600 underline text-xs font-bold">公式サイトへ</a>` : `<a href="${escapeAttr(buildGoogleSearchUrl(r.univName + ' 公式'))}" target="_blank" rel="noopener noreferrer" class="text-slate-600 underline text-xs font-bold">公式を検索</a>` }
       ];
       document.getElementById('compare-modal-body').innerHTML = `
         <div class="overflow-x-auto">
@@ -1088,7 +1240,7 @@
         const defaultRank = wishlist.length === 0 ? '第1志望' : wishlist.length === 1 ? '第2志望' : wishlist.length === 2 ? '第3志望' : '併願・安全校';
         wishlist.push({ programId: rec.programId, univName: rec.univName, univType: rec.univType, pref: rec.pref, city: rec.city, faculty: rec.faculty, dept: rec.dept, hensachi: rec.hensachi, kyote: rec.kyote, examType: rec.examType, rank: defaultRank, memo: '' });
       }
-      saveWishlist(); renderResults();
+      saveWishlist(); renderResults(); syncOpenDetailModal();
     }
 
     function openWishlistModal() { renderWishlistModalBody(); document.getElementById('wishlist-modal').classList.remove('hidden'); }
@@ -1119,7 +1271,7 @@
 
     function updateWishlistItem(idx, key, val) { if (!wishlist[idx]) return; wishlist[idx][key] = val; saveWishlist(); }
     function moveWishlist(idx, dir) { const t = idx + dir; if (t < 0 || t >= wishlist.length) return; [wishlist[idx], wishlist[t]] = [wishlist[t], wishlist[idx]]; saveWishlist(); renderWishlistModalBody(); }
-    function removeWishlistItem(idx) { wishlist.splice(idx, 1); saveWishlist(); renderWishlistModalBody(); renderResults(); }
+    function removeWishlistItem(idx) { wishlist.splice(idx, 1); saveWishlist(); renderWishlistModalBody(); renderResults(); syncOpenDetailModal(); }
 
     function exportWishlistJson() {
       const payload = { version: 1, exportedAt: new Date().toISOString(), profile: profileSettings, wishlist };
@@ -1142,7 +1294,7 @@
             document.getElementById('sheet-custom-name').value = profileSettings.name || '';
             document.getElementById('sheet-custom-motto').value = profileSettings.motto || '';
           }
-          saveWishlist(); saveProfileSettings(); renderWishlistModalBody(); renderResults();
+          saveWishlist(); saveProfileSettings(); renderWishlistModalBody(); renderResults(); syncOpenDetailModal();
           alert('志望校リストを読み込みました！');
         } catch (err) { alert('JSONファイルの形式が正しくありません。'); }
       };
