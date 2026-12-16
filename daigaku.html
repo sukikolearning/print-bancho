@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>大学羅針盤（全国大学検索・比較・志望校プリント）｜プリント番長</title>
-  <meta name="description" content="キミの未来につながる大学を探そう。県内・近隣県・地方・国公立/私立・学問分野・偏差値8ランクから行きたい大学をカンタン検索！大学比較や自分専用の志望校シートをA4プリント（PDF保存）できる無料・登録不要の進路支援ツールです。">
+  <meta name="description" content="キミの未来につながる大学を探そう。県内・近隣県・地方・国公立/私立・学問分野・偏差値8ランクから行きたい大学をカンタン検索！学べる内容・必要な受験教科・資格進路の確認や自分専用の志望校シートA4印刷ができる無料進路支援ツールです。">
   <link rel="canonical" href="https://sukikolearning.github.io/print-bancho/daigaku.html">
   <link rel="icon" href="favicon.jpg" type="image/jpeg">
   <link rel="apple-touch-icon" href="favicon.jpg">
 
   <!-- OGP -->
   <meta property="og:title" content="大学羅針盤｜プリント番長">
-  <meta property="og:description" content="キミの未来につながる大学を探そう。県内・複数県・学部・偏差値ランクで全国大学を検索＆比較！自分専用の志望校シートをA4印刷しよう。">
+  <meta property="og:description" content="キミの未来につながる大学を探そう。県内・複数県・学部・偏差値ランクで全国大学を検索＆比較！学べる内容や受験教科もパッとわかる。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sukikolearning.github.io/print-bancho/daigaku.html">
   <meta property="og:image" content="https://sukikolearning.github.io/print-bancho/banner_daigaku.png">
@@ -59,7 +59,7 @@
     "applicationCategory": "EducationalApplication",
     "operatingSystem": "Web",
     "isAccessibleForFree": true,
-    "description": "キミの未来につながる大学を探そう。全国の国公立・私立大学を都道府県・7地方・学問分野・偏差値8ランクで検索・比較し、自分専用の志望校シートをA4印刷できる無料学習プラットフォーム機能。"
+    "description": "キミの未来につながる大学を探そう。全国の国公立・私立大学を都道府県・7地方・学問分野・偏差値8ランクで検索・比較し、学べる特徴や受験教科の確認、自分専用の志望校シートA4印刷ができる無料学習プラットフォーム機能。"
   }
   </script>
 
@@ -72,6 +72,7 @@
     .color-pill input:checked + span { background-color: var(--pill-active, #1d4ed8); border-color: var(--pill-active, #1d4ed8); color: #ffffff; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.16); }
     .color-pill input:checked + span .pill-dot { background-color: #ffffff !important; }
     .color-pill input:checked + span .pill-sub { color: rgba(255, 255, 255, 0.92) !important; }
+    .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
     @media print {
       @page { size: A4 portrait; margin: 10mm 11mm; }
       body { background: #ffffff !important; color: #0f172a !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
@@ -93,7 +94,7 @@
             <div class="leading-tight min-w-0">
               <div class="flex items-center gap-1.5">
                 <span class="font-black text-base sm:text-lg text-slate-900 tracking-tight truncate">プリント番長</span>
-                <span class="bg-indigo-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shrink-0">Ver.1.5</span>
+                <span class="bg-indigo-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shrink-0">Ver.1.6</span>
               </div>
               <p class="text-[10px] sm:text-xs text-slate-500 font-bold truncate">大学羅針盤｜キミの未来につながる大学を探そう。</p>
             </div>
@@ -151,7 +152,7 @@
               大学羅針盤 <span class="text-sm sm:text-base font-bold text-indigo-200 block sm:inline sm:ml-2">— キミの未来につながる大学を探そう。</span>
             </h1>
             <p class="text-xs text-indigo-100/90 mt-1">
-              実家から通える県内・隣県の大学や、興味のある学部・偏差値ランクを一発検索！カードをクリックすると大学詳細や公式HPリンクが見られます。
+              学びたい内容・必要な受験教科・偏差値ランクから大学を一発検索！カードをクリックすると、学べる特徴・受験教科・資格進路が詳しく見られます。
             </p>
           </div>
           <div class="flex items-center gap-3 bg-white/10 border border-white/20 rounded-xl px-3.5 py-2.5 max-w-sm w-full md:w-auto shrink-0">
@@ -161,7 +162,7 @@
                  class="w-12 h-12 rounded-xl object-cover bg-white border-2 border-amber-300 shrink-0">
             <div class="text-[11px] leading-snug">
               <span class="font-black text-amber-300 block">番長メモ</span>
-              <span>「県内＋隣県の複数チェックもOK！決まったらA4印刷＆<a href="karte.html" class="underline text-sky-300 font-bold">成長カルテ</a>で合格まで記録しようぜ！」</span>
+              <span>「カードを開けば受験教科や資格の目安も丸わかり！決まったらA4印刷＆<a href="karte.html" class="underline text-sky-300 font-bold">成長カルテ</a>で合格まで記録しようぜ！」</span>
             </div>
           </div>
         </div>
@@ -182,8 +183,8 @@
     <section class="bg-white border border-slate-200 rounded-2xl shadow-sm p-4 sm:p-6 mb-6 space-y-5">
       <div class="grid grid-cols-1 md:grid-cols-12 gap-3 pb-4 border-b border-slate-100">
         <div class="md:col-span-5">
-          <label class="block text-xs font-bold text-slate-700 mb-1"><i class="fa-solid fa-magnifying-glass mr-1 text-indigo-600"></i>大学名・学部・学科・市区町村で検索</label>
-          <input type="text" id="filter-keyword" oninput="debouncedApplyFilters()" placeholder="例：九州大学、情報、看護、福岡市、工学部..." class="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+          <label class="block text-xs font-bold text-slate-700 mb-1"><i class="fa-solid fa-magnifying-glass mr-1 text-indigo-600"></i>大学名・学部・資格・受験教科・キーワードで検索</label>
+          <input type="text" id="filter-keyword" oninput="debouncedApplyFilters()" placeholder="例：九州大学、AI、看護師、教員、小論文、建築..." class="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
         </div>
         <div class="md:col-span-4">
           <div class="flex items-center justify-between mb-1">
@@ -300,10 +301,10 @@
     </section>
 
     <section class="bg-slate-100 border border-slate-200 rounded-2xl p-4 sm:p-5 text-xs text-slate-600 leading-relaxed mb-8">
-      <h2 class="font-bold text-slate-800 mb-1.5"><i class="fa-solid fa-circle-info mr-1 text-indigo-600"></i>掲載データ・偏差値・志望校プリントについて</h2>
+      <h2 class="font-bold text-slate-800 mb-1.5"><i class="fa-solid fa-circle-info mr-1 text-indigo-600"></i>掲載データ・受験教科・志望校プリントについて</h2>
       <ul class="list-disc pl-5 space-y-1">
         <li><strong>偏差値の見方について：</strong>大学入試の偏差値は模試の受験者層（母集団）によって数値が異なります。高校全員が受ける模試（進研模試等）では高め（東大等で75〜80台）に出る一方、大学受験生限定の模試では67.5〜72.5前後として示されることが一般的です。</li>
-        <li>大学基本情報・キャンパス・入試情報リンクは、文部科学省「全国大学一覧」・大学ポートレート・各大学公式発表等をもとにスプレッドシートで管理しています。出願前には必ず各大学公式の募集要項をご確認ください。</li>
+        <li><strong>受験教科・学びの目安について：</strong>個別データが未登録の大学については、学部系統と設置区分（国公立・私立）に基づく一般的な受験教科モデル・学びの解説を目安として表示しています。推薦・総合型選抜や英語外部検定利用など多様な方式があるため、出願前には必ず各大学公式の募集要項をご確認ください。</li>
         <li>「マイ志望校リスト」および「志望校メモ」はご利用中の端末ブラウザ内（localStorage）にのみ保存され、サーバーには送信されません。</li>
         <li>本サイトから出力したA4プリントは<strong>ご家庭・個人の学習目的のみ無料</strong>でご利用いただけます。無断転載・再配布・商用販売等は禁止しています。</li>
       </ul>
@@ -335,7 +336,7 @@
 
   <!-- 大学詳細モーダル -->
   <div id="detail-modal" onclick="if(event.target===this) closeModal('detail-modal')" class="no-print hidden fixed inset-0 z-50 bg-slate-900/65 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
-    <div class="bg-white rounded-2xl shadow-2xl max-w-2xl w-full max-h-[90vh] flex flex-col overflow-hidden">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-2xl w-full max-h-[92vh] flex flex-col overflow-hidden">
       <div id="detail-modal-header" class="flex items-start justify-between gap-3 px-5 py-4 border-b border-slate-200 bg-slate-50"></div>
       <div id="detail-modal-body" class="p-4 sm:p-6 overflow-y-auto flex-1 space-y-4"></div>
       <div id="detail-modal-footer" class="px-5 py-3.5 border-t border-slate-200 bg-slate-50 flex flex-wrap items-center justify-between gap-2"></div>
@@ -468,16 +469,16 @@
           { label: '経営・商学・会計', keywords: ['経営', '商学', '商科', 'ビジネス', 'マーケティング', '会計', 'マネジメント', '流通'] },
           { label: '社会・観光・メディア', keywords: ['社会学', '社会学部', 'メディア', 'マスコミ', '広報', '観光', '地域', '現代社会', 'コミュニティ', '共生'] },
           { label: '文学・歴史・人文', keywords: ['文学', '人文', '歴史', '史学', '哲学', '思想', '日本文化', '文化', '法文'] },
-          { label: '外国語・国際', keywords: ['外国語', '英語', '国際', 'グローバル', '異文化', '語学', 'アジア', '欧米', '国際教養'] },
+          { label: '外国語・国際', keywords: ['外国語', '英語', '国際', 'グローバル', '異文化', '語学', 'アジア', '欧米', '国際教養', '言語文化'] },
           { label: '心理・福祉', keywords: ['心理', '福祉', '社会福祉', '子ども', '児童', '人間科学', '発達'] },
-          { label: '教育・教員養成', keywords: ['教育', '教員', '教職', '初等教育', '中等教育', '学校教育', '幼児教育'] }
+          { label: '教育・教員養成', keywords: ['教育', '教員', '教職', '初等教育', '中等教育', '学校教育', '幼児教育', '文教育'] }
         ]
       },
       {
         group: '理・工・情報・農', dot: '#10b981', border: '#6ee7b7', text: '#047857', active: '#059669',
         items: [
-          { label: '情報・AI・データ', keywords: ['情報', 'データ', 'コンピュータ', 'AI', '人工知能', 'システムデザイン', 'ソフトウェア', 'サイバー', '知能'] },
-          { label: '工学・機械・電気', keywords: ['工学', '機械', '電気', '電子', 'ロボ', '航空', '宇宙', 'システム工学', '物質', '材料', '応用化学', '理工'] },
+          { label: '情報・AI・データ', keywords: ['情報', 'データ', 'コンピュータ', 'AI', '人工知能', 'システムデザイン', 'ソフトウェア', 'サイバー', '知能', 'ソーシャル・データ'] },
+          { label: '工学・機械・電気', keywords: ['工学', '機械', '電気', '電子', 'ロボ', '航空', '宇宙', 'システム工学', '物質', '材料', '応用化学', '理工', '精密', '計数', 'マテリアル', '創成'] },
           { label: '建築・土木・都市', keywords: ['建築', '土木', '都市', '住居', 'まちづくり', '空間デザイン', '社会基盤'] },
           { label: '理学（数・物・化・地）', keywords: ['理学', '数学', '物理', '化学', '地球', '天文', '地質', '数理', '理工'] },
           { label: '生命・バイオ', keywords: ['生命', '生物', 'バイオ', '分子', '遺伝子', '応用生命', '生命科学'] },
@@ -488,11 +489,11 @@
       {
         group: '医療・看護・薬', dot: '#f43f5e', border: '#fda4af', text: '#be123c', active: '#e11d48',
         items: [
-          { label: '医学', keywords: ['医学', '医科'] },
+          { label: '医学', keywords: ['医学', '医科', '理科三類'] },
           { label: '歯学', keywords: ['歯学', '歯科', '口腔'] },
           { label: '薬学', keywords: ['薬学', '創薬', '薬科'] },
           { label: '看護', keywords: ['看護'] },
-          { label: 'リハビリ・医療技術', keywords: ['保健', '理学療法', '作業療法', '言語聴覚', '臨床検査', '診療放射線', '医療技術', '健康科学', '衛生', '鍼灸', '柔道整復'] }
+          { label: 'リハビリ・医療技術', keywords: ['保健', '理学療法', '作業療法', '言語聴覚', '臨床検査', '診療放射線', '医療技術', '健康科学', '健康総合', '衛生', '鍼灸', '柔道整復'] }
         ]
       },
       {
@@ -507,21 +508,289 @@
     ];
     const FIELD_CATEGORIES = FIELD_GROUPS.flatMap(g => g.items);
 
+    // スマート学び＆受験ガイド辞書（T〜W列未入力時に学部・学科・設置区分から自動ガイド生成）
+    const STUDY_GUIDES = [
+      {
+        id: 'medicine',
+        match: ['医学', '医科', '理科三類'],
+        shortNote: '人体の構造・病気の診断治療・最新医療研究を6年間で学ぶ',
+        detailDesc: '基礎医学から臨床医学、病院実習まで6年かけて体系的に修得し、医師としての知識・技術・倫理観を身につけます。最先端の医療研究や地域医療への貢献も重要な柱です。',
+        natTag: '国公立:共テ5〜6教科＋2次(英数理2＋面接)',
+        privTag: '私立:英・数・理2(物/化/生)＋面接・小論文',
+        natExam: '共通テスト（英語・数学・国語・理科2科目・地歴公民・情報）＋ 2次試験（英語・数学・理科2科目＋面接。小論文を課す大学もあり）が基本です。',
+        privExam: '一般選抜は英語・数学・理科2科目（物理・化学・生物から選択）の4科目＋小論文・面接が基本です。学費や地域枠の有無も要チェックです。',
+        career: '医師国家試験受験資格 ／ 研修医・病院勤務医・医学研究者・公衆衛生医師など'
+      },
+      {
+        id: 'dentistry',
+        match: ['歯学', '歯科', '口腔'],
+        shortNote: '口腔・歯の医療技術と全身の健康を支える歯科医学を6年間で学ぶ',
+        detailDesc: 'むし歯・歯周病の治療だけでなく、口腔外科や高齢者医療、かみ合わせと全身の健康の関わりまで6年間で学び、臨床実習を通じて歯科医師を目指します。',
+        natTag: '国公立:共テ5〜6教科＋2次(英数理＋面接)',
+        privTag: '私立:英・数/理(1〜2)・国など2〜3教科＋面接',
+        natExam: '共通テスト（5〜6教科：英・数・国・理2・社・情）＋ 2次試験（英語・数学・理科1〜2科目＋面接等）が一般的です。',
+        privExam: '英語・数学・理科（物理・化学・生物から選択）など2〜3教科＋面接が中心です。総合型・学校推薦型選抜も幅広く実施されています。',
+        career: '歯科医師国家試験受験資格 ／ 歯科医院・大学病院歯科医・口腔外科・研究職'
+      },
+      {
+        id: 'pharmacy',
+        match: ['薬学', '創薬', '薬科'],
+        shortNote: 'くすりの作用・調剤・チーム医療（6年制）や新薬開発（4年制）を学ぶ',
+        detailDesc: '化学と生命科学をベースに、薬が体に働く仕組みや副作用、医療現場での服薬指導を学びます。薬剤師を目指す6年制と、製薬研究を中心とする4年制に分かれます。',
+        natTag: '国公立:共テ5〜6教科＋2次(英・数・化学等)',
+        privTag: '私立:英・化学(必須が多い)・数(または生物)',
+        natExam: '共通テスト（5〜6教科）＋ 2次試験（英語・数学・理科〔化学必須が多い＋物理/生物〕）が中心です。',
+        privExam: '英語・数学（数I・II・A・B・C中心）・理科（化学が必須の大学が多数、または生物）の3教科型が基本です。',
+        career: '薬剤師国家試験受験資格（6年制） ／ 病院・調剤薬局薬剤師、製薬会社MR・創薬研究職、公務員'
+      },
+      {
+        id: 'nursing',
+        match: ['看護'],
+        shortNote: '医療現場や地域で患者に寄り添う看護知識・実践技術を4年間で学ぶ',
+        detailDesc: '解剖生理学や病気の知識に加え、病院・地域での豊富な臨地実習を通じて看護技術とコミュニケーション力を身につけます。保健師・助産師課程を併設する大学も多いです。',
+        natTag: '国公立:共テ5〜6教科＋2次(小論文・面接等)',
+        privTag: '私立:英・国(現代文)・生/化/数Iから2〜3科目',
+        natExam: '共通テスト（5〜6教科または3〜5教科）＋ 2次試験は「面接＋小論文」または「英語・理科/数学」を課す大学が多いです。',
+        privExam: '英語・国語（現代文中心）・理科（生物基礎/化学基礎など）または数学I・Aから2〜3教科＋面接が一般的です。',
+        career: '看護師国家試験受験資格（保健師・助産師選択可） ／ 総合病院・訪問看護・保健所・養護教諭'
+      },
+      {
+        id: 'rehab',
+        match: ['理学療法', '作業療法', '言語聴覚', '臨床検査', '診療放射線', '医療技術', '健康科学', '健康総合', '保健', 'リハビリ', '鍼灸', '柔道整復'],
+        shortNote: 'リハビリや検査・画像診断など医療専門職の国家資格取得を目指す',
+        detailDesc: '人の運動機能・認知機能・検査技術などを医学的視点から学び、病院や福祉施設、スポーツ現場で医師と連携して活躍する医療スペシャリストを養成します。',
+        natTag: '国公立:共テ＋2次(英数理・小論文・面接)',
+        privTag: '私立:英・生/化/数I・国から2〜3科目＋面接',
+        natExam: '共通テスト（3〜6教科）＋ 2次試験（小論文・面接、または英語・数学・理科から1〜2教科）が中心です。',
+        privExam: '英語・国語・生物/化学/数学I・Aから2〜3教科選択型が多く、推薦入試や総合型選抜の比率も高めです。',
+        career: '理学療法士・作業療法士・言語聴覚士・臨床検査技師・診療放射線技師などの国家資格 ／ 病院・福祉施設・スポーツ分野'
+      },
+      {
+        id: 'data_ai',
+        match: ['データサイエンス', 'ソーシャル・データ', '情報', 'AI', '人工知能', 'システムデザイン', 'ソフトウェア', 'サイバー', '知能'],
+        shortNote: 'AI・プログラミング・データ分析を学び社会課題を解決する力を養う',
+        detailDesc: 'プログラミング、統計学、機械学習（AI）、ネットワーク技術などを実践的に学びます。文理融合型のデータサイエンス学部では、ビジネスや社会調査への応用も重視されます。',
+        natTag: '国公立:共テ＋2次(数・英中心／情報・理)',
+        privTag: '私立:英・数(必須が多い)・理(または国/情報)',
+        natExam: '共通テスト（5〜6教科、情報Iが重要）＋ 2次試験（数学・英語が中心、工学系は理科も必要。文理融合系は英・数や小論文）が基本です。',
+        privExam: '理系型は「英語・数学（数IIIまで必要な大学あり）・理科1科目」、文理融合の情報系では「英語・数学(IAIIB)・国語」等でも受けられる大学があります。',
+        career: 'ITエンジニア・データサイエンティスト・AI開発者・情報処理技術者・ITコンサルタント・高校「情報」教員'
+      },
+      {
+        id: 'arch_civil',
+        match: ['建築', '土木', '都市', '住居', 'まちづくり', '空間デザイン', '社会基盤'],
+        shortNote: '建物や街の設計・防災・インフラ整備を工学とデザインの両面から学ぶ',
+        detailDesc: '構造力学や材料工学、都市計画、CAD・模型製作などの設計製図演習を通じて、安全で快適な建物や道路・橋・都市空間をデザインする力を養います。',
+        natTag: '国公立:共テ5〜6教科＋2次(数・理・英等)',
+        privTag: '私立:英・数(III含む場合有)・物理(または化学)',
+        natExam: '共通テスト（5〜6教科）＋ 2次試験（数学・理科〔物理重視が多い〕・英語、大学により実技/空間表現）が中心です。',
+        privExam: '英語・数学・理科（物理または化学）の3教科型が基本です。家政系・デザイン系の住居学科では文系科目やデッサンで受験できる場合もあります。',
+        career: '一級・二級建築士受験資格 ／ ゼネコン・設計事務所・ハウスメーカー・インフラ企業・公務員（技術職）'
+      },
+      {
+        id: 'engineering',
+        match: ['機械', '電気', '電子', '航空', '宇宙', 'ロボ', '精密', '計数', 'マテリアル', '創成', '工学', '理工'],
+        shortNote: 'ものづくり・エネルギー・ロボット・先端技術の仕組みと設計を学ぶ',
+        detailDesc: '数学や物理学・化学を土台に、機械設計、電気電子回路、ロボット制御、航空宇宙、新素材開発など産業を支える技術を実験と演習で深く探究します。',
+        natTag: '国公立:共テ5〜6教科＋2次(数・物化・英)',
+        privTag: '私立:英・数(数III含)・理科(物理/化学)',
+        natExam: '共通テスト（5〜6教科：英・数・国・理2・社・情）＋ 2次試験（数学〔数III・Cまで〕・理科〔物理・化学が中心〕・英語）が基本です。',
+        privExam: '英語・数学（数III・Cまで出題が多い）・理科1科目（物理または化学）の3教科型が中心です。',
+        career: 'メーカー（自動車・電機・重工・精密機器）・技術者・開発研究職・IT・インフラ・弁理士'
+      },
+      {
+        id: 'science',
+        match: ['理学', '数学', '物理', '化学', '地球', '天文', '地質', '数理'],
+        shortNote: '自然界の法則や数理の真理を実験・理論から徹底的に探究する',
+        detailDesc: '数学・物理学・化学・地球惑星科学などの基礎科学を深く学びます。目先の応用だけでなく「なぜそうなるのか」を突き詰め、大学院進学率も高いのが特徴です。',
+        natTag: '国公立:共テ5〜6教科＋2次(数・理2・英)',
+        privTag: '私立:英・数(数III含)・理科(物/化/生から1〜2)',
+        natExam: '共通テスト（5〜6教科）＋ 2次試験（数学・理科1〜2科目・英語。専門科目重視）が一般的です。',
+        privExam: '英語・数学・理科（志望学科に対応した物理・化学・生物など）の3教科型が中心です。',
+        career: '研究者・大学院進学・メーカー研究開発・データ分析・金融アクチュアリー・中学高校教員（数学/理科）'
+      },
+      {
+        id: 'bio_life',
+        match: ['生命', '生物', 'バイオ', '分子', '遺伝子'],
+        shortNote: '遺伝子・細胞・微生物など生命現象の仕組みをバイオ技術で解き明かす',
+        detailDesc: '分子生物学や生化学、バイオテクノロジーの実験を通じて、医療・創薬・食品・環境分野に応用できる生命科学の専門知識と実験スキルを習得します。',
+        natTag: '国公立:共テ5〜6教科＋2次(英・数・理)',
+        privTag: '私立:英・理(生物/化学)・数(または国)',
+        natExam: '共通テスト（5〜6教科）＋ 2次試験（理科〔化学・生物が中心〕・数学・英語から2〜3教科）が基本です。',
+        privExam: '英語・理科（化学・生物中心）・数学（数III不要の大学も多い）の3教科型が一般的です。',
+        career: '食品・製薬・化粧品メーカー研究職・バイオ関連企業・検査機関・中学高校理科教員'
+      },
+      {
+        id: 'agri_vet',
+        match: ['農学', '農林', '水産', '海洋', '獣医', '畜産', '食品', '食料'],
+        shortNote: '食料生産・動植物・海洋資源・獣医学など自然と命に関わる分野を学ぶ',
+        detailDesc: 'フィールド実習や実験を通じて、農業技術、食品開発、森林や海の保全、動物の医療（獣医・6年制）など、人の暮らしと食・自然を支える科学を学びます。',
+        natTag: '国公立:共テ5〜6教科＋2次(理・数・英等)',
+        privTag: '私立:英・理(生物/化学)・数(または国)',
+        natExam: '共通テスト（5〜6教科）＋ 2次試験（英語・数学・理科〔生物・化学等〕）が中心です。獣医学部は高得点・競争率が高めです。',
+        privExam: '英語・理科（生物/化学）・数学（または国語選択可の大学もあり）の3教科型が基本です。',
+        career: '獣医師（獣医学科）・食品/農業関連メーカー・国家/地方公務員（農林水産職）・食品衛生監視員'
+      },
+      {
+        id: 'env',
+        match: ['環境', '自然', '森林', 'エコロジー', 'サステナビリティ', '地球環境'],
+        shortNote: '気候変動・自然共生・持続可能な社会づくりを文理の視点から学ぶ',
+        detailDesc: '地球環境問題やエネルギー、自然生態系の保全、環境政策などを学びます。理系寄りの工学的アプローチから、文理融合型のまちづくりまで幅広いのが特色です。',
+        natTag: '国公立:共テ＋2次(英数理または小論文等)',
+        privTag: '私立:英＋国/数/理/社から2教科前後',
+        natExam: '工学部系なら「数学・理科・英語」、文理融合系なら「共通テスト＋小論文・総合問題・英語」など大学により異なります。',
+        privExam: '文理両方の科目で受験できる大学が多く、英語＋2科目（数学・理科・国語・地歴から選択）が中心です。',
+        career: '環境コンサルタント・エネルギー/インフラ企業・公務員・環境分析計量士・ESG関連部門'
+      },
+      {
+        id: 'law_pol',
+        match: ['法学', '法律', '政治', '行政', '政策', '法経'],
+        shortNote: '法律の考え方と政治・行政の仕組みを学び社会正義と課題解決力を養う',
+        detailDesc: '憲法・民法・刑法などの法律や、国際政治・行政政策を事例から学び、論理的に筋道を立てて考える力や交渉力を養います。公務員や法曹を目指す学生も多い分野です。',
+        natTag: '国公立:共テ5〜6教科＋2次(英・国・社/数)',
+        privTag: '私立:英・国・地歴公民(または数学)の3教科',
+        natExam: '共通テスト（5〜6教科）＋ 2次試験（英語・国語・数学または地歴、あるいは小論文）が一般的です。',
+        privExam: '英語・国語（現代文・古文）・選択1科目（日本史/世界史/政治経済/数学）の3教科型が基本です。',
+        career: '法曹（法科大学院進学）・国家/地方公務員・行政書士/司法書士・金融・商社・企業法務'
+      },
+      {
+        id: 'econ',
+        match: ['経済', '金融', '財政', '政経'],
+        shortNote: 'お金・景気・市場の動きをデータと理論で読み解き社会を分析する',
+        detailDesc: 'ミクロ/マクロ経済学や統計データ分析を用いて、企業の成長や物価、金融政策、国際貿易の仕組みを学びます。数学的なグラフや統計も活用する実践的な学問です。',
+        natTag: '国公立:共テ5〜6教科＋2次(英・数・国等)',
+        privTag: '私立:英・国・地歴公民(または数学)の3教科',
+        natExam: '共通テスト（5〜6教科）＋ 2次試験（英語・数学・国語から2〜3教科。数学必須の大学も多い）が基本です。',
+        privExam: '英語・国語・地歴公民または数学の3教科型が中心ですが、数学受験が有利・必須の枠を設けている大学も多いです。',
+        career: '銀行・証券・保険などの金融機関・総合商社・IT・メーカー企画職・公務員・公認会計士/税理士'
+      },
+      {
+        id: 'biz_com',
+        match: ['経営', '商学', '商科', 'ビジネス', 'マーケティング', '会計', 'マネジメント', '流通'],
+        shortNote: '企業の経営戦略・マーケティング・会計・起業の実践ノウハウを学ぶ',
+        detailDesc: '「どうすれば商品が売れるか」「会社をどう成長させるか」をテーマに、経営管理、マーケティング、財務会計（簿記）、組織運営を実践的に学びます。',
+        natTag: '国公立:共テ5〜6教科＋2次(英・数・国等)',
+        privTag: '私立:英・国・社(または数学)／簿記利用可も',
+        natExam: '共通テスト（5〜6教科）＋ 2次試験（英語・数学・国語から2〜3教科、または小論文）が一般的です。',
+        privExam: '英語・国語・地歴公民または数学の3教科型が中心です。商業系資格（簿記など）を活かせる入試方式も豊富です。',
+        career: '一般企業（企画・営業・マーケ・経理）・公認会計士・税理士・中小企業診断士・起業'
+      },
+      {
+        id: 'soc_media_tour',
+        match: ['社会学', '社会学部', 'メディア', 'マスコミ', '広報', '観光', '地域', '現代社会', 'コミュニティ', '共生'],
+        shortNote: '現代社会の課題・メディア情報・観光や地域づくりを多角的に探る',
+        detailDesc: '家族・働き方・SNSとメディア・地域活性化・観光ビジネスなど、身近な社会現象をフィールドワークやアンケート調査を通じて分析し、より良い社会を提案します。',
+        natTag: '国公立:共テ5〜6教科＋2次(英・国・小論文等)',
+        privTag: '私立:英・国・社(または数)の2〜3教科',
+        natExam: '共通テスト（5〜6教科）＋ 2次試験（英語・国語・小論文・総合問題など）が中心です。',
+        privExam: '英語・国語・選択1科目（地歴公民/数学）の3教科型や、英語＋国語/小論文などの2教科型も多く実施されています。',
+        career: 'マスコミ・広告・出版・旅行/観光/航空業界・IT/Web・公務員・地域コーディネーター'
+      },
+      {
+        id: 'lang_intl',
+        match: ['外国語', '英語', '国際', 'グローバル', '異文化', '語学', '言語文化', '国際日本', '国際教養'],
+        shortNote: '高い語学運用力と世界の文化・国際情勢を学びグローバルに活躍する',
+        detailDesc: '英語や多様な外国語の「聞く・話す・読む・書く」を徹底的に鍛えながら、異文化理解、国際関係、通訳・翻訳、世界各地域の歴史や社会を実践的に学びます。',
+        natTag: '国公立:共テ＋2次(英語重視＋国/社/面接)',
+        privTag: '私立:英語(高配点)＋国語(＋社/外検利用)',
+        natExam: '共通テスト（5〜6教科）＋ 2次試験は「英語（リスニングや英作文含む高配点）＋国語や世界史」のパターンが主流です。',
+        privExam: '英語の配点が高い「英語・国語・地歴公民（または英・国の2教科）」が中心。英検などの英語外部検定スコア利用が非常に盛んです。',
+        career: '航空・旅行・ホテル・商社・外資系企業・メーカー海外部門・通訳/翻訳・英語教員・国際機関'
+      },
+      {
+        id: 'lit_hist',
+        match: ['文学', '人文', '歴史', '史学', '哲学', '思想', '日本文化', '文化'],
+        shortNote: '文学作品・歴史・哲学・ことばを通して人間の本質と文化を深く学ぶ',
+        detailDesc: '日本文学・世界文学・日本史・世界史・考古学・哲学などを専門の文献や史料から深く読み解き、高い読解力・文章表現力・批判的思考力を磨きます。',
+        natTag: '国公立:共テ5〜6教科＋2次(国・英・歴史等)',
+        privTag: '私立:英・国(現古漢)・日本史/世界史中心',
+        natExam: '共通テスト（5〜6教科）＋ 2次試験（国語〔現代文・古文・漢文〕・英語・地歴から2〜3教科）が基本です。',
+        privExam: '英語・国語（古文含む大学が多い）・地歴（日本史/世界史）の3教科型が一般的です。',
+        career: '出版・マスコミ・教育（国語/地歴公民教員）・学芸員/司書・一般企業・公務員'
+      },
+      {
+        id: 'psych_welfare',
+        match: ['心理', '福祉', '社会福祉', '子ども', '児童', '人間科学', '発達'],
+        shortNote: '人の心の動きや社会福祉制度を学び相談支援・心理の専門職を目指す',
+        detailDesc: '実験やカウンセリング演習、福祉現場実習を通じて、発達心理・臨床心理・社会保障の仕組みを学び、困難を抱える人や子どもを支える力を育てます。',
+        natTag: '国公立:共テ＋2次(英・国・小論文・面接等)',
+        privTag: '私立:英・国＋社/数/生物基礎等(2〜3教科)',
+        natExam: '共通テスト（5〜6教科または3〜5教科）＋ 2次試験（英語・国語・小論文・面接など）が中心です。',
+        privExam: '英語・国語・選択1科目（地歴公民/数学/理科基礎）の2〜3教科型が主流です。',
+        career: '公認心理師（要大学院/指定実務）・社会福祉士・精神保健福祉士・保育士・児童指導員・一般企業人事'
+      },
+      {
+        id: 'edu',
+        match: ['教育', '教員', '教職', '初等教育', '中等教育', '幼児教育', '文教育'],
+        shortNote: '子どもたちの成長を支える指導法・教育心理学・教科の専門性を学ぶ',
+        detailDesc: '学校の先生（小学校・中学校・高校・特別支援学校）や教育支援の専門職を目指し、教育原理や発達心理、各教科の教え方、教育実習を実践的に学びます。',
+        natTag: '国公立:共テ5〜6教科＋2次(教科/小論文/面接)',
+        privTag: '私立:英・国＋選択1科目(専攻教科で異なる)',
+        natExam: '共通テスト（5〜6教科）＋ 2次試験（専攻分野に応じた学科試験、または小論文・面接・実技）が基本です。',
+        privExam: '英語・国語・地歴公民（理数専攻は数学/理科）の2〜3教科型や、面接・実技重視の推薦入試も豊富です。',
+        career: '幼稚園・小学校・中学校・高校・特別支援学校教諭免許 ／ 公立/私立学校教員・教育委員会・教育関連企業'
+      },
+      {
+        id: 'nutri_home',
+        match: ['栄養', '家政', '生活科学', '被服', '食物', '調理', '人間生活', '管理栄養'],
+        shortNote: '食と栄養・健康・住生活・衣服など暮らしの科学を実践的に学ぶ',
+        detailDesc: '栄養学・食品科学・調理実習（管理栄養士課程）や、アパレル・住居デザイン・家庭経済まで、毎日の生活をより豊かで健康的にする知識と技術を修得します。',
+        natTag: '国公立:共テ＋2次(英・理/数・小論文等)',
+        privTag: '私立:英＋国/化学/生物/数から1〜2教科',
+        natExam: '管理栄養系は共通テスト＋理科（化学/生物）や英語・小論文、生活系は共通テスト＋英語・国語/小論文等が中心です。',
+        privExam: '英語・国語・化学基礎/生物基礎など2〜3教科型が多く、文理どちらからでも受けやすい大学が増えています。',
+        career: '管理栄養士国家試験受験資格・栄養士・家庭科教員・食品/アパレル/住宅関連企業'
+      },
+      {
+        id: 'art_design',
+        match: ['芸術', '美術', 'デザイン', '音楽', '映像', '演劇', 'アニメ', '造形', '工芸'],
+        shortNote: '絵画・デザイン・音楽・映像などの表現技術とクリエイティブ力を磨く',
+        detailDesc: '実技制作や演奏レッスン・作品講評会を中心としながら、美術史やメディア表現理論を学び、独自の感性とプロとして通用する表現力を育てます。',
+        natTag: '国公立:共テ(3〜5教科)＋実技試験(最重要)',
+        privTag: '私立:実技(デッサン/演奏等)＋英・国(2教科)',
+        natExam: '共通テスト（英語・国語・選択1〜3教科）＋ 2次試験の「実技試験（デッサン・着彩・演奏等）」が合否の大きな鍵を握ります。',
+        privExam: '実技試験（鉛筆デッサン・デザイン・楽器演奏等）＋ 英語・国語の2教科（または実技＋総合型選抜/ポートフォリオ）が中心です。',
+        career: 'デザイナー・イラストレーター・映像/アニメクリエイター・音楽家・美術/音楽教員・広告制作'
+      },
+      {
+        id: 'sports',
+        match: ['体育', 'スポーツ', '武道', '健康スポーツ'],
+        shortNote: '競技力向上・スポーツ科学・指導法・スポーツビジネスを幅広く学ぶ',
+        detailDesc: '実技トレーニングだけでなく、運動生理学・バイオメカニクス・スポーツ心理学・スポーツ経営などを科学的に学び、指導者や健康づくり人材を育成します。',
+        natTag: '国公立:共テ＋実技検査・小論文・面接等',
+        privTag: '私立:英・国(または保健体育)＋実技/実績',
+        natExam: '共通テスト（3〜5教科）＋ 2次試験（実技能力検査・小論文・面接など）を実施する大学が多いです。',
+        privExam: '英語・国語などの学科2科目型に加え、競技実績や実技試験を評価する総合型・推薦型選抜が非常に多く実施されています。',
+        career: '保健体育教員・スポーツトレーナー・競技指導者・スポーツメーカー・公務員（警察/消防等）'
+      },
+      {
+        id: 'liberal_gen',
+        match: ['教養', '総合', 'リベラルアーツ', '共創', '学際', '未来', '文理融合', '総合科学'],
+        shortNote: '文系・理系の枠を越えて幅広い教養と課題発見・解決力を身につける',
+        detailDesc: '1つの専門に閉じこもらず、人文・社会・自然科学を横断して学びながら自分だけの専門テーマを組み立てます。少人数対話型ゼミやプロジェクト学習が多いのが魅力です。',
+        natTag: '国公立:共テ5〜6教科＋2次(英・数・国/総合)',
+        privTag: '私立:英・国(または数)＋選択1教科/小論文',
+        natExam: '共通テスト（5〜6教科）＋ 2次試験（英語・数学・国語、または文理融合の総合問題・小論文）が中心です。',
+        privExam: '英語・国語・選択1科目（または英語・数学・小論文等）など、受験生の得意分野を活かせる多様な入試方式が用意されています。',
+        career: 'コンサルティング・IT・総合商社・マスコミ・国際機関・公務員・大学院進学'
+      }
+    ];
+
     const DEMO_UNIVERSITIES = [
-      { programId: 'P000001', univId: 'U000001', univName: '東京大学', univType: '国立', campus: '本郷・駒場', pref: '東京都', city: '文京区', faculty: '教養学部（前期）', dept: '理科三類（医学部等）', field: '医学・生命', degree: '学士', hensachi: '72.5', kyote: '90%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.u-tokyo.ac.jp/', examUrl: 'https://www.u-tokyo.ac.jp/ja/admissions/undergraduate/', status: '募集中', updated: 'サンプル表示' },
-      { programId: 'P000002', univId: 'U000001', univName: '東京大学', univType: '国立', campus: '本郷・駒場', pref: '東京都', city: '文京区', faculty: '教養学部（前期）', dept: '理科一類（工・理等）', field: '工学・理学・情報', degree: '学士', hensachi: '67.5', kyote: '87%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.u-tokyo.ac.jp/', examUrl: 'https://www.u-tokyo.ac.jp/ja/admissions/undergraduate/', status: '募集中', updated: 'サンプル表示' },
-      { programId: 'P000003', univId: 'U000002', univName: '京都大学', univType: '国立', campus: '吉田キャンパス', pref: '京都府', city: '京都市左京区', faculty: '工学部', dept: '情報学科', field: '情報・工学', degree: '学士（工学）', hensachi: '65.0', kyote: '86%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.kyoto-u.ac.jp/', examUrl: 'https://www.kyoto-u.ac.jp/ja/admissions', status: '募集中', updated: 'サンプル表示' },
-      { programId: 'P000004', univId: 'U000003', univName: '大阪大学', univType: '国立', campus: '吹田・豊中', pref: '大阪府', city: '吹田市', faculty: '基礎工学部', dept: '情報科学科', field: '情報・理学', degree: '学士（工学）', hensachi: '62.5', kyote: '83%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.osaka-u.ac.jp/', examUrl: 'https://www.osaka-u.ac.jp/ja/admissions', status: '募集中', updated: 'サンプル表示' },
-      { programId: 'P000005', univId: 'U000004', univName: '九州大学', univType: '国立', campus: '伊都キャンパス', pref: '福岡県', city: '福岡市西区', faculty: '共創学部', dept: '共創学科', field: '国際・総合・社会', degree: '学士（学術）', hensachi: '60.0', kyote: '80%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.kyushu-u.ac.jp/', examUrl: 'https://www.kyushu-u.ac.jp/ja/admission/', status: '募集中', updated: 'サンプル表示' },
-      { programId: 'P000006', univId: 'U000005', univName: '北海道大学', univType: '国立', campus: '札幌キャンパス', pref: '北海道', city: '札幌市北区', faculty: '農学部', dept: '生物機能化学科', field: '農学・生命', degree: '学士（農学）', hensachi: '57.5', kyote: '77%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.hokudai.ac.jp/', examUrl: 'https://www.hokudai.ac.jp/admission/', status: '募集中', updated: 'サンプル表示' },
-      { programId: 'P000007', univId: 'U000006', univName: '東京都立大学', univType: '公立', campus: '南大沢・日野', pref: '東京都', city: '八王子市', faculty: 'システムデザイン学部', dept: '情報科学科', field: '情報・システムデザイン', degree: '学士（工学）', hensachi: '55.0', kyote: '76%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.tmu.ac.jp/', examUrl: 'https://www.tmu.ac.jp/entrance.html', status: '募集中', updated: 'サンプル表示' },
-      { programId: 'P000008', univId: 'U000007', univName: '大阪公立大学', univType: '公立', campus: '中百舌鳥・森之宮', pref: '大阪府', city: '堺市中区', faculty: '工学部', dept: '情報工学科', field: '情報・工学', degree: '学士（工学）', hensachi: '57.5', kyote: '77%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.omu.ac.jp/', examUrl: 'https://www.omu.ac.jp/admissions/', status: '募集中', updated: 'サンプル表示' },
-      { programId: 'P000009', univId: 'U000008', univName: '広島大学', univType: '国立', campus: '東広島キャンパス', pref: '広島県', city: '東広島市', faculty: '教育学部', dept: '初等教育教員養成', field: '教育・心理', degree: '学士（教育学）', hensachi: '52.5', kyote: '70%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.hiroshima-u.ac.jp/', examUrl: 'https://www.hiroshima-u.ac.jp/nyugaku', status: '募集中', updated: 'サンプル表示' },
-      { programId: 'P000010', univId: 'U000009', univName: '名古屋市立大学', univType: '公立', campus: '滝子・桜山', pref: '愛知県', city: '名古屋市瑞穂区', faculty: 'データサイエンス学部', dept: 'データサイエンス学科', field: '情報・データ', degree: '学士', hensachi: '55.0', kyote: '74%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.nagoya-cu.ac.jp/', examUrl: 'https://www.nagoya-cu.ac.jp/admissions/', status: '募集中', updated: 'サンプル表示' },
-      { programId: 'P000011', univId: 'U000010', univName: '愛媛大学', univType: '国立', campus: '城北キャンパス', pref: '愛媛県', city: '松山市', faculty: '法文学部', dept: '人文社会学科', field: '法学・文学・社会', degree: '学士', hensachi: '47.5', kyote: '63%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.ehime-u.ac.jp/', examUrl: 'https://www.ehime-u.ac.jp/entrance/', status: '募集中', updated: 'サンプル表示' },
-      { programId: 'P000012', univId: 'U000011', univName: '早稲田大学', univType: '私立', campus: '早稲田キャンパス', pref: '東京都', city: '新宿区', faculty: '政治経済学部', dept: '経済学科', field: '経済・政治', degree: '学士（経済学）', hensachi: '67.5', kyote: '—', examType: '一般選抜', year: 'サンプル', officialUrl: 'https://www.waseda.jp/', examUrl: 'https://www.waseda.jp/inst/admission/', status: '募集中', updated: 'サンプル表示' },
-      { programId: 'P000013', univId: 'U000012', univName: '同志社大学', univType: '私立', campus: '今出川キャンパス', pref: '京都府', city: '京都市上京区', faculty: '法学部', dept: '法律学科', field: '法学・政治', degree: '学士（法学）', hensachi: '60.0', kyote: '—', examType: '全学部日程', year: 'サンプル', officialUrl: 'https://www.doshisha.ac.jp/', examUrl: 'https://www.doshisha.ac.jp/admissions_undergrad/', status: '募集中', updated: 'サンプル表示' },
-      { programId: 'P000014', univId: 'U000013', univName: '福岡大学', univType: '私立', campus: '七隈キャンパス', pref: '福岡県', city: '福岡市城南区', faculty: '商学部', dept: '商学科', field: '商学・経済・経営', degree: '学士（商学）', hensachi: '47.5', kyote: '—', examType: '系統別日程', year: 'サンプル', officialUrl: 'https://www.fukuoka-u.ac.jp/', examUrl: 'https://nyushi.fukuoka-u.ac.jp/', status: '募集中', updated: 'サンプル表示' }
+      { programId: 'P000001', univId: 'U000001', univName: '東京大学', univType: '国立', campus: '本郷・駒場', pref: '東京都', city: '文京区', faculty: '教養学部（前期）', dept: '理科三類（医学部等）', field: '医学・生命', degree: '学士', hensachi: '72.5', kyote: '90%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.u-tokyo.ac.jp/', examUrl: 'https://www.u-tokyo.ac.jp/ja/admissions/undergraduate/', status: '募集中', updated: 'サンプル表示', shortFeature: '日本の最高峰の医学教育と最先端の生命科学研究', detailFeature: '前期課程（駒場）で幅広いリベラルアーツを学んだ後、専門の医学部へ進学。基礎研究から臨床まで世界水準の医療人材を育成します。', requiredSubjects: '共テ5〜6教科8科目 ＋ 2次(英・数・国・理科2科目＋面接)', careerPath: '医師・医学研究者・国際保健機関など' },
+      { programId: 'P000002', univId: 'U000001', univName: '東京大学', univType: '国立', campus: '本郷・駒場', pref: '東京都', city: '文京区', faculty: '教養学部（前期）', dept: '理科一類（工・理等）', field: '工学・理学・情報', degree: '学士', hensachi: '67.5', kyote: '87%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.u-tokyo.ac.jp/', examUrl: 'https://www.u-tokyo.ac.jp/ja/admissions/undergraduate/', status: '募集中', updated: 'サンプル表示', shortFeature: '', detailFeature: '', requiredSubjects: '', careerPath: '' },
+      { programId: 'P000003', univId: 'U000002', univName: '京都大学', univType: '国立', campus: '吉田キャンパス', pref: '京都府', city: '京都市左京区', faculty: '工学部', dept: '情報学科', field: '情報・工学', degree: '学士（工学）', hensachi: '65.0', kyote: '86%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.kyoto-u.ac.jp/', examUrl: 'https://www.kyoto-u.ac.jp/ja/admissions', status: '募集中', updated: 'サンプル表示', shortFeature: '', detailFeature: '', requiredSubjects: '', careerPath: '' },
+      { programId: 'P000004', univId: 'U000003', univName: '大阪大学', univType: '国立', campus: '吹田・豊中', pref: '大阪府', city: '吹田市', faculty: '基礎工学部', dept: '情報科学科', field: '情報・理学', degree: '学士（工学）', hensachi: '62.5', kyote: '83%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.osaka-u.ac.jp/', examUrl: 'https://www.osaka-u.ac.jp/ja/admissions', status: '募集中', updated: 'サンプル表示', shortFeature: '', detailFeature: '', requiredSubjects: '', careerPath: '' },
+      { programId: 'P000005', univId: 'U000004', univName: '九州大学', univType: '国立', campus: '伊都キャンパス', pref: '福岡県', city: '福岡市西区', faculty: '共創学部', dept: '共創学科', field: '国際・総合・社会', degree: '学士（学術）', hensachi: '60.0', kyote: '80%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.kyushu-u.ac.jp/', examUrl: 'https://www.kyushu-u.ac.jp/ja/admission/', status: '募集中', updated: 'サンプル表示', shortFeature: '', detailFeature: '', requiredSubjects: '', careerPath: '' },
+      { programId: 'P000006', univId: 'U000005', univName: '北海道大学', univType: '国立', campus: '札幌キャンパス', pref: '北海道', city: '札幌市北区', faculty: '農学部', dept: '生物機能化学科', field: '農学・生命', degree: '学士（農学）', hensachi: '57.5', kyote: '77%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.hokudai.ac.jp/', examUrl: 'https://www.hokudai.ac.jp/admission/', status: '募集中', updated: 'サンプル表示', shortFeature: '', detailFeature: '', requiredSubjects: '', careerPath: '' },
+      { programId: 'P000007', univId: 'U000006', univName: '東京都立大学', univType: '公立', campus: '南大沢・日野', pref: '東京都', city: '八王子市', faculty: 'システムデザイン学部', dept: '情報科学科', field: '情報・システムデザイン', degree: '学士（工学）', hensachi: '55.0', kyote: '76%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.tmu.ac.jp/', examUrl: 'https://www.tmu.ac.jp/entrance.html', status: '募集中', updated: 'サンプル表示', shortFeature: '', detailFeature: '', requiredSubjects: '', careerPath: '' },
+      { programId: 'P000008', univId: 'U000007', univName: '大阪公立大学', univType: '公立', campus: '中百舌鳥・森之宮', pref: '大阪府', city: '堺市中区', faculty: '工学部', dept: '情報工学科', field: '情報・工学', degree: '学士（工学）', hensachi: '57.5', kyote: '77%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.omu.ac.jp/', examUrl: 'https://www.omu.ac.jp/admissions/', status: '募集中', updated: 'サンプル表示', shortFeature: '', detailFeature: '', requiredSubjects: '', careerPath: '' },
+      { programId: 'P000009', univId: 'U000008', univName: '広島大学', univType: '国立', campus: '東広島キャンパス', pref: '広島県', city: '東広島市', faculty: '教育学部', dept: '初等教育教員養成', field: '教育・心理', degree: '学士（教育学）', hensachi: '52.5', kyote: '70%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.hiroshima-u.ac.jp/', examUrl: 'https://www.hiroshima-u.ac.jp/nyugaku', status: '募集中', updated: 'サンプル表示', shortFeature: '', detailFeature: '', requiredSubjects: '', careerPath: '' },
+      { programId: 'P000010', univId: 'U000009', univName: '名古屋市立大学', univType: '公立', campus: '滝子・桜山', pref: '愛知県', city: '名古屋市瑞穂区', faculty: 'データサイエンス学部', dept: 'データサイエンス学科', field: '情報・データ', degree: '学士', hensachi: '55.0', kyote: '74%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.nagoya-cu.ac.jp/', examUrl: 'https://www.nagoya-cu.ac.jp/admissions/', status: '募集中', updated: 'サンプル表示', shortFeature: '', detailFeature: '', requiredSubjects: '', careerPath: '' },
+      { programId: 'P000011', univId: 'U000010', univName: '愛媛大学', univType: '国立', campus: '城北キャンパス', pref: '愛媛県', city: '松山市', faculty: '法文学部', dept: '人文社会学科', field: '法学・文学・社会', degree: '学士', hensachi: '47.5', kyote: '63%', examType: '一般選抜（前期）', year: 'サンプル', officialUrl: 'https://www.ehime-u.ac.jp/', examUrl: 'https://www.ehime-u.ac.jp/entrance/', status: '募集中', updated: 'サンプル表示', shortFeature: '', detailFeature: '', requiredSubjects: '', careerPath: '' },
+      { programId: 'P000012', univId: 'U000011', univName: '早稲田大学', univType: '私立', campus: '早稲田キャンパス', pref: '東京都', city: '新宿区', faculty: '政治経済学部', dept: '経済学科', field: '経済・政治', degree: '学士（経済学）', hensachi: '67.5', kyote: '—', examType: '一般選抜', year: 'サンプル', officialUrl: 'https://www.waseda.jp/', examUrl: 'https://www.waseda.jp/inst/admission/', status: '募集中', updated: 'サンプル表示', shortFeature: '', detailFeature: '', requiredSubjects: '', careerPath: '' },
+      { programId: 'P000013', univId: 'U000012', univName: '同志社大学', univType: '私立', campus: '今出川キャンパス', pref: '京都府', city: '京都市上京区', faculty: '法学部', dept: '法律学科', field: '法学・政治', degree: '学士（法学）', hensachi: '60.0', kyote: '—', examType: '全学部日程', year: 'サンプル', officialUrl: 'https://www.doshisha.ac.jp/', examUrl: 'https://www.doshisha.ac.jp/admissions_undergrad/', status: '募集中', updated: 'サンプル表示', shortFeature: '', detailFeature: '', requiredSubjects: '', careerPath: '' },
+      { programId: 'P000014', univId: 'U000013', univName: '福岡大学', univType: '私立', campus: '七隈キャンパス', pref: '福岡県', city: '福岡市城南区', faculty: '商学部', dept: '商学科', field: '商学・経済・経営', degree: '学士（商学）', hensachi: '47.5', kyote: '—', examType: '系統別日程', year: 'サンプル', officialUrl: 'https://www.fukuoka-u.ac.jp/', examUrl: 'https://nyushi.fukuoka-u.ac.jp/', status: '募集中', updated: 'サンプル表示', shortFeature: '', detailFeature: '', requiredSubjects: '', careerPath: '' }
     ];
 
     const INITIAL_VISIBLE_LIMIT = 12;
@@ -678,7 +947,11 @@
             officialUrl: cell(15),
             examUrl: cell(16),
             status: st,
-            updated: cell(18)
+            updated: cell(18),
+            shortFeature: cell(19),     // T列: 一言特徴
+            detailFeature: cell(20),    // U列: 学びの内容・強み
+            requiredSubjects: cell(21), // V列: 受験必要教科
+            careerPath: cell(22)        // W列: 資格・主な進路
           }));
         }
 
@@ -705,6 +978,25 @@
       }
     }
 
+    function resolveStudyGuide(rec) {
+      const facDept = `${rec.faculty || ''} ${rec.dept || ''}`;
+      let found = STUDY_GUIDES.find(g => g.match.some(kw => facDept.includes(kw)));
+      if (!found && rec.field) {
+        found = STUDY_GUIDES.find(g => g.match.some(kw => rec.field.includes(kw)));
+      }
+      if (!found) {
+        found = STUDY_GUIDES[STUDY_GUIDES.length - 1];
+      }
+      const isNatPub = rec.univType === '国立' || rec.univType === '公立';
+      return {
+        shortNote: found.shortNote,
+        detailDesc: found.detailDesc,
+        examTag: isNatPub ? found.natTag : found.privTag,
+        examGuide: isNatPub ? found.natExam : found.privExam,
+        career: found.career
+      };
+    }
+
     function enrichRecord(rec) {
       const prefMeta = PREF_DATA.find(p => p.name === rec.pref || p.name.replace(/[県府]$/, '') === rec.pref);
       const region = prefMeta ? prefMeta.region : 'その他';
@@ -713,9 +1005,29 @@
       const kyoteStr = normalizeDigits(String(rec.kyote || ''));
       const kyoteNum = parseFloat(kyoteStr.replace(/[^0-9.]/g, '')) || 0;
       const rankMeta = getHensachiRankMeta(henRange.mid);
-      const searchHay = `${rec.univName} ${rec.faculty} ${rec.dept} ${rec.field} ${rec.pref} ${rec.city} ${rec.campus}`.toLowerCase();
+      const guide = resolveStudyGuide(rec);
+
+      const displayShort = rec.shortFeature || guide.shortNote;
+      const displayDetail = rec.detailFeature || guide.detailDesc;
+      const displaySubjects = rec.requiredSubjects || guide.examGuide;
+      const displaySubjectTag = rec.requiredSubjects || guide.examTag;
+      const displayCareer = rec.careerPath || guide.career;
+      const isCustomFeature = Boolean(rec.shortFeature || rec.detailFeature);
+      const isCustomSubjects = Boolean(rec.requiredSubjects);
+      const isCustomCareer = Boolean(rec.careerPath);
+
+      const searchHay = `${rec.univName} ${rec.faculty} ${rec.dept} ${rec.field} ${rec.pref} ${rec.city} ${rec.campus} ${displayShort} ${displayDetail} ${displaySubjects} ${displayCareer}`.toLowerCase();
       const fieldHay = `${rec.field} ${rec.faculty} ${rec.dept}`;
-      return { ...rec, region, prefCode, henMin: henRange.min, henMax: henRange.max, henMid: henRange.mid, kyoteNum, rankMeta, searchHay, fieldHay };
+
+      return {
+        ...rec,
+        region, prefCode,
+        henMin: henRange.min, henMax: henRange.max, henMid: henRange.mid,
+        kyoteNum, rankMeta, guide,
+        displayShort, displayDetail, displaySubjects, displaySubjectTag, displayCareer,
+        isCustomFeature, isCustomSubjects, isCustomCareer,
+        searchHay, fieldHay
+      };
     }
 
     function normalizeDigits(str) {
@@ -927,7 +1239,7 @@
         <div class="bg-indigo-50 border border-indigo-200 rounded-2xl p-3.5 sm:p-4 mb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-indigo-950">
           <div>
             <span class="inline-block bg-indigo-600 text-white font-black px-2 py-0.5 rounded mr-1.5">⚡ 軽量表示モード</span>
-            <strong>ブラウザのフリーズを防ぐため、初期表示は先頭 ${displayRecords.length} 件のみ表示しています</strong>（全 ${filteredRecords.length.toLocaleString()} 件中）。上の条件から絞り込み、カードをクリックすると詳細＆公式HPが見られます！
+            <strong>ブラウザのフリーズを防ぐため、初期表示は先頭 ${displayRecords.length} 件のみ表示しています</strong>（全 ${filteredRecords.length.toLocaleString()} 件中）。カードをクリックすると学びの特徴・必要受験教科・資格進路が詳しく見られます！
           </div>
         </div>` : '';
 
@@ -955,8 +1267,6 @@
         const typeClass = getTypeBadgeClass(r.univType);
         const regStyle = REGION_STYLES[r.region] || { dot: '#94a3b8', bg: '#f8fafc', border: '#cbd5e1', text: '#475569' };
         const rk = r.rankMeta;
-        const hasOfficial = isSafeHttpUrl(r.officialUrl);
-        const hasExam = isSafeHttpUrl(r.examUrl);
 
         return `
           <article onclick="openDetailModal('${escapeAttr(r.programId)}')" class="group bg-white border border-slate-200 hover:border-indigo-400 rounded-2xl p-4 sm:p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between gap-3 cursor-pointer">
@@ -966,36 +1276,42 @@
                   <span class="px-2 py-0.5 rounded-md border text-[11px] font-black ${typeClass}">${escapeHtml(r.univType)}</span>
                   <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[11px] font-bold" style="background-color:${regStyle.bg}; border-color:${regStyle.border}; color:${regStyle.text};">
                     <span class="w-1.5 h-1.5 rounded-full inline-block" style="background-color:${regStyle.dot};"></span>
-                    ${escapeHtml(r.pref)} ${escapeHtml(r.city)}
+                    ${escapeHtml(r.pref)}
                   </span>
+                  ${rk ? `<span class="px-2 py-0.5 rounded text-[10px] font-black border" style="background-color:${rk.bg}; border-color:${rk.border}; color:${rk.text};">${rk.sub}</span>` : ''}
                 </div>
                 ${matchBadge || `<span class="text-[11px] font-bold text-slate-400 group-hover:text-indigo-600 transition">詳細を見る <i class="fa-solid fa-chevron-right text-[9px]"></i></span>`}
               </div>
+
               <h3 class="font-black text-lg text-slate-900 group-hover:text-indigo-700 leading-snug transition">${escapeHtml(r.univName)}</h3>
-              <p class="font-bold text-sm text-indigo-700 mb-1">${escapeHtml(r.faculty)} ${escapeHtml(r.dept)}</p>
-              <div class="flex flex-wrap items-center gap-1.5 text-[11px] text-slate-500 mb-3">
-                ${r.campus ? `<span class="bg-slate-100 px-2 py-0.5 rounded">${escapeHtml(r.campus)}</span>` : ''}
-                ${r.field ? `<span class="bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded font-medium">${escapeHtml(r.field)}</span>` : ''}
-                ${rk ? `<span class="px-2 py-0.5 rounded font-bold border" style="background-color:${rk.bg}; border-color:${rk.border}; color:${rk.text};">${rk.sub}</span>` : ''}
+              <p class="font-bold text-sm text-indigo-700 mb-2">${escapeHtml(r.faculty)} ${escapeHtml(r.dept)}</p>
+
+              <!-- 一言特徴メモ（パッと見で学べることがわかる） -->
+              <div class="bg-indigo-50/70 border border-indigo-100 rounded-xl px-3 py-2 mb-2">
+                <p class="text-xs text-slate-800 font-medium leading-snug line-clamp-2">
+                  <i class="fa-solid ${r.isCustomFeature ? 'fa-star text-amber-500' : 'fa-lightbulb text-indigo-600'} mr-1"></i>${escapeHtml(r.displayShort)}
+                </p>
               </div>
-              <div class="grid grid-cols-3 gap-2 bg-slate-50 border border-slate-100 rounded-xl p-2.5 text-center mb-3">
+
+              <!-- 受験必要教科タグ -->
+              <div class="flex flex-wrap items-center gap-1.5 mb-3">
+                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold border ${r.isCustomSubjects ? 'bg-emerald-50 text-emerald-800 border-emerald-200' : 'bg-slate-100 text-slate-700 border-slate-200'}">
+                  <i class="fa-solid fa-pen-to-square ${r.isCustomSubjects ? 'text-emerald-600' : 'text-slate-500'}"></i>
+                  <span class="truncate max-w-[230px]">${escapeHtml(r.displaySubjectTag)}</span>
+                </span>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2 bg-slate-50 border border-slate-100 rounded-xl p-2 text-center">
                 <div><div class="text-[10px] text-slate-500 font-bold">偏差値目安</div><div class="text-sm font-black text-slate-900">${escapeHtml(r.hensachi || '—')}</div></div>
                 <div class="border-x border-slate-200"><div class="text-[10px] text-slate-500 font-bold">共テ得点率</div><div class="text-sm font-black text-slate-900">${escapeHtml(r.kyote || '—')}</div></div>
                 <div><div class="text-[10px] text-slate-500 font-bold">入試方式</div><div class="text-[11px] font-bold text-slate-700 truncate px-1">${escapeHtml(r.examType || '一般')}</div></div>
               </div>
             </div>
-            <div class="space-y-2 pt-2 border-t border-slate-100">
+
+            <div class="pt-2 border-t border-slate-100">
               <div class="grid grid-cols-2 gap-2">
                 <button onclick="event.stopPropagation(); toggleCompare('${escapeAttr(r.programId)}')" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${isCompared ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white hover:bg-slate-50 text-slate-700 border-slate-300'}"><i class="fa-solid ${isCompared ? 'fa-check' : 'fa-plus'} mr-1"></i>${isCompared ? '比較中' : '比較に追加'}</button>
                 <button onclick="event.stopPropagation(); toggleWishlist('${escapeAttr(r.programId)}')" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${isWished ? 'bg-amber-500 text-white border-amber-500' : 'bg-amber-50 hover:bg-amber-100 text-amber-800 border-amber-300'}"><i class="fa-solid fa-star mr-1"></i>${isWished ? '志望校済' : '志望校登録'}</button>
-              </div>
-              <div class="flex items-center justify-between gap-2 text-[11px] font-bold pt-0.5">
-                ${hasOfficial
-                  ? `<a href="${escapeAttr(r.officialUrl)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation(); trackOfficialClick('${escapeAttr(r.programId)}', 'official')" class="inline-flex items-center gap-1 text-slate-700 hover:text-indigo-700 bg-slate-100 hover:bg-indigo-50 px-2 py-1 rounded-md transition"><i class="fa-solid fa-arrow-up-right-from-square"></i>大学公式HP</a>`
-                  : `<span class="text-indigo-600 group-hover:underline inline-flex items-center gap-1"><i class="fa-solid fa-circle-info"></i>詳細・公式情報を見る</span>`}
-                ${hasExam
-                  ? `<a href="${escapeAttr(r.examUrl)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation(); trackOfficialClick('${escapeAttr(r.programId)}', 'exam')" class="inline-flex items-center gap-1 text-indigo-700 hover:text-indigo-900 bg-indigo-50 hover:bg-indigo-100 px-2 py-1 rounded-md transition"><i class="fa-solid fa-file-lines"></i>入試情報</a>`
-                  : (hasOfficial ? `<span class="text-indigo-600 group-hover:underline">詳細を見る <i class="fa-solid fa-chevron-right text-[9px]"></i></span>` : '<span></span>')}
               </div>
             </div>
           </article>`;
@@ -1016,14 +1332,15 @@
           <tr onclick="openDetailModal('${escapeAttr(r.programId)}')" class="border-b border-slate-100 hover:bg-indigo-50/40 transition cursor-pointer">
             <td class="py-3 px-3 font-black text-slate-400 text-center">${i + 1}</td>
             <td class="py-3 px-3"><span class="px-2 py-0.5 rounded border text-[10px] font-black ${typeClass}">${escapeHtml(r.univType)}</span></td>
-            <td class="py-3 px-3">
+            <td class="py-3 px-3 whitespace-normal min-w-[230px]">
               <div class="font-black text-slate-900 hover:text-indigo-700">${escapeHtml(r.univName)}</div>
               <div class="text-xs font-bold text-indigo-700">${escapeHtml(r.faculty)} ${escapeHtml(r.dept)}</div>
+              <div class="text-[11px] text-slate-500 mt-0.5 line-clamp-2">${escapeHtml(r.displayShort)}</div>
               ${matchBadge ? `<div class="mt-1">${matchBadge}</div>` : ''}
             </td>
             <td class="py-3 px-3 text-xs text-slate-600">
               <div class="font-bold flex items-center gap-1"><span class="w-2 h-2 rounded-full inline-block" style="background-color:${regStyle.dot};"></span>${escapeHtml(r.pref)}</div>
-              <div class="text-[11px] text-slate-400">${escapeHtml(r.city)}</div>
+              <div class="text-[11px] text-slate-500 mt-0.5 max-w-[190px] truncate" title="${escapeAttr(r.displaySubjectTag)}">${escapeHtml(r.displaySubjectTag)}</div>
             </td>
             <td class="py-3 px-3 text-center">
               <div class="font-black text-slate-900">${escapeHtml(r.hensachi || '—')}</div>
@@ -1032,7 +1349,7 @@
             <td class="py-3 px-3 text-center font-bold text-slate-700">${escapeHtml(r.kyote || '—')}</td>
             <td class="py-3 px-3">
               <div class="flex items-center justify-center gap-1.5">
-                <button onclick="event.stopPropagation(); openDetailModal('${escapeAttr(r.programId)}')" title="詳細・公式HP" class="px-2 py-1 rounded text-[11px] font-bold border bg-slate-100 hover:bg-indigo-50 text-slate-700 border-slate-300 cursor-pointer">詳細</button>
+                <button onclick="event.stopPropagation(); openDetailModal('${escapeAttr(r.programId)}')" title="詳細を見る" class="px-2 py-1 rounded text-[11px] font-bold border bg-slate-100 hover:bg-indigo-50 text-slate-700 border-slate-300 cursor-pointer">詳細</button>
                 <button onclick="event.stopPropagation(); toggleCompare('${escapeAttr(r.programId)}')" title="比較に追加" class="px-2 py-1 rounded text-[11px] font-bold border cursor-pointer ${isCompared ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-slate-700 border-slate-300'}">比較</button>
                 <button onclick="event.stopPropagation(); toggleWishlist('${escapeAttr(r.programId)}')" title="志望校登録" class="px-2 py-1 rounded text-[11px] font-bold border cursor-pointer ${isWished ? 'bg-amber-500 text-white border-amber-500' : 'bg-amber-50 text-amber-800 border-amber-300'}">★</button>
               </div>
@@ -1044,7 +1361,7 @@
         <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-x-auto">
           <table class="w-full text-left text-xs sm:text-sm whitespace-nowrap">
             <thead class="bg-slate-900 text-white text-xs">
-              <tr><th class="py-3 px-3 text-center">順位</th><th class="py-3 px-3">区分</th><th class="py-3 px-3">大学・学部・学科</th><th class="py-3 px-3">所在地</th><th class="py-3 px-3 text-center">偏差値</th><th class="py-3 px-3 text-center">共テ率</th><th class="py-3 px-3 text-center">操作</th></tr>
+              <tr><th class="py-3 px-3 text-center">順位</th><th class="py-3 px-3">区分</th><th class="py-3 px-3">大学・学部・特徴</th><th class="py-3 px-3">所在・受験教科目安</th><th class="py-3 px-3 text-center">偏差値</th><th class="py-3 px-3 text-center">共テ率</th><th class="py-3 px-3 text-center">操作</th></tr>
             </thead>
             <tbody>${rowsHtml}</tbody>
           </table>
@@ -1077,7 +1394,7 @@
       const hasOfficial = isSafeHttpUrl(r.officialUrl);
       const hasExam = isSafeHttpUrl(r.examUrl);
       const searchOfficialUrl = buildGoogleSearchUrl(`${r.univName} 公式ホームページ`);
-      const searchFacultyUrl = buildGoogleSearchUrl(`${r.univName} ${r.faculty} 入試`);
+      const searchExamUrl = buildGoogleSearchUrl(`${r.univName} ${r.faculty} 入試科目 要項`);
 
       document.getElementById('detail-modal-header').innerHTML = `
         <div class="min-w-0">
@@ -1085,7 +1402,7 @@
             <span class="px-2 py-0.5 rounded-md border text-[11px] font-black ${typeClass}">${escapeHtml(r.univType)}</span>
             <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[11px] font-bold" style="background-color:${regStyle.bg}; border-color:${regStyle.border}; color:${regStyle.text};">
               <span class="w-1.5 h-1.5 rounded-full inline-block" style="background-color:${regStyle.dot};"></span>
-              ${escapeHtml(r.region)} / ${escapeHtml(r.pref)} ${escapeHtml(r.city)}
+              ${escapeHtml(r.region)} / ${escapeHtml(r.pref)}
             </span>
             ${matchBadge}
           </div>
@@ -1095,55 +1412,89 @@
         <button onclick="closeModal('detail-modal')" class="w-8 h-8 rounded-lg hover:bg-slate-200 text-slate-500 flex items-center justify-center shrink-0 cursor-pointer"><i class="fa-solid fa-xmark text-lg"></i></button>`;
 
       document.getElementById('detail-modal-body').innerHTML = `
-        <div class="grid grid-cols-3 gap-2.5 bg-slate-50 border border-slate-200 rounded-xl p-3 text-center">
+        <!-- 1. 偏差値・入試サマリー -->
+        <div class="grid grid-cols-3 gap-2.5 bg-slate-50 border border-slate-200 rounded-xl p-2.5 text-center">
           <div>
-            <div class="text-[11px] text-slate-500 font-bold mb-0.5">偏差値目安</div>
-            <div class="text-lg sm:text-xl font-black text-slate-900">${escapeHtml(r.hensachi || '—')}</div>
-            ${rk ? `<span class="inline-block text-[10px] font-bold px-2 py-0.2 rounded border mt-0.5" style="background-color:${rk.bg}; border-color:${rk.border}; color:${rk.text};">${rk.label} (${rk.sub})</span>` : ''}
+            <div class="text-[10px] text-slate-500 font-bold">偏差値目安</div>
+            <div class="text-base sm:text-lg font-black text-slate-900">${escapeHtml(r.hensachi || '—')}</div>
+            ${rk ? `<span class="inline-block text-[10px] font-bold px-1.5 py-0.2 rounded border" style="background-color:${rk.bg}; border-color:${rk.border}; color:${rk.text};">${rk.label} (${rk.sub})</span>` : ''}
           </div>
           <div class="border-x border-slate-200">
-            <div class="text-[11px] text-slate-500 font-bold mb-0.5">共通テスト得点率</div>
-            <div class="text-lg sm:text-xl font-black text-slate-900">${escapeHtml(r.kyote || '—')}</div>
+            <div class="text-[10px] text-slate-500 font-bold">共テ得点率</div>
+            <div class="text-base sm:text-lg font-black text-slate-900">${escapeHtml(r.kyote || '—')}</div>
           </div>
           <div>
-            <div class="text-[11px] text-slate-500 font-bold mb-0.5">主な入試方式</div>
+            <div class="text-[10px] text-slate-500 font-bold">入試方式</div>
             <div class="text-xs sm:text-sm font-black text-slate-800 mt-1">${escapeHtml(r.examType || '一般選抜')}</div>
           </div>
         </div>
 
-        <div class="bg-indigo-50/70 border border-indigo-200 rounded-xl p-4 space-y-2.5">
-          <div class="text-xs font-black text-indigo-950 flex items-center gap-1.5">
-            <i class="fa-solid fa-globe text-indigo-600"></i>
-            <span>大学公式ホームページ・入試情報へアクセス</span>
+        <!-- 2. 主役①：この学部で学べること・特徴・有名な点 -->
+        <div class="bg-indigo-50/70 border border-indigo-200 rounded-xl p-4 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-xs sm:text-sm font-black text-indigo-950 flex items-center gap-1.5">
+              <i class="fa-solid fa-graduation-cap text-indigo-600"></i>
+              <span>この学部で学べること・特徴</span>
+            </h3>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${r.isCustomFeature ? 'bg-amber-100 text-amber-800 border border-amber-300' : 'bg-white text-indigo-700 border border-indigo-200'}">
+              ${r.isCustomFeature ? '★ 大学個別メモ' : '学部系統ガイド'}
+            </span>
           </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-            ${hasOfficial
-              ? `<a href="${escapeAttr(r.officialUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackOfficialClick('${escapeAttr(r.programId)}', 'official')" class="flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs sm:text-sm px-4 py-3 rounded-xl shadow-sm transition"><i class="fa-solid fa-building-columns"></i><span>大学公式ホームページを開く</span><i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i></a>`
-              : `<a href="${escapeAttr(searchOfficialUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackOfficialClick('${escapeAttr(r.programId)}', 'search_official')" class="flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs sm:text-sm px-4 py-3 rounded-xl shadow-sm transition"><i class="fa-solid fa-magnifying-glass"></i><span>公式サイトをWeb検索する</span><i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i></a>`}
-            ${hasExam
-              ? `<a href="${escapeAttr(r.examUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackOfficialClick('${escapeAttr(r.programId)}', 'exam')" class="flex items-center justify-center gap-2 bg-white hover:bg-indigo-50 text-indigo-700 border border-indigo-300 font-bold text-xs sm:text-sm px-4 py-3 rounded-xl shadow-sm transition"><i class="fa-solid fa-file-lines"></i><span>入試情報・募集要項を見る</span><i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i></a>`
-              : `<a href="${escapeAttr(searchFacultyUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackOfficialClick('${escapeAttr(r.programId)}', 'search_exam')" class="flex items-center justify-center gap-2 bg-white hover:bg-indigo-50 text-indigo-700 border border-indigo-300 font-bold text-xs sm:text-sm px-4 py-3 rounded-xl shadow-sm transition"><i class="fa-solid fa-magnifying-glass"></i><span>学部・入試情報を検索する</span><i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i></a>`}
-          </div>
-          ${(!hasOfficial || !hasExam) ? `<p class="text-[11px] text-indigo-800/80">※直接URLが未登録の項目は、公式情報をすぐ調べられる検索リンクを表示しています。</p>` : ''}
+          ${r.shortFeature ? `<p class="text-xs sm:text-sm font-black text-indigo-900 bg-white/80 border border-indigo-100 rounded-lg px-3 py-1.5">${escapeHtml(r.shortFeature)}</p>` : ''}
+          <p class="text-xs sm:text-[13px] text-slate-800 leading-relaxed">${escapeHtml(r.displayDetail)}</p>
         </div>
 
-        <div class="border border-slate-200 rounded-xl overflow-hidden text-xs">
-          <table class="w-full border-collapse">
-            <tbody>
-              <tr class="border-b border-slate-200"><th class="bg-slate-50 text-left font-bold text-slate-600 px-3.5 py-2.5 w-32">キャンパス</th><td class="px-3.5 py-2.5 text-slate-900 font-medium">${escapeHtml(r.campus || '—')}</td></tr>
-              <tr class="border-b border-slate-200"><th class="bg-slate-50 text-left font-bold text-slate-600 px-3.5 py-2.5">所在地</th><td class="px-3.5 py-2.5 text-slate-900">${escapeHtml(r.pref)} ${escapeHtml(r.city)}</td></tr>
-              <tr class="border-b border-slate-200"><th class="bg-slate-50 text-left font-bold text-slate-600 px-3.5 py-2.5">学問分野</th><td class="px-3.5 py-2.5 text-slate-900">${escapeHtml(r.field || '—')}</td></tr>
-              <tr class="border-b border-slate-200"><th class="bg-slate-50 text-left font-bold text-slate-600 px-3.5 py-2.5">取得学位</th><td class="px-3.5 py-2.5 text-slate-900">${escapeHtml(r.degree || '—')}</td></tr>
-              <tr><th class="bg-slate-50 text-left font-bold text-slate-600 px-3.5 py-2.5">年度 / 更新</th><td class="px-3.5 py-2.5 text-slate-600">${escapeHtml(r.year || '—')} ${r.updated ? `（${escapeHtml(r.updated)}）` : ''}</td></tr>
-            </tbody>
-          </table>
+        <!-- 3. 主役②：受験に必要な教科・科目 -->
+        <div class="bg-emerald-50/70 border border-emerald-200 rounded-xl p-4 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-xs sm:text-sm font-black text-emerald-950 flex items-center gap-1.5">
+              <i class="fa-solid fa-pen-to-square text-emerald-600"></i>
+              <span>受験に必要な教科・科目</span>
+            </h3>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${r.isCustomSubjects ? 'bg-emerald-600 text-white' : 'bg-white text-emerald-800 border border-emerald-200'}">
+              ${r.isCustomSubjects ? '登録済み科目' : `${escapeHtml(r.univType)}・系統標準モデル`}
+            </span>
+          </div>
+          <p class="text-xs sm:text-[13px] font-bold text-slate-900 leading-relaxed">${escapeHtml(r.displaySubjects)}</p>
+          <p class="text-[10px] text-emerald-800/85 leading-snug">
+            ※入試方式（前期・後期・推薦・総合型・共テ利用・英語外部検定など）や年度によって必要科目が変わるため、出願前には必ず公式の募集要項をご確認ください。
+          </p>
         </div>
 
-        <div class="flex flex-wrap items-center justify-between gap-2 bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-xs">
-          <span class="text-slate-600 font-bold"><i class="fa-solid fa-layer-group mr-1 text-indigo-600"></i>この大学の別の学部・学科も見てみる？</span>
-          <button onclick="filterByUniversity('${escapeAttr(r.programId)}')" class="bg-white hover:bg-indigo-50 text-indigo-700 border border-indigo-300 font-bold px-3 py-1.5 rounded-lg transition cursor-pointer">
-            同じ大学の他学部をさがす →
-          </button>
+        <!-- 4. 主役③：目指せる資格・卒業後の主な進路 -->
+        <div class="bg-amber-50/60 border border-amber-200 rounded-xl p-3.5 space-y-1.5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-xs font-black text-amber-950 flex items-center gap-1.5">
+              <i class="fa-solid fa-award text-amber-600"></i>
+              <span>目指せる資格・卒業後の主な進路</span>
+            </h3>
+            ${r.isCustomCareer ? `<span class="text-[10px] font-bold bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full">個別データ</span>` : ''}
+          </div>
+          <p class="text-xs text-slate-800 leading-relaxed font-medium">${escapeHtml(r.displayCareer)}</p>
+        </div>
+
+        <!-- 5. 下部コンパクトエリア：基本情報＆小さい公式HP・入試情報ボタン -->
+        <div class="border border-slate-200 rounded-xl p-3 bg-slate-50/70 space-y-2.5 text-[11px] text-slate-600">
+          <div class="flex flex-wrap gap-x-4 gap-y-1">
+            <span><strong class="text-slate-700">所在：</strong>${escapeHtml(r.pref)} ${escapeHtml(r.city)}</span>
+            ${r.campus ? `<span><strong class="text-slate-700">キャンパス：</strong>${escapeHtml(r.campus)}</span>` : ''}
+            ${r.field ? `<span><strong class="text-slate-700">分野：</strong>${escapeHtml(r.field)}</span>` : ''}
+            ${r.degree ? `<span><strong class="text-slate-700">学位：</strong>${escapeHtml(r.degree)}</span>` : ''}
+            ${r.year ? `<span><strong class="text-slate-700">年度：</strong>${escapeHtml(r.year)}</span>` : ''}
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-200/80">
+            <div class="flex flex-wrap items-center gap-1.5">
+              ${hasOfficial
+                ? `<a href="${escapeAttr(r.officialUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackOfficialClick('${escapeAttr(r.programId)}', 'official')" class="inline-flex items-center gap-1 bg-white hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 border border-slate-300 font-bold px-2.5 py-1 rounded-lg transition"><i class="fa-solid fa-building-columns text-[10px]"></i><span>公式HP</span><i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i></a>`
+                : `<a href="${escapeAttr(searchOfficialUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackOfficialClick('${escapeAttr(r.programId)}', 'search_official')" class="inline-flex items-center gap-1 bg-white hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 border border-slate-300 font-bold px-2.5 py-1 rounded-lg transition"><i class="fa-solid fa-magnifying-glass text-[10px]"></i><span>公式HP検索</span></a>`}
+              ${hasExam
+                ? `<a href="${escapeAttr(r.examUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackOfficialClick('${escapeAttr(r.programId)}', 'exam')" class="inline-flex items-center gap-1 bg-white hover:bg-indigo-50 text-indigo-700 border border-indigo-200 font-bold px-2.5 py-1 rounded-lg transition"><i class="fa-solid fa-file-lines text-[10px]"></i><span>入試情報</span><i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i></a>`
+                : `<a href="${escapeAttr(searchExamUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackOfficialClick('${escapeAttr(r.programId)}', 'search_exam')" class="inline-flex items-center gap-1 bg-white hover:bg-indigo-50 text-indigo-700 border border-indigo-200 font-bold px-2.5 py-1 rounded-lg transition"><i class="fa-solid fa-magnifying-glass text-[10px]"></i><span>学部・入試検索</span></a>`}
+            </div>
+            <button onclick="filterByUniversity('${escapeAttr(r.programId)}')" class="text-indigo-700 hover:underline font-bold cursor-pointer">
+              同じ大学の他学部を見る →
+            </button>
+          </div>
         </div>`;
 
       document.getElementById('detail-modal-footer').innerHTML = `
@@ -1196,18 +1547,19 @@
       if (items.length === 0) return;
       const rows = [
         { label: '設置区分', fn: r => `<span class="px-2 py-0.5 rounded border text-xs font-bold ${getTypeBadgeClass(r.univType)}">${escapeHtml(r.univType)}</span>` },
-        { label: '所在地', fn: r => `${escapeHtml(r.pref)} ${escapeHtml(r.city)}<br><span class="text-slate-500 text-[11px]">${escapeHtml(r.campus)}</span>` },
         { label: '学部・学科', fn: r => `<strong class="text-indigo-700">${escapeHtml(r.faculty)}</strong><br>${escapeHtml(r.dept)}` },
-        { label: '学問分野', fn: r => escapeHtml(r.field || '—') },
+        { label: '学びの特徴', fn: r => `<span class="text-xs">${escapeHtml(r.displayShort)}</span>` },
+        { label: '受験教科目安', fn: r => `<span class="text-xs font-bold text-emerald-800">${escapeHtml(r.displaySubjects)}</span>` },
+        { label: '資格・進路', fn: r => `<span class="text-xs">${escapeHtml(r.displayCareer)}</span>` },
         { label: '偏差値目安', fn: r => `<span class="text-base font-black">${escapeHtml(r.hensachi || '—')}</span>` },
         { label: '共テ得点率', fn: r => `<span class="font-bold">${escapeHtml(r.kyote || '—')}</span>` },
-        { label: '入試方式', fn: r => escapeHtml(r.examType || '—') },
+        { label: '所在地', fn: r => `${escapeHtml(r.pref)} ${escapeHtml(r.city)}<br><span class="text-slate-500 text-[11px]">${escapeHtml(r.campus)}</span>` },
         { label: '公式リンク', fn: r => isSafeHttpUrl(r.officialUrl) ? `<a href="${escapeAttr(r.officialUrl)}" target="_blank" rel="noopener noreferrer" class="text-indigo-600 underline text-xs font-bold">公式サイトへ</a>` : `<a href="${escapeAttr(buildGoogleSearchUrl(r.univName + ' 公式'))}" target="_blank" rel="noopener noreferrer" class="text-slate-600 underline text-xs font-bold">公式を検索</a>` }
       ];
       document.getElementById('compare-modal-body').innerHTML = `
         <div class="overflow-x-auto">
           <table class="w-full border-collapse text-xs sm:text-sm">
-            <thead><tr class="bg-slate-900 text-white"><th class="p-3 text-left w-28 border border-slate-700">比較項目</th>${items.map(r => `<th class="p-3 text-left border border-slate-700 min-w-[160px]">${escapeHtml(r.univName)}</th>`).join('')}</tr></thead>
+            <thead><tr class="bg-slate-900 text-white"><th class="p-3 text-left w-28 border border-slate-700">比較項目</th>${items.map(r => `<th class="p-3 text-left border border-slate-700 min-w-[175px]">${escapeHtml(r.univName)}</th>`).join('')}</tr></thead>
             <tbody>${rows.map(row => `<tr class="border-b border-slate-200"><td class="p-3 font-bold bg-slate-50 text-slate-700 border border-slate-200">${row.label}</td>${items.map(r => `<td class="p-3 border border-slate-200 align-top">${row.fn(r)}</td>`).join('')}</tr>`).join('')}</tbody>
           </table>
         </div>`;
@@ -1238,7 +1590,7 @@
       else {
         const rec = allRecords.find(r => r.programId === programId); if (!rec) return;
         const defaultRank = wishlist.length === 0 ? '第1志望' : wishlist.length === 1 ? '第2志望' : wishlist.length === 2 ? '第3志望' : '併願・安全校';
-        wishlist.push({ programId: rec.programId, univName: rec.univName, univType: rec.univType, pref: rec.pref, city: rec.city, faculty: rec.faculty, dept: rec.dept, hensachi: rec.hensachi, kyote: rec.kyote, examType: rec.examType, rank: defaultRank, memo: '' });
+        wishlist.push({ programId: rec.programId, univName: rec.univName, univType: rec.univType, pref: rec.pref, city: rec.city, faculty: rec.faculty, dept: rec.dept, hensachi: rec.hensachi, kyote: rec.kyote, examType: rec.examType, subjectNote: rec.displaySubjectTag, rank: defaultRank, memo: '' });
       }
       saveWishlist(); renderResults(); syncOpenDetailModal();
     }
@@ -1264,7 +1616,7 @@
               <button onclick="removeWishlistItem(${idx})" class="px-2 py-1 text-xs text-rose-600 hover:bg-rose-50 border border-rose-200 rounded cursor-pointer"><i class="fa-solid fa-trash"></i></button>
             </div>
           </div>
-          <div class="flex flex-wrap items-center gap-3 text-[11px] text-slate-500"><span>${escapeHtml(w.univType)} / ${escapeHtml(w.pref)}</span><span>偏差値目安：<strong>${escapeHtml(w.hensachi || '—')}</strong></span><span>共テ率：<strong>${escapeHtml(w.kyote || '—')}</strong></span></div>
+          <div class="flex flex-wrap items-center gap-3 text-[11px] text-slate-500"><span>${escapeHtml(w.univType)} / ${escapeHtml(w.pref)}</span><span>偏差値目安：<strong>${escapeHtml(w.hensachi || '—')}</strong></span><span>共テ率：<strong>${escapeHtml(w.kyote || '—')}</strong></span>${w.subjectNote ? `<span>教科：<strong>${escapeHtml(w.subjectNote)}</strong></span>` : ''}</div>
           <input type="text" value="${escapeAttr(w.memo || '')}" oninput="updateWishlistItem(${idx}, 'memo', this.value)" placeholder="志望理由や対策メモ（例：英語長文強化・8月オープンキャンパス）" class="w-full border border-slate-300 rounded-lg px-3 py-1.5 text-xs">
         </div>`).join('');
     }
@@ -1359,14 +1711,14 @@
       const rows = wishlist.map(w => `
         <tr class="print-avoid-break border-b border-slate-300">
           <td class="p-2 text-center font-black text-xs border-x border-slate-300 bg-slate-50">${escapeHtml(w.rank)}</td>
-          <td class="p-2 border-r border-slate-300"><div class="font-black text-sm text-slate-900">${escapeHtml(w.univName)}</div><div class="text-xs font-bold text-indigo-800">${escapeHtml(w.faculty)} ${escapeHtml(w.dept)}</div><div class="text-[10px] text-slate-500">${escapeHtml(w.univType)} / ${escapeHtml(w.pref)} ${escapeHtml(w.city)}</div></td>
+          <td class="p-2 border-r border-slate-300"><div class="font-black text-sm text-slate-900">${escapeHtml(w.univName)}</div><div class="text-xs font-bold text-indigo-800">${escapeHtml(w.faculty)} ${escapeHtml(w.dept)}</div><div class="text-[10px] text-slate-500">${escapeHtml(w.univType)} / ${escapeHtml(w.pref)} ${escapeHtml(w.city)}</div>${w.subjectNote ? `<div class="text-[10px] text-emerald-800 font-bold mt-0.5">${escapeHtml(w.subjectNote)}</div>` : ''}</td>
           <td class="p-2 text-center text-xs border-r border-slate-300"><div class="font-black">${escapeHtml(w.hensachi || '—')}</div><div class="text-[10px] text-slate-500">共テ ${escapeHtml(w.kyote || '—')}</div></td>
           <td class="p-2 text-xs text-slate-700 border-r border-slate-300">${escapeHtml(w.memo || '（手書きメモ欄）')}</td>
         </tr>`).join('');
       return `
         <div>
           ${buildPrintHeader(title, 'キミの未来につながる大学を探そう。｜自分専用の志望校整理＆目標達成シート')}${mottoHtml}
-          <table class="w-full border-collapse border-t-2 border-b-2 border-slate-900 mb-5"><thead><tr class="bg-slate-900 text-white text-xs"><th class="p-2 w-24 text-center">志望順位</th><th class="p-2 text-left">大学名・学部・学科・所在地</th><th class="p-2 w-24 text-center">偏差値/共テ</th><th class="p-2 text-left">対策ポイント・自分メモ</th></tr></thead><tbody>${rows}</tbody></table>
+          <table class="w-full border-collapse border-t-2 border-b-2 border-slate-900 mb-5"><thead><tr class="bg-slate-900 text-white text-xs"><th class="p-2 w-24 text-center">志望順位</th><th class="p-2 text-left">大学名・学部・学科・教科目安</th><th class="p-2 w-24 text-center">偏差値/共テ</th><th class="p-2 text-left">対策ポイント・自分メモ</th></tr></thead><tbody>${rows}</tbody></table>
           <div class="print-avoid-break border border-slate-300 rounded-xl p-3 bg-slate-50"><div class="text-xs font-black text-slate-800 mb-2"><i class="fa-regular fa-square-check mr-1"></i>今月の受験アクションメモ（手書き欄）</div><div class="space-y-3 text-xs text-slate-400"><div class="border-b border-dashed border-slate-300 pb-2">□ 1.</div><div class="border-b border-dashed border-slate-300 pb-2">□ 2.</div><div class="border-b border-dashed border-slate-300 pb-2">□ 3.</div></div></div>
           ${buildPrintFooter()}
         </div>`;
@@ -1375,12 +1727,13 @@
     function buildComparePrintHtml(items) {
       const cols = [
         { label: '設置区分', fn: r => escapeHtml(r.univType) },
-        { label: '所在地', fn: r => `${escapeHtml(r.pref)} ${escapeHtml(r.city)}<br>${escapeHtml(r.campus)}` },
         { label: '学部・学科', fn: r => `<strong>${escapeHtml(r.faculty)}</strong><br>${escapeHtml(r.dept)}` },
-        { label: '学問分野', fn: r => escapeHtml(r.field || '—') },
+        { label: '学びの特徴', fn: r => escapeHtml(r.displayShort) },
+        { label: '受験教科目安', fn: r => `<strong>${escapeHtml(r.displaySubjects)}</strong>` },
+        { label: '資格・進路', fn: r => escapeHtml(r.displayCareer) },
         { label: '偏差値目安', fn: r => `<strong class="text-sm">${escapeHtml(r.hensachi || '—')}</strong>` },
         { label: '共テ得点率', fn: r => escapeHtml(r.kyote || '—') },
-        { label: '入試方式', fn: r => escapeHtml(r.examType || '—') }
+        { label: '所在地', fn: r => `${escapeHtml(r.pref)} ${escapeHtml(r.city)}<br>${escapeHtml(r.campus)}` }
       ];
       return `
         <div>
@@ -1399,7 +1752,7 @@
           <td class="p-1.5 text-center font-bold border-x border-slate-300">${i + 1}</td>
           <td class="p-1.5 text-center font-bold border-r border-slate-300">${escapeHtml(r.univType)}</td>
           <td class="p-1.5 font-black border-r border-slate-300">${escapeHtml(r.univName)}</td>
-          <td class="p-1.5 border-r border-slate-300">${escapeHtml(r.faculty)} ${escapeHtml(r.dept)}</td>
+          <td class="p-1.5 border-r border-slate-300">${escapeHtml(r.faculty)} ${escapeHtml(r.dept)}<div class="text-[9px] text-slate-500">${escapeHtml(r.displaySubjectTag)}</div></td>
           <td class="p-1.5 border-r border-slate-300">${escapeHtml(r.pref)}</td>
           <td class="p-1.5 text-center font-bold border-r border-slate-300">${escapeHtml(r.hensachi || '—')}</td>
           <td class="p-1.5 text-center border-r border-slate-300">${escapeHtml(r.kyote || '—')}</td>
@@ -1408,7 +1761,7 @@
         <div>
           ${buildPrintHeader('大学・学部 検索結果一覧シート', `条件一致上位 ${items.length} 件を出力（全体件数：${filteredRecords.length.toLocaleString()} 件）`)}
           <table class="w-full border-collapse border-t-2 border-b-2 border-slate-900 mb-4">
-            <thead><tr class="bg-slate-900 text-white text-[11px]"><th class="p-1.5 w-10 text-center">No</th><th class="p-1.5 w-12 text-center">区分</th><th class="p-1.5 text-left">大学名</th><th class="p-1.5 text-left">学部・学科</th><th class="p-1.5 w-16 text-left">所在</th><th class="p-1.5 w-14 text-center">偏差値</th><th class="p-1.5 w-14 text-center">共テ率</th></tr></thead>
+            <thead><tr class="bg-slate-900 text-white text-[11px]"><th class="p-1.5 w-10 text-center">No</th><th class="p-1.5 w-12 text-center">区分</th><th class="p-1.5 text-left">大学名</th><th class="p-1.5 text-left">学部・学科・受験教科目安</th><th class="p-1.5 w-16 text-left">所在</th><th class="p-1.5 w-14 text-center">偏差値</th><th class="p-1.5 w-14 text-center">共テ率</th></tr></thead>
             <tbody>${rows}</tbody>
           </table>
           ${buildPrintFooter()}
