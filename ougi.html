@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>番長の受験奥義（秘伝の書）｜プリント番長</title>
+  <meta name="description" content="〜塾いらず！本当に使える「受験テクニック」を図解PDFで伝授〜 中学受験・高校受験・大学受験の3ステージ別に、5教科＋本番攻略の受験奥義を無料ダウンロード＆A4印刷できるプリント番長の新コンテンツです。">
+  <link rel="canonical" href="https://sukikolearning.github.io/print-bancho/ougi.html">
+  <link rel="icon" href="favicon.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="favicon.jpg">
+
+  <!-- OGP -->
+  <meta property="og:title" content="番長の受験奥義（秘伝の書）｜プリント番長">
+  <meta property="og:description" content="〜 塾いらず！本当に使える「受験テクニック」を図解PDFで伝授 〜 中学受験・高校受験・大学受験ごとに五教科＋共通奥義を無料公開！">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sukikolearning.github.io/print-bancho/ougi.html">
+  <meta property="og:image" content="https://sukikolearning.github.io/print-bancho/banner_ougi.jpeg">
+  <meta property="og:site_name" content="プリント番長">
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-M9QV93TN');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XY68V2ZK74"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XY68V2ZK74', {
+      linker: { domains: ['sites.google.com', 'sukikolearning.github.io'] }
+    });
+  </script>
+
+  <!-- かんたん設定エリア -->
+  <script>
+    const OUGI_CONFIG = {
+      SPREADSHEET_ID: '17HijRPzcvCQKrCTjwrlR0BwkqeNGCFrGJRGiwWFlG2k',
+      SHEET_NAME: '受験奥義',
+      SITE_URL: 'https://sukikolearning.github.io/print-bancho/ougi.html',
+      TOP_URL: 'https://sukikolearning.github.io/print-bancho/'
+    };
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "プリント番長 番長の受験奥義（秘伝の書）",
+    "url": "https://sukikolearning.github.io/print-bancho/ougi.html",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web",
+    "isAccessibleForFree": true,
+    "description": "中学受験・高校受験・大学受験を控える小中高生と保護者向けに、本当に使える5教科＋共通の受験テクニックを図解PDFで無料配布・A4印刷できる学習支援ページ。"
+  }
+  </script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Shippori+Mincho:wght@700;800&display=swap');
+    body { font-family: 'Noto Sans JP', sans-serif; background-color: #f8fafc; color: #0f172a; }
+    .font-wa { font-family: 'Shippori Mincho', 'Noto Sans JP', serif; }
+
+    /* 和風陣形ステージ背景 */
+    .arena-bg {
+      background:
+        radial-gradient(circle at 50% 48%, rgba(251, 191, 36, 0.16) 0%, rgba(30, 27, 75, 0.0) 52%),
+        radial-gradient(circle at 50% 50%, #1e1b4b 0%, #0f172a 65%, #090d1a 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .arena-pattern {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+
+    /* 巻物浮遊アニメーション */
+    @keyframes floatScrollA {
+      0%, 100% { transform: translateY(0px) rotate(-0.6deg); }
+      50% { transform: translateY(-9px) rotate(0.6deg); }
+    }
+    @keyframes floatScrollB {
+      0%, 100% { transform: translateY(-2px) rotate(0.6deg); }
+      50% { transform: translateY(-11px) rotate(-0.6deg); }
+    }
+    @keyframes pulseGold {
+      0%, 100% { filter: drop-shadow(0 0 10px rgba(251, 191, 36, 0.45)); }
+      50% { filter: drop-shadow(0 0 22px rgba(251, 191, 36, 0.85)); }
+    }
+    .scroll-float-1 { animation: floatScrollA 4.2s ease-in-out infinite; }
+    .scroll-float-2 { animation: floatScrollB 4.7s ease-in-out infinite 0.5s; }
+    .scroll-float-3 { animation: floatScrollA 5.1s ease-in-out infinite 1.1s; }
+    .scroll-float-4 { animation: floatScrollB 4.5s ease-in-out infinite 1.6s; }
+    .scroll-float-5 { animation: floatScrollA 4.9s ease-in-out infinite 0.8s; }
+    .scroll-float-center { animation: floatScrollB 3.8s ease-in-out infinite, pulseGold 3.2s ease-in-out infinite; }
+
+    .scroll-node {
+      transition: transform 0.25s ease, filter 0.25s ease;
+    }
+    .scroll-node:hover {
+      z-index: 30;
+    }
+    .scroll-node:hover .scroll-card,
+    .scroll-node.is-active .scroll-card {
+      transform: scale(1.08);
+    }
+
+    .line-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+
+    @media print {
+      @page { size: A4 portrait; margin: 10mm 11mm; }
+      body { background: #ffffff !important; color: #0f172a !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+      .no-print { display: none !important; }
+      #print-only-container { display: block !important; width: 100% !important; margin: 0 !important; padding: 0 !important; }
+      .print-avoid-break { break-inside: avoid; page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9QV93TN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <!-- ヘッダー -->
+  <header class="no-print bg-white/95 backdrop-blur border-b border-slate-200 sticky top-0 z-40 shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6">
+      <div class="flex items-center justify-between h-14 sm:h-16 gap-2">
+        <div class="flex items-center gap-2 min-w-0">
+          <a href="index.html" class="flex items-center gap-2 group min-w-0">
+            <img src="favicon.jpg" alt="プリント番長" class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg border border-slate-200 object-cover shrink-0">
+            <div class="leading-tight min-w-0">
+              <div class="flex items-center gap-1.5">
+                <span class="font-black text-base sm:text-lg text-slate-900 tracking-tight truncate">プリント番長</span>
+                <span class="bg-amber-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shrink-0">Ver.1.0</span>
+              </div>
+              <p class="text-[10px] sm:text-xs text-slate-500 font-bold truncate">番長の受験奥義（秘伝の書）｜図解PDF伝授</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button onclick="openPrintPreview()" class="inline-flex items-center gap-1.5 bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs sm:text-sm px-3 sm:px-4 py-1.5 sm:py-2 rounded-lg shadow-sm transition cursor-pointer">
+            <i class="fa-solid fa-print text-amber-400"></i>
+            <span class="hidden sm:inline">この陣の要点シート印刷</span>
+            <span class="sm:hidden">A4印刷</span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="flex items-center gap-1 overflow-x-auto pb-2 pt-0.5 text-xs font-bold whitespace-nowrap scrollbar-none">
+        <a href="index.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-file-pdf mr-1 text-rose-600"></i>無料プリント</a>
+        <a href="dojo.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-bolt mr-1 text-amber-500"></i>4択道場</a>
+        <a href="eiken.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-shield-halved mr-1 text-emerald-600"></i>英検クエスト</a>
+        <a href="lab.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-flask mr-1 text-purple-600"></i>番長ラボ</a>
+        <a href="hensachi.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-map-location-dot mr-1 text-sky-600"></i>高校偏差値</a>
+        <a href="karte.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-chart-line mr-1 text-teal-600"></i>成長カルテ</a>
+        <a href="daigaku.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-compass mr-1 text-indigo-600"></i>大学羅針盤</a>
+        <a href="nayami.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-tree mr-1 text-emerald-600"></i>知恵の木</a>
+        <span class="px-2.5 py-1 rounded-md bg-amber-50 text-amber-800 border border-amber-300"><i class="fa-solid fa-scroll mr-1 text-amber-600"></i>受験奥義</span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="no-print flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-4 sm:py-6">
+
+    <!-- バナーエリア -->
+    <section class="max-w-5xl mx-auto mb-6">
+      <div class="rounded-2xl overflow-hidden shadow-md border border-slate-200 bg-white">
+        <img src="banner_ougi.jpeg"
+             alt="番長の受験奥義（秘伝の書）｜〜塾いらず！本当に使える「受験テクニック」を図解PDFで伝授〜"
+             onerror="this.style.display='none'; document.getElementById('banner-fallback').classList.remove('hidden');"
+             class="w-full h-auto block object-cover">
+
+        <div id="banner-fallback" class="hidden bg-gradient-to-br from-slate-950 via-indigo-950 to-amber-950 text-white px-5 py-7 sm:py-9 text-center relative overflow-hidden">
+          <div class="inline-flex items-center gap-1.5 bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-bold px-3 py-1 rounded-full mb-2">
+            <i class="fa-solid fa-scroll"></i><span>小・中・高 受験ステージ別 秘伝ライブラリ</span>
+          </div>
+          <h2 class="font-wa text-2xl sm:text-4xl font-extrabold tracking-wider text-amber-100 drop-shadow">番長の受験奥義（秘伝の書）</h2>
+          <p class="text-xs sm:text-sm text-amber-200/90 mt-1.5 font-bold">〜 塾いらず！本当に使える「受験テクニック」を図解PDFで伝授 〜</p>
+        </div>
+
+        <div class="p-4 sm:p-5 bg-gradient-to-r from-slate-950 via-slate-900 to-indigo-950 text-white flex flex-col md:flex-row items-center justify-between gap-4">
+          <div class="flex-1 text-center md:text-left">
+            <div class="inline-flex items-center gap-1.5 bg-white/10 border border-white/20 text-amber-300 text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-1.5">
+              <i class="fa-solid fa-print"></i>
+              <span>完全無料・登録不要・図解PDFダウンロード＆印刷OK</span>
+            </div>
+            <h1 class="font-wa text-lg sm:text-2xl font-extrabold tracking-tight text-amber-50">
+              番長の受験奥義（秘伝の書）
+              <span class="font-sans text-xs sm:text-sm font-bold text-amber-200 block sm:inline sm:ml-2">— 〜 塾いらず！本当に使える「受験テクニック」を図解PDFで伝授 〜</span>
+            </h1>
+            <p class="text-xs text-slate-300 mt-1">
+              下の「受験ステージ」を選び、浮遊する五教科・共通の巻物をクリック！図解PDFをダウンロードして印刷すれば、今日から実践できる武器になります。
+            </p>
+          </div>
+          <div class="flex items-center gap-3 bg-white/10 border border-amber-400/30 rounded-xl px-3.5 py-2.5 max-w-sm w-full md:w-auto shrink-0">
+            <img src="https://drive.google.com/thumbnail?id=10XKcxDLA4a_wv16ZJ5E_cve_Po1GvoEj&sz=w400"
+                 onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/d/10XKcxDLA4a_wv16ZJ5E_cve_Po1GvoEj';"
+                 alt="プリント番長"
+                 class="w-12 h-12 rounded-xl object-cover bg-white border-2 border-amber-400 shrink-0">
+            <div class="text-[11px] leading-snug">
+              <span class="font-black text-amber-300 block">番長からの伝授</span>
+              <span>「普段の勉強法は<a href="lab.html" class="underline text-purple-300 font-bold">番長ラボ</a>、テスト本番の解き方はこの『受験奥義』で完全制覇だぜ！」</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 読み込みステータス -->
+    <div id="data-status-bar" data-nosnippet class="mb-5 flex flex-wrap items-center justify-between gap-2 bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-xs">
+      <div class="flex items-center gap-2">
+        <span id="status-dot" class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse"></span>
+        <span id="status-text" class="font-bold text-slate-700">秘伝の書データベースを読み込み中...</span>
+      </div>
+      <div class="text-slate-500">
+        表示中の奥義：<strong id="result-count-badge" class="text-amber-700">0</strong>件
+      </div>
+    </div>
+
+    <!-- 1. 3大受験ステージ切り替えタブ -->
+    <section class="mb-5">
+      <div class="text-center mb-2.5">
+        <span class="text-xs font-black text-slate-600"><i class="fa-solid fa-compass-drafting mr-1 text-amber-600"></i>STEP 1：まずはキミの受験ステージ（流派）をえらぼう！</span>
+      </div>
+      <div id="stage-tabs" class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-4 max-w-4xl mx-auto"></div>
+    </section>
+
+    <!-- 2. 五角形浮遊「秘伝の書」ビジュアル陣形 -->
+    <section class="mb-7">
+      <div class="arena-bg rounded-3xl border-2 border-amber-500/40 shadow-xl p-3 sm:p-6">
+        <div class="arena-pattern absolute inset-0 pointer-events-none"></div>
+
+        <!-- 陣形タイトルバー -->
+        <div class="relative z-10 flex flex-wrap items-center justify-between gap-2 mb-2 sm:mb-3 px-1">
+          <div class="flex items-center gap-2">
+            <span id="arena-stage-badge" class="bg-amber-500 text-slate-950 text-[11px] font-black px-2.5 py-0.5 rounded-full shadow">中学受験の陣</span>
+            <h2 id="arena-stage-title" class="font-wa text-sm sm:text-lg font-extrabold text-amber-100">五教科＋総奥義の秘伝陣形（巻物をタップ！）</h2>
+          </div>
+          <button onclick="selectSubject('all', false)" class="text-[11px] font-bold bg-white/10 hover:bg-white/20 text-amber-200 border border-amber-400/30 px-3 py-1 rounded-full transition cursor-pointer">
+            <i class="fa-solid fa-layer-group mr-1"></i>この陣のすべてを表示
+          </button>
+        </div>
+
+        <!-- 五角形ステージ本体 -->
+        <div class="relative w-full max-w-3xl mx-auto h-[370px] sm:h-[470px] md:h-[510px] select-none">
+          <!-- 五角形・五芒星ラインSVG -->
+          <svg viewBox="0 0 1000 1000" preserveAspectRatio="none" class="absolute inset-0 w-full h-full pointer-events-none opacity-45">
+            <defs>
+              <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.32" />
+                <stop offset="100%" stop-color="#fbbf24" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <circle cx="500" cy="500" r="340" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="8 8" opacity="0.5" />
+            <circle cx="500" cy="500" r="220" fill="url(#centerGlow)" />
+            <!-- 外周五角形 -->
+            <polygon points="500,145 815,375 705,815 295,815 185,375" fill="none" stroke="#f59e0b" stroke-width="2.5" opacity="0.7" />
+            <!-- 内側五芒星 -->
+            <polygon points="500,145 705,815 185,375 815,375 295,815" fill="none" stroke="#fde68a" stroke-width="1.5" opacity="0.4" />
+            <!-- 中心からの結び線 -->
+            <line x1="500" y1="500" x2="500" y2="145" stroke="#60a5fa" stroke-width="2" opacity="0.5" />
+            <line x1="500" y1="500" x2="815" y2="375" stroke="#fb7185" stroke-width="2" opacity="0.5" />
+            <line x1="500" y1="500" x2="705" y2="815" stroke="#34d399" stroke-width="2" opacity="0.5" />
+            <line x1="500" y1="500" x2="295" y2="815" stroke="#facc15" stroke-width="2" opacity="0.5" />
+            <line x1="500" y1="500" x2="185" y2="375" stroke="#a78bfa" stroke-width="2" opacity="0.5" />
+          </svg>
+
+          <!-- 6つの浮遊巻物ノードがここに描画される -->
+          <div id="pentagon-nodes" class="absolute inset-0"></div>
+        </div>
+
+        <p class="relative z-10 text-center text-[11px] sm:text-xs text-amber-200/80 mt-1">
+          <i class="fa-solid fa-hand-pointer mr-1"></i>読みたい教科の「秘伝の巻物」をクリックすると、下の奥義書庫がその教科に切り替わります！
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. 絞り込み＆検索バー -->
+    <section id="ougi-library-anchor" class="bg-white border border-slate-200 rounded-2xl shadow-sm p-4 sm:p-5 mb-5 space-y-3">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <div id="subject-filter-pills" class="flex flex-wrap gap-1.5"></div>
+        <div class="w-full md:w-72">
+          <div class="relative">
+            <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+            <input type="text" id="filter-keyword" oninput="renderLibrary()" placeholder="キーワード（例：接続詞、検算、時間配分）" class="w-full border border-slate-300 rounded-xl pl-8 pr-3 py-2 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 奥義書庫（PDFカード一覧） -->
+    <section id="ougi-cards-container" class="mb-10"></section>
+
+    <!-- 5. 他ページとの連動ステップ -->
+    <section class="bg-gradient-to-br from-amber-50 via-white to-indigo-50 border border-amber-200 rounded-2xl p-5 sm:p-6 shadow-sm mb-8">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+        <div>
+          <span class="inline-block bg-amber-600 text-white text-[10px] font-black px-2 py-0.5 rounded mb-1">プリント番長 合格フルセット</span>
+          <h2 class="font-black text-base sm:text-lg text-slate-900">奥義と合わせて使えば効果倍増！おすすめ連動ツール</h2>
+        </div>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+        <a href="lab.html" class="bg-white border border-purple-200 hover:border-purple-400 rounded-xl p-3.5 transition shadow-sm group"><div class="font-black text-purple-700 mb-1 group-hover:underline"><i class="fa-solid fa-flask mr-1"></i>番長ラボ（科学勉強法）</div><p class="text-slate-600 leading-relaxed">普段の暗記・集中力を高める論文ベースの勉強法36選！奥義は本番技、ラボは日々の技。</p></a>
+        <a href="index.html" class="bg-white border border-rose-200 hover:border-rose-400 rounded-xl p-3.5 transition shadow-sm group"><div class="font-black text-rose-700 mb-1 group-hover:underline"><i class="fa-solid fa-file-pdf mr-1"></i>無料学習プリント</div><p class="text-slate-600 leading-relaxed">奥義を覚えたら基礎単元を紙プリントで徹底演習！小中高の弱点補強に。</p></a>
+        <a href="hensachi.html" class="bg-white border border-sky-200 hover:border-sky-400 rounded-xl p-3.5 transition shadow-sm group"><div class="font-black text-sky-700 mb-1 group-hover:underline"><i class="fa-solid fa-map-location-dot mr-1"></i>高校偏差値全国マップ</div><p class="text-slate-600 leading-relaxed">高校受験の志望校ライン・過去問リンクを47都道府県別にワンクリック確認！</p></a>
+        <a href="daigaku.html" class="bg-white border border-indigo-200 hover:border-indigo-400 rounded-xl p-3.5 transition shadow-sm group"><div class="font-black text-indigo-700 mb-1 group-hover:underline"><i class="fa-solid fa-compass mr-1"></i>大学羅針盤</div><p class="text-slate-600 leading-relaxed">大学受験の学部特徴・受験必要教科・偏差値検索とA4志望校シート作成！</p></a>
+      </div>
+    </section>
+
+    <!-- 注意事項 -->
+    <section class="bg-slate-100 border border-slate-200 rounded-2xl p-4 sm:p-5 text-xs text-slate-600 leading-relaxed mb-8">
+      <h2 class="font-bold text-slate-800 mb-1.5"><i class="fa-solid fa-circle-info mr-1 text-amber-600"></i>受験奥義PDF・プリントのご利用について</h2>
+      <ul class="list-disc pl-5 space-y-1">
+        <li>本ページに掲載しているテクニック解説および図解PDFは、<strong>ご家庭・個人の学習目的のみ無料</strong>でダウンロード・印刷してご利用いただけます。</li>
+        <li>PDFファイルはGoogleドライブ経由で安全に配布しています。学校・塾等での商用転載やデータの無断再配布・販売は禁止しています。</li>
+        <li>実際のテストでは学校・年度によって出題形式が異なるため、過去問演習とセットで自分の解き方に合う型を練習してみてください。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="no-print bg-slate-900 text-slate-300 py-8 px-4 mt-auto">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div class="flex items-center gap-2.5">
+        <img src="favicon.jpg" alt="プリント番長" class="w-8 h-8 rounded-lg object-cover border border-slate-700">
+        <div><p class="font-bold text-white">プリント番長｜番長の受験奥義（秘伝の書）</p><p class="text-slate-400">〜 塾いらず！本当に使える「受験テクニック」を図解PDFで伝授 〜</p></div>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-3 font-medium">
+        <a href="index.html" class="hover:text-white">無料プリント</a><a href="dojo.html" class="hover:text-white">4択道場</a><a href="eiken.html" class="hover:text-white">英検クエスト</a><a href="lab.html" class="hover:text-white">番長ラボ</a><a href="hensachi.html" class="hover:text-white">高校偏差値マップ</a><a href="karte.html" class="hover:text-white">成長カルテ</a><a href="daigaku.html" class="hover:text-white">大学羅針盤</a><a href="nayami.html" class="hover:text-white">知恵の木</a><a href="ougi.html" class="text-amber-300 font-bold">受験奥義</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 詳細モーダル -->
+  <div id="detail-modal" onclick="if(event.target===this) closeModal('detail-modal')" class="no-print hidden fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-2xl w-full max-h-[92vh] flex flex-col overflow-hidden">
+      <div id="detail-modal-header" class="flex items-start justify-between gap-3 px-5 py-4 border-b border-slate-200 bg-slate-50"></div>
+      <div id="detail-modal-body" class="p-4 sm:p-6 overflow-y-auto flex-1 space-y-4"></div>
+      <div id="detail-modal-footer" class="px-5 py-3.5 border-t border-slate-200 bg-slate-50 flex flex-wrap items-center justify-between gap-2"></div>
+    </div>
+  </div>
+
+  <!-- A4印刷プレビューモーダル -->
+  <div id="print-preview-modal" onclick="if(event.target===this) closeModal('print-preview-modal')" class="no-print hidden fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-2 sm:p-5">
+    <div class="bg-slate-100 rounded-2xl shadow-2xl max-w-4xl w-full max-h-[94vh] flex flex-col overflow-hidden">
+      <div class="flex flex-wrap items-center justify-between gap-2 px-5 py-3.5 bg-white border-b border-slate-200">
+        <div><h2 class="font-black text-sm sm:text-base text-slate-900"><i class="fa-solid fa-file-lines mr-1.5 text-amber-600"></i>受験奥義 要点まとめシート（A4印刷プレビュー）</h2><p class="text-[11px] text-slate-500">「PDFに保存」またはご自宅のプリンターでA4縦印刷できます</p></div>
+        <div class="flex items-center gap-2">
+          <button onclick="window.print()" class="bg-amber-600 hover:bg-amber-700 text-white font-bold text-xs sm:text-sm px-4 py-2 rounded-xl shadow cursor-pointer"><i class="fa-solid fa-print mr-1.5"></i>印刷 / PDF保存を実行</button>
+          <button onclick="closeModal('print-preview-modal')" class="w-8 h-8 rounded-lg hover:bg-slate-200 text-slate-600 flex items-center justify-center cursor-pointer"><i class="fa-solid fa-xmark text-lg"></i></button>
+        </div>
+      </div>
+      <div class="p-3 sm:p-6 overflow-y-auto flex-1"><div id="print-preview-stage" class="bg-white shadow-lg border border-slate-300 mx-auto max-w-[210mm] p-6 sm:p-8 rounded"></div></div>
+    </div>
+  </div>
+
+  <div id="print-only-container" class="hidden"></div>
+
+  <script>
+    const CHAR_URLS = {
+      normal: 'https://drive.google.com/thumbnail?id=12e93yD6cXHQD6K_vnV5uenGF2eAnszU5&sz=w400',
+      normalFallback: 'https://lh3.googleusercontent.com/d/12e93yD6cXHQD6K_vnV5uenGF2eAnszU5',
+      smile: 'https://drive.google.com/thumbnail?id=1Z9N0QfPzCWQ4aMkiIafPK5Q6LiQmqeRO&sz=w400',
+      smileFallback: 'https://lh3.googleusercontent.com/d/1Z9N0QfPzCWQ4aMkiIafPK5Q6LiQmqeRO',
+      jump: 'https://drive.google.com/thumbnail?id=10XKcxDLA4a_wv16ZJ5E_cve_Po1GvoEj&sz=w400',
+      jumpFallback: 'https://lh3.googleusercontent.com/d/10XKcxDLA4a_wv16ZJ5E_cve_Po1GvoEj'
+    };
+
+    const STAGES = [
+      { id: '中学受験', label: '小学生・中学受験の陣', short: '中学受験', sub: '小学生＋保護者向け', icon: 'fa-child-reaching', mathLabel: '算数', activeClass: 'bg-sky-600 text-white border-sky-600 shadow-md', badgeColor: 'bg-sky-500 text-white' },
+      { id: '高校受験', label: '中学生・高校受験の陣', short: '高校受験', sub: '中学生＋保護者向け', icon: 'fa-school', mathLabel: '数学', activeClass: 'bg-indigo-600 text-white border-indigo-600 shadow-md', badgeColor: 'bg-indigo-500 text-white' },
+      { id: '大学受験', label: '高校生・大学受験の陣', short: '大学受験', sub: '高校生＋保護者向け', icon: 'fa-graduation-cap', mathLabel: '数学', activeClass: 'bg-amber-600 text-white border-amber-600 shadow-md', badgeColor: 'bg-amber-500 text-slate-950' }
+    ];
+
+    // 5教科統一カラー＋中心（共通・総奥義）
+    const SUBJECT_META = {
+      '共通': { scrollTitle: '総奥義の巻', sub: '全教科共通・本番攻略', color: '#d97706', body: '#fef3c7', dark: '#78350f', border: '#fbbf24', badgeBg: 'bg-amber-100 text-amber-900 border-amber-300', pos: { left: '50%', top: '50%' }, floatClass: 'scroll-float-center', isCenter: true },
+      '国語': { scrollTitle: '読解の書', sub: '国語', color: '#1d4ed8', body: '#dbeafe', dark: '#1e3a8a', border: '#60a5fa', badgeBg: 'bg-blue-50 text-blue-800 border-blue-300', pos: { left: '50%', top: '14.5%' }, floatClass: 'scroll-float-1', isCenter: false },
+      '数学': { scrollTitle: '解法の書', sub: '数学', color: '#be123c', body: '#ffe4e6', dark: '#881337', border: '#fb7185', badgeBg: 'bg-rose-50 text-rose-800 border-rose-300', pos: { left: '81.5%', top: '37.5%' }, floatClass: 'scroll-float-2', isCenter: false },
+      '英語': { scrollTitle: '攻略の書', sub: '英語', color: '#047857', body: '#d1fae5', dark: '#064e3b', border: '#34d399', badgeBg: 'bg-emerald-50 text-emerald-800 border-emerald-300', pos: { left: '70.5%', top: '81.5%' }, floatClass: 'scroll-float-3', isCenter: false },
+      '社会': { scrollTitle: '記憶の書', sub: '社会', color: '#ca8a04', body: '#fef9c3', dark: '#713f12', border: '#facc15', badgeBg: 'bg-yellow-50 text-yellow-900 border-yellow-300', pos: { left: '29.5%', top: '81.5%' }, floatClass: 'scroll-float-4', isCenter: false },
+      '理科': { scrollTitle: '思考の書', sub: '理科', color: '#6d28d9', body: '#ede9fe', dark: '#4c1d95', border: '#a78bfa', badgeBg: 'bg-purple-50 text-purple-800 border-purple-300', pos: { left: '18.5%', top: '37.5%' }, floatClass: 'scroll-float-5', isCenter: false }
+    };
+    const SUBJECT_ORDER = ['共通', '国語', '数学', '英語', '社会', '理科'];
+
+    // フォールバック用初期サンプルデータ（シート未接続時や空の時に表示）
+    const DEMO_OUGI = [
+      { id: 'OG-E00', status: '公開', stage: '中学受験', subject: '共通', category: '時間配分・見直し', title: '中学受験「余白の使い方＆5分前検算ルーティン」', summary: '頭の中で解くな！余白の整理と最後の5分見直しで10点変わる', detail: '問題用紙の余白がぐちゃぐちゃだと計算ミスや転記ミスが激増します。大問ごとに線を引いて計算スペースを決め、試験終了5分前は新しい問題を解かずに「単位・記号・マークズレ」のチェックに使うのが合格の鉄則です。', pdfUrl: '', thumbUrl: '', level: '★基本の型', order: 1, tags: '中学受験, 時間配分, 検算, ケアレスミス', comment: '「小学生のうちに『余白をきれいに使う癖』をつければ最強だぜ！」' },
+      { id: 'OG-E01', status: '公開', stage: '中学受験', subject: '国語', category: '読解・記述', title: '物語文「気持ちの変化3ステップ」＆説明文の接続詞術', summary: '主人公の「出来事→行動→気持ち」と「しかし」の後ろに印をつけろ！', detail: '中学受験の物語文は、必ず「出来事」が起きて「行動」が変わり「気持ち」が動きます。説明文では「しかし」「つまり」に印をつけながら読むだけで、長い文章でも答えの根拠がすぐ見つかります。', pdfUrl: '', thumbUrl: '', level: '★基本の型', order: 1, tags: '中学受験, 国語, 物語文, 説明文, 接続詞', comment: '「登場人物の行動の裏にある気持ちをつかめ！」' },
+      { id: 'OG-E02', status: '公開', stage: '中学受験', subject: '算数', category: '図形・文章題', title: '文章題がスッキリ解ける「線分図・面積図」変換の型', summary: '式を立てる前に図を描け！数字の関係が見えれば半分勝ち', detail: 'つるかめ算・割合・速さなどの特殊算は、頭だけで式を作ろうとすると手が止まります。問題文を1文ずつ読みながら線分図や面積図に描き起こすだけで、何を足して何を割ればいいかがひと目で分かります。', pdfUrl: '', thumbUrl: '', level: '★★実戦技', order: 1, tags: '中学受験, 算数, 線分図, 面積図, 文章題', comment: '「算数ができる子は、みんな図を描くのが速いんだぜ！」' },
+      { id: 'OG-E03', status: '公開', stage: '中学受験', subject: '英語', category: '英語入試・基礎', title: '中学受験・英語入試「音とイメージ＆基本疑問文」攻略', summary: '丸暗記するな！5W1H（だれが・なにを）の語順で意味をつかめ', detail: '英語入試やリスニングでは、日本語に完璧に訳そうとせず「Who / What / Where / When」など最初の疑問詞を聞き取り、大切な単語をつなげてイメージする力を育てましょう。', pdfUrl: '', thumbUrl: '', level: '★基本の型', order: 1, tags: '中学受験, 英語, リスニング, 5W1H', comment: '「最初のひと言を聞き逃さないのがカギだ！」' },
+      { id: 'OG-E04', status: '公開', stage: '中学受験', subject: '社会', category: '漢字・地理歴史', title: '中学受験「漢字ミス0対策＆歴史タテヨコ年表整理」', summary: '社会は漢字指定が多い！漢字ミスは白紙と同じ0点だと思え', detail: '中学受験の社会は「漢字で答えよ」の指定が多く、ひらがなだとバツになります。よく間違える都道府県名・歴史上の人物名・用語はセットで覚え、時代ごとの流れ（なぜそれが起きたか）でつなげましょう。', pdfUrl: '', thumbUrl: '', level: '★基本の型', order: 1, tags: '中学受験, 社会, 漢字, 歴史, 地理', comment: '「あと1点を取りきるなら、社会の漢字チェックを徹底だ！」' },
+      { id: 'OG-E05', status: '公開', stage: '中学受験', subject: '理科', category: '実験・計算', title: '中学受験理科「てこ・ふりこ・水溶液」表整理テクニック', summary: '理科の計算は「変わる条件」と「変わらない条件」を表にせよ！', detail: 'てこ・ばね・水溶液の中和などの計算問題は、問題文のまま考えると混乱します。表にして「2倍になったらどう変わるか」を横に並べるだけで、比例のルールが見えて簡単に解けます。', pdfUrl: '', thumbUrl: '', level: '★★実戦技', order: 1, tags: '中学受験, 理科, 水溶液, てこ, 計算', comment: '「数字を表に並べた瞬間に、答えのルールが見えてくるぞ！」' },
+
+      { id: 'OG-J00', status: '公開', stage: '高校受験', subject: '共通', category: '得点戦略', title: '高校受験「捨て問判断＆100点満点中・目標点確保術」', summary: '満点はいらない！難問を飛ばして「取れる問題」を100%拾え', detail: '高校入試は全員が満点を取るテストではありません。最初の1分で全体を見渡し、時間がかかりそうな最後の難問は後回しにして、前半の基本・標準問題を見直し込みで確実に正解するのが合格への最短ルートです。', pdfUrl: '', thumbUrl: '', level: '★基本の型', order: 1, tags: '高校受験, 時間配分, 捨て問, 公立入試', comment: '「難しい1問に10分使うより、簡単な3問を確実に取ろうぜ！」' },
+      { id: 'OG-J01', status: '公開', stage: '高校受験', subject: '国語', category: '作文・古文読解', title: '高校受験国語「減点されない作文の型＆古文の主語補い術」', summary: '作文は「主張→体験→まとめ」の3段！古文は助詞「を・に・が」に注目', detail: '条件付き作文はテーマに悩む時間をなくす「3段テンプレート」を使えば10分で書けます。古文は主語が省略されやすいため、敬語や接続助詞「て・ば・を・に」を手がかりに誰のセリフかを補って読みましょう。', pdfUrl: '', thumbUrl: '', level: '★★実戦技', order: 1, tags: '高校受験, 国語, 作文, 古文, 記述', comment: '「型を知っていれば、作文は一番安定する得点源になるぞ！」' },
+      { id: 'OG-J02', status: '公開', stage: '高校受験', subject: '数学', category: '図形・関数', title: '高校受験数学「大問1満点検算＆図形補助線3パターン」', summary: '大問1の計算・小問集合で1問も落とすな！逆算チェックを習慣化', detail: '高校入試の数学は、前半の計算・小問だけで全体の約4〜5割の配点があります。方程式は「答えを元の式に代入して検算」、図形は「わかる角度と長さをすべて図に書き込む」だけでケアレスミスが激減します。', pdfUrl: '', thumbUrl: '', level: '★基本の型', order: 1, tags: '高校受験, 数学, 検算, 補助線, 関数', comment: '「大問1を無傷で抜けられれば、数学は勝ったも同然だ！」' },
+      { id: 'OG-J03', status: '公開', stage: '高校受験', subject: '英語', category: '長文・英作文', title: '高校受験英語「設問先読み＆自由英作文・日本語言い換え術」', summary: '難しい英単語を使うな！中1・中2の簡単な英語に言い換えて書け', detail: '英作文で減点される最大の原因は、難しい日本語をそのまま直訳しようとすること。「環境に配慮する→自然を守る（protect nature）」のように簡単な英語へ言い換えるだけでミスがゼロになります。長文は設問先読みが鉄則です。', pdfUrl: '', thumbUrl: '', level: '★★実戦技', order: 1, tags: '高校受験, 英語, 英作文, 長文読解', comment: '「知っている単語だけで書くのが、英作文満点への秘訣だぜ！」' },
+      { id: 'OG-J04', status: '公開', stage: '高校受験', subject: '社会', category: '資料・記述', title: '高校受験社会「グラフの単位3点チェック＆記述の定番キーワード」', summary: '数字を見る前に「単位（％か実数か）」を丸で囲め！', detail: '社会の資料読み取り問題のひっかけは「割合と実数のすり替え」や「縦軸の単位」が定番です。記述問題では「〜のため」「〜が増えたから」など採点基準になるキーワードを2つ組み合わせて書くのがコツです。', pdfUrl: '', thumbUrl: '', level: '★基本の型', order: 1, tags: '高校受験, 社会, 資料読み取り, 記述, 公民, 地理', comment: '「資料問題は『単位』に丸をつけるだけでひっかけを回避できる！」' },
+      { id: 'OG-J05', status: '公開', stage: '高校受験', subject: '理科', category: '実験考察・計算', title: '高校受験理科「対照実験ペア探し＆比で解く化学計算」', summary: '比べるのは「違う条件が1つだけ」の実験ペア！', detail: '理科の実験問題は複数の試験管や条件が登場しますが、必ず「調べたい条件だけが違っていて他が同じ2つ」を比べます。化学の質量変化や電流計算は、公式丸暗記より「比」の表を書くとミスしません。', pdfUrl: '', thumbUrl: '', level: '★★実戦技', order: 1, tags: '高校受験, 理科, 対照実験, 化学計算', comment: '「どの2つを比べるか見抜けば、実験問題の答えは1つに絞れる！」' },
+
+      { id: 'OG-H00', status: '公開', stage: '大学受験', subject: '共通', category: 'マーク・共テ対策', title: '大学受験「2択の消去法（絶対・必ずNG法則）＆マークズレ防止」', summary: '「すべて・必ず・絶対に」の選択肢は疑え！5問ごとのマーク確認を徹底', detail: '共通テストや私立マーク式では、極端な言い切り表現を含む選択肢は誤りであるケースが多め。また、設問番号とマーク欄を「大問の区切りごと」に指差し確認するだけで、本番の大事故（1段ズレ）を100%防げます。', pdfUrl: '', thumbUrl: '', level: '★基本の型', order: 1, tags: '大学受験, 共通テスト, 消去法, マークシート', comment: '「実力があってもマークズレで泣く受験生は毎年いる。絶対に防ぐぜ！」' },
+      { id: 'OG-H01', status: '公開', stage: '大学受験', subject: '国語', category: '現代文・古漢', title: '大学受験現代文「対比・換言構造マップ＆選択肢の要素分解術」', summary: '選択肢は文全体で見るな！前半・後半・理由の3パーツに切って判定せよ', detail: '大学受験の現代文は、選択肢の一部だけが本文と合っていて後半がすり替えられている罠が定番です。選択肢をスラッシュ（／）で3つに区切り、本文の「対比（AではなくB）」と1つずつ照合すると確実に正解できます。', pdfUrl: '', thumbUrl: '', level: '★★★必殺奥義', order: 1, tags: '大学受験, 現代文, 共通テスト, 選択肢', comment: '「選択肢を切って照合すれば、なんとなく選ぶ癖が消えるぞ！」' },
+      { id: 'OG-H02', status: '公開', stage: '大学受験', subject: '数学', category: '誘導・検算', title: '大学受験数学「誘導（前問利用）の読み取り＆特殊値・極端値チェック」', summary: '(1)は(2)を解くためのヒント！答えが出たらn=1やθ=0を代入して検算', detail: '大学入試の大問は(1)→(2)→(3)がストーリーでつながっています。(2)で詰まったら「(1)の結果をどう使うか」を考えましょう。マーク式では文字を含む答えが出たら具体的な数（0や1など）を代入して成立するか確認すると強力です。', pdfUrl: '', thumbUrl: '', level: '★★★必殺奥義', order: 1, tags: '大学受験, 数学, 共通テスト, 2次試験, 誘導', comment: '「前の小問がヒントになっていることを常に意識しようぜ！」' },
+      { id: 'OG-H03', status: '公開', stage: '大学受験', subject: '英語', category: '長文・リスニング', title: '大学受験英語「パラグラフ先頭文スキャン＆リスニング事前予測術」', summary: '1文目（トピック）で段落の言いたいことを掴み、音声の前に選択肢を読め！', detail: '情報量が多い大学受験の長文では、各段落の1文目と接続詞（However, Therefore）を押さえて全体の流れを掴むのが速読の鍵。リスニングでは音声が流れる前の余白時間で選択肢の違いに線を引き、何を聞き取るか予測します。', pdfUrl: '', thumbUrl: '', level: '★★実戦技', order: 1, tags: '大学受験, 英語, 速読, パラグラフリーディング, リスニング', comment: '「音声が流れてから選択肢を読んでいては遅い！先読みが命だ！」' },
+      { id: 'OG-H04', status: '公開', stage: '大学受験', subject: '社会', category: '資料・正誤判定', title: '大学受験地歴公民「時期・因果関係トラップ＆資料の時短読み取り」', summary: '正誤問題は「出来事の順番（原因と結果の逆転）」を真っ先に見抜け！', detail: '大学入試の正誤判定問題では、用語自体は正しくても「時代が1つズレている」「原因と結果が逆になっている」ひっかけが頻出です。年号そのものより「Aが起きたからBが起きた」という因果とタテヨコの順番で判定しましょう。', pdfUrl: '', thumbUrl: '', level: '★★実戦技', order: 1, tags: '大学受験, 社会, 日本史, 世界史, 政治経済', comment: '「歴史は『原因と結果の順番』を逆にする罠を見破れ！」' },
+      { id: 'OG-H05', status: '公開', stage: '大学受験', subject: '理科', category: '実験考察・グラフ', title: '大学受験理科「長い実験リード文の要約図解＆グラフ傾き・面積法則」', summary: '問題文が長いほど「実験装置図＋変化の矢印」を余白に描け！', detail: '共通テストや難関大の理科は長い実験会話文が出ますが、文章のまま追うと見落とします。装置や反応の流れを簡単な矢印メモに直し、グラフを見たら「傾きは何を表すか」「面積は何を表すか」を単位から確認しましょう。', pdfUrl: '', thumbUrl: '', level: '★★★必殺奥義', order: 1, tags: '大学受験, 理科, 物理, 化学, 生物, 共通テスト', comment: '「長文の理科こそ、簡単な図にすれば実は基本知識で解けるんだ！」' }
+    ];
+
+    let allOugi = [];
+    let currentStage = '中学受験';
+    let currentSubject = 'all';
+
+    function trackEvent(eventName, params = {}) {
+      try {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: eventName, ...params });
+        if (typeof gtag === 'function') gtag('event', eventName, params);
+      } catch (e) {}
+    }
+
+    document.addEventListener('DOMContentLoaded', async () => {
+      initStageFromUrl();
+      renderStageTabs();
+      trackEvent('visit_ougi', { stage: currentStage });
+      await loadOugiDatabase();
+      refreshAllViews();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        ['detail-modal', 'print-preview-modal'].forEach(id => closeModal(id));
+      }
+    });
+
+    function initStageFromUrl() {
+      const p = new URLSearchParams(window.location.search).get('stage');
+      if (!p) return;
+      if (p === 'jhs' || p === 'hs' || p === '高校受験') currentStage = '高校受験';
+      else if (p === 'univ' || p === '大学受験') currentStage = '大学受験';
+      else if (p === 'es' || p === '中学受験') currentStage = '中学受験';
+    }
+
+    function normalizeSubject(subj) {
+      const s = String(subj || '').trim();
+      if (s === '算数') return '数学';
+      if (SUBJECT_META[s]) return s;
+      return '共通';
+    }
+
+    function getDisplaySubjectName(subjKey, stageId) {
+      if (subjKey === '数学' && stageId === '中学受験') return '算数';
+      return subjKey;
+    }
+
+    function extractDriveFileId(url) {
+      const u = String(url || '').trim();
+      if (!u) return '';
+      const m1 = u.match(/\/file\/d\/([a-zA-Z0-9_-]+)/);
+      if (m1) return m1[1];
+      const m2 = u.match(/[?&]id=([a-zA-Z0-9_-]+)/);
+      if (m2) return m2[1];
+      return '';
+    }
+
+    function resolvePdfLinks(url) {
+      const u = String(url || '').trim();
+      if (!u || !/^https?:\/\//i.test(u)) return { hasPdf: false, viewUrl: '', downloadUrl: '' };
+      const driveId = extractDriveFileId(u);
+      if (driveId) {
+        return {
+          hasPdf: true,
+          viewUrl: `https://drive.google.com/file/d/${driveId}/view`,
+          downloadUrl: `https://drive.google.com/uc?export=download&id=${driveId}`
+        };
+      }
+      return { hasPdf: true, viewUrl: u, downloadUrl: u };
+    }
+
+    function resolveThumbUrl(url) {
+      const u = String(url || '').trim();
+      if (!u || !/^https?:\/\//i.test(u)) return { url: '', fallback: '' };
+      const driveId = extractDriveFileId(u);
+      if (driveId) {
+        return {
+          url: `https://drive.google.com/thumbnail?id=${driveId}&sz=w800`,
+          fallback: `https://lh3.googleusercontent.com/d/${driveId}`
+        };
+      }
+      return { url: u, fallback: '' };
+    }
+
+    async function loadOugiDatabase() {
+      const statusDot = document.getElementById('status-dot');
+      const statusText = document.getElementById('status-text');
+      const sheetId = (OUGI_CONFIG.SPREADSHEET_ID || '').trim();
+
+      try {
+        const url = `https://docs.google.com/spreadsheets/d/${sheetId}/gviz/tq?tqx=out:json&sheet=${encodeURIComponent(OUGI_CONFIG.SHEET_NAME)}`;
+        const res = await fetch(url);
+        if (!res.ok) throw new Error('Network error');
+        const text = await res.text();
+        const jsonMatch = text.match(/google\.visualization\.Query\.setResponse\(([\s\S]*)\);?/);
+        if (!jsonMatch) throw new Error('Invalid gviz response');
+
+        const data = JSON.parse(jsonMatch[1]);
+        const rows = (data.table && data.table.rows) ? data.table.rows : [];
+        const parsed = [];
+
+        for (let idx = 0; idx < rows.length; idx++) {
+          const c = rows[idx].c || [];
+          const cell = i => (c[i] && c[i].v !== null && c[i].v !== undefined) ? String(c[i].v).trim() : '';
+          const id = cell(0);
+          const status = cell(1);
+          const stage = cell(2);
+          const title = cell(5);
+          if (idx === 0 && (id === '奥義ID' || title === '奥義タイトル')) continue;
+          if (status !== '公開') continue;
+          if (!title) continue;
+
+          parsed.push(enrichOugi({
+            id: id || `OG-${idx + 1}`,
+            status,
+            stage: stage || '高校受験',
+            subject: cell(3) || '共通',
+            category: cell(4) || '実戦技',
+            title,
+            summary: cell(6),
+            detail: cell(7),
+            pdfUrl: cell(8),
+            thumbUrl: cell(9),
+            level: cell(10) || '★基本の型',
+            order: parseInt(cell(11), 10) || 999,
+            tags: cell(12),
+            comment: cell(13)
+          }));
+        }
+
+        if (parsed.length === 0) {
+          allOugi = DEMO_OUGI.map(enrichOugi);
+          statusDot.className = 'w-2.5 h-2.5 rounded-full bg-amber-400';
+          statusText.textContent = 'スプレッドシート『受験奥義』の公開データ準備中（サンプル表示モード）';
+        } else {
+          allOugi = parsed;
+          statusDot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-500';
+          statusText.textContent = `受験奥義データベース連携済み（全 ${allOugi.length.toLocaleString()} 本の秘伝を収録）`;
+        }
+      } catch (err) {
+        console.warn('Ougi spreadsheet fallback:', err);
+        allOugi = DEMO_OUGI.map(enrichOugi);
+        statusDot.className = 'w-2.5 h-2.5 rounded-full bg-amber-400';
+        statusText.textContent = 'スプレッドシート『受験奥義』接続待ち（サンプル奥義18本を表示中）';
+      }
+    }
+
+    function enrichOugi(item) {
+      const subjectKey = normalizeSubject(item.subject);
+      const pdf = resolvePdfLinks(item.pdfUrl);
+      const thumb = resolveThumbUrl(item.thumbUrl);
+      const searchHay = `${item.title} ${item.summary} ${item.detail} ${item.category} ${item.tags} ${item.subject}`.toLowerCase();
+      return { ...item, subjectKey, pdf, thumb, searchHay };
+    }
+
+    function selectStage(stageId) {
+      currentStage = stageId;
+      currentSubject = 'all';
+      trackEvent('ougi_stage_change', { stage: stageId });
+      refreshAllViews();
+    }
+
+    function selectSubject(subjectKey, shouldScroll = true) {
+      if (subjectKey !== 'all' && currentSubject === subjectKey) {
+        currentSubject = 'all';
+      } else {
+        currentSubject = subjectKey;
+      }
+      if (subjectKey !== 'all') {
+        trackEvent('ougi_scroll_click', { stage: currentStage, subject: subjectKey });
+      }
+      renderPentagon();
+      renderSubjectPills();
+      renderLibrary();
+      if (shouldScroll && subjectKey !== 'all') {
+        const anchor = document.getElementById('ougi-library-anchor');
+        if (anchor) anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function refreshAllViews() {
+      renderStageTabs();
+      renderPentagon();
+      renderSubjectPills();
+      renderLibrary();
+    }
+
+    function renderStageTabs() {
+      document.getElementById('stage-tabs').innerHTML = STAGES.map(st => {
+        const isActive = st.id === currentStage;
+        const count = allOugi.filter(o => o.stage === st.id).length;
+        return `
+          <button onclick="selectStage('${st.id}')" class="flex items-center justify-between gap-2 px-4 py-3 rounded-2xl border-2 text-left transition cursor-pointer ${isActive ? st.activeClass : 'bg-white hover:bg-slate-50 text-slate-700 border-slate-200'}">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <div class="w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${isActive ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'}">
+                <i class="fa-solid ${st.icon} text-base"></i>
+              </div>
+              <div class="min-w-0">
+                <div class="font-black text-xs sm:text-sm truncate">${st.label}</div>
+                <div class="text-[10px] ${isActive ? 'text-white/90' : 'text-slate-500'} font-bold">${st.sub}</div>
+              </div>
+            </div>
+            <span class="text-[11px] font-black px-2 py-0.5 rounded-full shrink-0 ${isActive ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'}">${count}件</span>
+          </button>`;
+      }).join('');
+    }
+
+    function buildScrollSvg(meta) {
+      // 和風の巻物（秘伝の書）SVGイラスト
+      return `
+        <svg viewBox="0 0 140 84" class="w-full h-auto drop-shadow-md">
+          <!-- 左の軸棒 -->
+          <rect x="4" y="10" width="12" height="64" rx="4" fill="${meta.dark}" stroke="#fbbf24" stroke-width="1.5" />
+          <circle cx="10" cy="8" r="5" fill="#fbbf24" />
+          <circle cx="10" cy="76" r="5" fill="#fbbf24" />
+          <!-- 巻物本体（和紙） -->
+          <rect x="14" y="14" width="112" height="56" rx="4" fill="${meta.body}" stroke="${meta.color}" stroke-width="2.5" />
+          <!-- 内側飾り枠 -->
+          <rect x="20" y="19" width="100" height="46" rx="2" fill="none" stroke="${meta.color}" stroke-width="1" stroke-dasharray="3 2" opacity="0.7" />
+          <!-- 組み紐リボン -->
+          <rect x="65" y="13" width="10" height="58" fill="${meta.color}" opacity="0.18" />
+          <!-- 右の軸棒 -->
+          <rect x="124" y="10" width="12" height="64" rx="4" fill="${meta.dark}" stroke="#fbbf24" stroke-width="1.5" />
+          <circle cx="130" cy="8" r="5" fill="#fbbf24" />
+          <circle cx="130" cy="76" r="5" fill="#fbbf24" />
+        </svg>`;
+    }
+
+    function renderPentagon() {
+      const stageMeta = STAGES.find(s => s.id === currentStage) || STAGES[0];
+      document.getElementById('arena-stage-badge').textContent = stageMeta.label;
+      document.getElementById('arena-stage-badge').className = `text-[11px] font-black px-2.5 py-0.5 rounded-full shadow ${stageMeta.badgeColor}`;
+      document.getElementById('arena-stage-title').textContent = `${stageMeta.short}：五教科＋総奥義の秘伝陣形`;
+
+      const stageItems = allOugi.filter(o => o.stage === currentStage);
+
+      document.getElementById('pentagon-nodes').innerHTML = SUBJECT_ORDER.map(key => {
+        const meta = SUBJECT_META[key];
+        const dispSubj = getDisplaySubjectName(key, currentStage);
+        const count = stageItems.filter(o => o.subjectKey === key).length;
+        const isActive = currentSubject === key;
+        const sizeClass = meta.isCenter
+          ? 'w-28 sm:w-40 md:w-44'
+          : 'w-24 sm:w-32 md:w-36';
+        const ringStyle = isActive
+          ? `filter: drop-shadow(0 0 18px ${meta.border});`
+          : '';
+
+        return `
+          <div style="left:${meta.pos.left}; top:${meta.pos.top}; transform: translate(-50%, -50%);"
+               class="absolute scroll-node ${isActive ? 'is-active z-20' : 'z-10'}">
+            <button onclick="selectSubject('${key}', true)"
+                    style="${ringStyle}"
+                    class="${meta.floatClass} scroll-card ${sizeClass} group relative flex flex-col items-center cursor-pointer focus:outline-none">
+              <div class="relative w-full">
+                ${buildScrollSvg(meta)}
+                <!-- 巻物中央の題字 -->
+                <div class="absolute inset-0 flex flex-col items-center justify-center px-3 pointer-events-none">
+                  <span class="text-[9px] sm:text-[10px] font-black px-1.5 py-0.2 rounded-full mb-0.5 shadow-sm" style="background-color:${meta.color}; color:#ffffff;">
+                    ${meta.isCenter ? '全教科共通' : escapeHtml(dispSubj)}
+                  </span>
+                  <span class="font-wa font-extrabold text-[11px] sm:text-sm leading-tight drop-shadow-sm" style="color:${meta.dark};">
+                    ${meta.isCenter ? `${stageMeta.short}・総奥義` : `${escapeHtml(dispSubj)}・${meta.scrollTitle}`}
+                  </span>
+                </div>
+                <!-- 件数バッジ -->
+                <span class="absolute -top-1.5 -right-1 text-[10px] font-black px-1.5 py-0.5 rounded-full border-2 border-slate-900 shadow"
+                      style="background-color:${count > 0 ? '#fbbf24' : '#64748b'}; color:${count > 0 ? '#0f172a' : '#ffffff'};">
+                  ${count}本
+                </span>
+              </div>
+              ${isActive ? `<span class="mt-0.5 text-[10px] font-black bg-amber-400 text-slate-950 px-2 py-0.2 rounded-full shadow">選択中 ▼</span>` : ''}
+            </button>
+          </div>`;
+      }).join('');
+    }
+
+    function renderSubjectPills() {
+      const stageItems = allOugi.filter(o => o.stage === currentStage);
+      const allBtn = `
+        <button onclick="selectSubject('all', false)" class="px-3 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${currentSubject === 'all' ? 'bg-slate-900 text-white border-slate-900' : 'bg-white hover:bg-slate-50 text-slate-700 border-slate-300'}">
+          すべて (${stageItems.length})
+        </button>`;
+
+      const subBtns = SUBJECT_ORDER.map(key => {
+        const meta = SUBJECT_META[key];
+        const dispName = key === '共通' ? '共通（総奥義）' : getDisplaySubjectName(key, currentStage);
+        const count = stageItems.filter(o => o.subjectKey === key).length;
+        const isAct = currentSubject === key;
+        return `
+          <button onclick="selectSubject('${key}', false)"
+                  style="${isAct ? `background-color:${meta.color}; border-color:${meta.color}; color:#ffffff;` : ''}"
+                  class="px-3 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${isAct ? 'shadow-sm' : 'bg-white hover:bg-slate-50 text-slate-700 border-slate-300'}">
+            ${escapeHtml(dispName)} (${count})
+          </button>`;
+      }).join('');
+
+      document.getElementById('subject-filter-pills').innerHTML = allBtn + subBtns;
+    }
+
+    function getFilteredItems() {
+      const kw = document.getElementById('filter-keyword').value.trim().toLowerCase();
+      return allOugi
+        .filter(o => o.stage === currentStage)
+        .filter(o => currentSubject === 'all' || o.subjectKey === currentSubject)
+        .filter(o => !kw || o.searchHay.includes(kw))
+        .sort((a, b) => {
+          const sa = SUBJECT_ORDER.indexOf(a.subjectKey);
+          const sb = SUBJECT_ORDER.indexOf(b.subjectKey);
+          if (sa !== sb) return sa - sb;
+          return a.order - b.order;
+        });
+    }
+
+    function renderLibrary() {
+      const items = getFilteredItems();
+      document.getElementById('result-count-badge').textContent = items.length;
+      const container = document.getElementById('ougi-cards-container');
+
+      if (items.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white border border-slate-200 rounded-2xl p-10 text-center">
+            <i class="fa-solid fa-scroll text-3xl text-slate-300 mb-3"></i>
+            <p class="font-bold text-slate-700 mb-1">該当する受験奥義が見つかりませんでした</p>
+            <p class="text-xs text-slate-500 mb-4">キーワードを消すか、「すべて」の教科タブに切り替えてみてください。</p>
+            <button onclick="document.getElementById('filter-keyword').value=''; selectSubject('all', false);" class="bg-amber-600 text-white text-xs font-bold px-4 py-2 rounded-lg cursor-pointer">絞り込みをリセット</button>
+          </div>`;
+        return;
+      }
+
+      const cardsHtml = items.map(item => {
+        const meta = SUBJECT_META[item.subjectKey] || SUBJECT_META['共通'];
+        const dispSubj = item.subjectKey === '共通' ? '共通奥義' : getDisplaySubjectName(item.subjectKey, item.stage);
+
+        return `
+          <article onclick="openDetailModal('${escapeAttr(item.id)}')" class="group bg-white border border-slate-200 hover:border-amber-400 rounded-2xl p-4 sm:p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between gap-3 cursor-pointer">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2.5">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="px-2.5 py-0.5 rounded-md border text-[11px] font-black ${meta.badgeBg}">${escapeHtml(dispSubj)}</span>
+                  <span class="bg-slate-100 text-slate-700 text-[11px] font-bold px-2 py-0.5 rounded-md">${escapeHtml(item.category)}</span>
+                </div>
+                <span class="text-[11px] font-black text-amber-700 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-full">${escapeHtml(item.level)}</span>
+              </div>
+
+              ${item.thumb.url ? `
+                <div class="mb-3 rounded-xl overflow-hidden border border-slate-200 bg-slate-50 aspect-[16/9]">
+                  <img src="${escapeAttr(item.thumb.url)}"
+                       onerror="${item.thumb.fallback ? `this.onerror=null;this.src='${escapeAttr(item.thumb.fallback)}';` : `this.parentElement.style.display='none';`}"
+                       alt="${escapeAttr(item.title)}"
+                       class="w-full h-full object-cover">
+                </div>` : ''}
+
+              <h3 class="font-black text-base sm:text-lg text-slate-900 group-hover:text-amber-800 leading-snug mb-2 transition">${escapeHtml(item.title)}</h3>
+
+              ${item.summary ? `
+                <div class="bg-amber-50/80 border-l-4 border-amber-500 rounded-r-xl px-3 py-2 mb-2.5">
+                  <p class="text-xs font-black text-amber-950 leading-snug"><i class="fa-solid fa-fire text-amber-600 mr-1"></i>${escapeHtml(item.summary)}</p>
+                </div>` : ''}
+
+              <p class="text-xs text-slate-600 leading-relaxed line-clamp-3">${escapeHtml(item.detail)}</p>
+            </div>
+
+            <div class="pt-3 border-t border-slate-100 space-y-2">
+              ${item.pdf.hasPdf ? `
+                <div class="grid grid-cols-2 gap-2">
+                  <a href="${escapeAttr(item.pdf.viewUrl)}" target="_blank" rel="noopener noreferrer"
+                     onclick="event.stopPropagation(); trackPdfClick('${escapeAttr(item.id)}', 'view')"
+                     class="flex items-center justify-center gap-1.5 bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs px-3 py-2.5 rounded-xl shadow-sm transition">
+                    <i class="fa-solid fa-file-pdf"></i><span>図解PDFを見る</span>
+                  </a>
+                  <a href="${escapeAttr(item.pdf.downloadUrl)}" target="_blank" rel="noopener noreferrer"
+                     onclick="event.stopPropagation(); trackPdfClick('${escapeAttr(item.id)}', 'download')"
+                     class="flex items-center justify-center gap-1.5 bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs px-3 py-2.5 rounded-xl shadow-sm transition">
+                    <i class="fa-solid fa-download"></i><span>PDF保存・印刷</span>
+                  </a>
+                </div>` : `
+                <div class="flex items-center justify-between gap-2 bg-slate-50 border border-dashed border-slate-300 rounded-xl px-3 py-2 text-[11px]">
+                  <span class="font-bold text-slate-500"><i class="fa-regular fa-clock mr-1"></i>図解PDFは順次追加予定</span>
+                  <span class="font-black text-amber-700 group-hover:underline">解説を詳しく読む →</span>
+                </div>`}
+            </div>
+          </article>`;
+      }).join('');
+
+      container.innerHTML = `<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">${cardsHtml}</div>`;
+    }
+
+    function trackPdfClick(id, action) {
+      const item = allOugi.find(o => o.id === id);
+      trackEvent('ougi_pdf_click', {
+        ougi_id: id,
+        stage: item ? item.stage : currentStage,
+        subject: item ? item.subjectKey : '',
+        action
+      });
+    }
+
+    function openDetailModal(id) {
+      const item = allOugi.find(o => o.id === id);
+      if (!item) return;
+      const meta = SUBJECT_META[item.subjectKey] || SUBJECT_META['共通'];
+      const dispSubj = item.subjectKey === '共通' ? '共通奥義' : getDisplaySubjectName(item.subjectKey, item.stage);
+
+      trackEvent('ougi_detail_view', { ougi_id: item.id, stage: item.stage, title: item.title });
+
+      document.getElementById('detail-modal-header').innerHTML = `
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-1.5 mb-1.5">
+            <span class="bg-slate-900 text-amber-300 text-[10px] font-black px-2 py-0.5 rounded">${escapeHtml(item.stage)}</span>
+            <span class="px-2 py-0.5 rounded border text-[11px] font-black ${meta.badgeBg}">${escapeHtml(dispSubj)}</span>
+            <span class="bg-slate-200 text-slate-700 text-[11px] font-bold px-2 py-0.5 rounded">${escapeHtml(item.category)}</span>
+            <span class="text-[11px] font-black text-amber-700">${escapeHtml(item.level)}</span>
+          </div>
+          <h2 class="font-black text-lg sm:text-xl text-slate-900 leading-snug">${escapeHtml(item.title)}</h2>
+        </div>
+        <button onclick="closeModal('detail-modal')" class="w-8 h-8 rounded-lg hover:bg-slate-200 text-slate-500 flex items-center justify-center shrink-0 cursor-pointer"><i class="fa-solid fa-xmark text-lg"></i></button>`;
+
+      document.getElementById('detail-modal-body').innerHTML = `
+        ${item.thumb.url ? `
+          <div class="rounded-xl overflow-hidden border border-slate-200 bg-slate-50">
+            <img src="${escapeAttr(item.thumb.url)}"
+                 onerror="${item.thumb.fallback ? `this.onerror=null;this.src='${escapeAttr(item.thumb.fallback)}';` : `this.parentElement.style.display='none';`}"
+                 alt="${escapeAttr(item.title)}" class="w-full h-auto block">
+          </div>` : ''}
+
+        ${item.summary ? `
+          <div class="bg-amber-50 border-2 border-amber-400 rounded-xl p-4">
+            <div class="text-[11px] font-black text-amber-800 mb-1"><i class="fa-solid fa-bolt mr-1"></i>この奥義の極意</div>
+            <p class="text-sm sm:text-base font-black text-slate-900">${escapeHtml(item.summary)}</p>
+          </div>` : ''}
+
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-1.5">
+          <div class="text-xs font-black text-slate-700"><i class="fa-solid fa-scroll mr-1 text-amber-600"></i>実践のコツ・使い方</div>
+          <p class="text-xs sm:text-sm text-slate-800 leading-relaxed whitespace-pre-line">${escapeHtml(item.detail)}</p>
+        </div>
+
+        ${item.comment ? `
+          <div class="flex items-center gap-3 bg-indigo-50 border border-indigo-200 rounded-xl p-3.5">
+            <img src="${CHAR_URLS.smile}" onerror="this.onerror=null;this.src='${CHAR_URLS.smileFallback}';" alt="プリント番長" class="w-11 h-11 rounded-xl border border-indigo-300 object-cover bg-white shrink-0">
+            <div class="text-xs text-indigo-950">
+              <span class="font-black text-indigo-700 block">番長からのアドバイス</span>
+              <span class="font-bold">${escapeHtml(item.comment)}</span>
+            </div>
+          </div>` : ''}
+
+        ${item.pdf.hasPdf ? `
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+            <a href="${escapeAttr(item.pdf.viewUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackPdfClick('${escapeAttr(item.id)}', 'modal_view')" class="flex items-center justify-center gap-2 bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm px-4 py-3 rounded-xl shadow transition">
+              <i class="fa-solid fa-file-pdf"></i><span>図解PDFを大きく開く</span><i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </a>
+            <a href="${escapeAttr(item.pdf.downloadUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackPdfClick('${escapeAttr(item.id)}', 'modal_download')" class="flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm px-4 py-3 rounded-xl shadow transition">
+              <i class="fa-solid fa-download"></i><span>PDFをダウンロード・印刷</span>
+            </a>
+          </div>` : `
+          <div class="bg-slate-100 border border-slate-300 rounded-xl p-3 text-center text-xs text-slate-600 font-bold">
+            <i class="fa-regular fa-clock mr-1"></i>こちらの図解PDFファイルは現在制作中です。右上の「この陣の要点シート印刷」から文字の要点一覧をA4印刷できます！
+          </div>`}`;
+
+      document.getElementById('detail-modal-footer').innerHTML = `
+        <span class="text-[11px] text-slate-400 font-bold">ID: ${escapeHtml(item.id)}</span>
+        <button onclick="closeModal('detail-modal')" class="px-5 py-2 rounded-xl text-xs font-bold bg-slate-200 hover:bg-slate-300 text-slate-700 cursor-pointer">閉じる</button>`;
+
+      document.getElementById('detail-modal').classList.remove('hidden');
+    }
+
+    function openPrintPreview() {
+      const items = getFilteredItems();
+      if (items.length === 0) {
+        alert('印刷対象の奥義がありません。');
+        return;
+      }
+      const stageMeta = STAGES.find(s => s.id === currentStage) || STAGES[0];
+      const subjLabel = currentSubject === 'all' ? '全教科まとめ' : getDisplaySubjectName(currentSubject, currentStage);
+      const today = new Date().toLocaleDateString('ja-JP');
+
+      const rowsHtml = items.map((item, idx) => {
+        const dispSubj = item.subjectKey === '共通' ? '共通' : getDisplaySubjectName(item.subjectKey, item.stage);
+        return `
+          <div class="print-avoid-break border border-slate-300 rounded-xl p-3 mb-2.5 bg-white">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <div class="flex items-center gap-1.5">
+                <span class="bg-slate-900 text-white text-[10px] font-black px-2 py-0.5 rounded">${idx + 1}</span>
+                <span class="border border-slate-400 text-[10px] font-black px-1.5 py-0.5 rounded">${escapeHtml(dispSubj)}</span>
+                <span class="font-black text-sm text-slate-900">${escapeHtml(item.title)}</span>
+              </div>
+              <span class="text-[10px] font-bold text-amber-800">${escapeHtml(item.level)}</span>
+            </div>
+            ${item.summary ? `<div class="text-xs font-black text-amber-900 bg-amber-50 border-l-4 border-amber-500 px-2.5 py-1 mb-1">極意：${escapeHtml(item.summary)}</div>` : ''}
+            <p class="text-[11px] text-slate-700 leading-snug">${escapeHtml(item.detail)}</p>
+          </div>`;
+      }).join('');
+
+      const html = `
+        <div>
+          <div class="flex items-center justify-between border-b-2 border-slate-900 pb-3 mb-4">
+            <div class="flex items-center gap-3">
+              <img src="${CHAR_URLS.smile}" onerror="this.onerror=null;this.src='${CHAR_URLS.smileFallback}';" alt="プリント番長" class="w-14 h-14 rounded-xl border-2 border-slate-900 object-cover bg-amber-50">
+              <div>
+                <div class="text-[10px] font-black tracking-widest text-amber-700">プリント番長｜番長の受験奥義（秘伝の書）</div>
+                <h1 class="text-xl font-black text-slate-900 leading-tight">${escapeHtml(stageMeta.label)}・要点まとめシート（${escapeHtml(subjLabel)}）</h1>
+                <p class="text-[11px] text-slate-600">〜 塾いらず！本当に使える「受験テクニック」を机の前に貼って覚えよう 〜</p>
+              </div>
+            </div>
+            <div class="text-right text-[11px] text-slate-600"><div>作成日：${today}</div><div>収録：${items.length}件</div></div>
+          </div>
+
+          ${rowsHtml}
+
+          <div class="print-avoid-break mt-5 pt-3 border-t-2 border-slate-300 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-2.5">
+              <img src="${CHAR_URLS.normal}" onerror="this.onerror=null;this.src='${CHAR_URLS.normalFallback}';" alt="プリント番長" class="w-10 h-10 rounded-lg border border-slate-300 object-cover">
+              <div class="text-[10px] text-slate-600 leading-snug">
+                <p class="font-black text-slate-900">このシートは無料学習サイト「プリント番長（番長の受験奥義）」で作成されました。</p>
+                <p>※ご家庭・個人の学習目的のみご利用いただけます。無断転載・再配布・商用販売等は禁止しています。</p>
+                <p class="text-slate-400">${OUGI_CONFIG.SITE_URL}</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <div class="text-right text-[9px] font-bold text-slate-600 leading-tight">図解PDFの<br>ダウンロードはこちら</div>
+              <div class="qr-target-box relative w-16 h-16 border border-slate-300 rounded p-0.5 bg-white flex items-center justify-center"></div>
+            </div>
+          </div>
+        </div>`;
+
+      document.getElementById('print-preview-stage').innerHTML = html;
+      document.getElementById('print-only-container').innerHTML = html;
+      renderQrWithFavicon('.qr-target-box', OUGI_CONFIG.SITE_URL);
+      trackEvent('ougi_print_click', { stage: currentStage, subject: currentSubject });
+      document.getElementById('print-preview-modal').classList.remove('hidden');
+    }
+
+    function renderQrWithFavicon(selector, url) {
+      if (typeof qrcode !== 'function') return;
+      document.querySelectorAll(selector).forEach(el => {
+        const qr = qrcode(0, 'H'); qr.addData(url); qr.make();
+        el.innerHTML = `<div class="relative w-full h-full flex items-center justify-center">${qr.createImgTag(3, 0).replace('<img ', '<img style="width:100%;height:100%;display:block;" ')}<img src="favicon.jpg" alt="" class="absolute w-4 h-4 rounded-sm border border-white bg-white object-cover shadow-sm"></div>`;
+      });
+    }
+
+    function closeModal(id) { document.getElementById(id).classList.add('hidden'); }
+    function escapeHtml(str) { return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;'); }
+    function escapeAttr(str) { return escapeHtml(str); }
+  </script>
+</body>
+</html>
