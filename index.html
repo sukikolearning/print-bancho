@@ -7,10 +7,10 @@
     <link rel="icon" type="image/jpeg" href="favicon.jpg">
     <link rel="apple-touch-icon" href="favicon.jpg">
     <link rel="canonical" href="https://sukikolearning.github.io/print-bancho/">
-    <meta name="description" content="塾いらずの無料学習プリントサイト「プリント番長」。小・中・高校生の英語・数学・国語・理科・社会の教科書解説PDFと練習問題（別冊解答付き）を無料ダウンロード！4択道場、英検クエスト、科学的勉強法「番長ラボ」、全国高校偏差値マップ、成長カルテ、大学羅針盤、番長のお悩み相談「知恵の木」も公開中。">
-    <meta name="keywords" content="プリント番長,無料学習プリント,中学生 練習問題 無料,定期テスト 対策 プリント,高校受験 対策,英検対策 無料,4択道場,番長ラボ,高校 偏差値 一覧,成長カルテ,大学羅針盤,知恵の木,お悩み相談">
+    <meta name="description" content="塾いらずの無料学習プリントサイト「プリント番長」。小・中・高校生の英語・数学・国語・理科・社会の教科書解説PDFと練習問題（別冊解答付き）を無料ダウンロード！4択道場、英検クエスト、科学的勉強法「番長ラボ」、全国高校偏差値マップ、成長カルテ、大学羅針盤、知恵の木、番長の受験奥義も公開中。">
+    <meta name="keywords" content="プリント番長,無料学習プリント,中学生 練習問題 無料,定期テスト 対策 プリント,高校受験 対策,英検対策 無料,4択道場,番長ラボ,高校 偏差値 一覧,成長カルテ,大学羅針盤,知恵の木,受験奥義">
     <meta property="og:title" content="プリント番長｜塾いらずの無料学習プリント・定期テスト＆受験・英検対策">
-    <meta property="og:description" content="教科書PDF＋レベル別無料問題＆別冊解答をダウンロード。4択道場、英検クエスト、番長ラボ、高校偏差値マップ、成長カルテ、大学羅針盤、知恵の木で自宅学習を徹底応援！">
+    <meta property="og:description" content="教科書PDF＋レベル別無料問題＆別冊解答をダウンロード。4択道場、英検クエスト、番長ラボ、高校偏差値マップ、成長カルテ、大学羅針盤、知恵の木、受験奥義で自宅学習を徹底応援！">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://sukikolearning.github.io/print-bancho/">
     <meta property="og:site_name" content="プリント番長">
@@ -33,7 +33,7 @@
       "name": "プリント番長",
       "alternateName": "塾いらずの無料学習プリント プリント番長",
       "url": "https://sukikolearning.github.io/print-bancho/",
-      "description": "おうちで学べる無料学習プリントサイト。教科書解説PDF、練習問題と別冊解答、4択道場クイズ、英検クエスト、科学的勉強法「番長ラボ」、全国高校偏差値マップ、成長カルテ、大学羅針盤、番長のお悩み相談「知恵の木」を提供。"
+      "description": "おうちで学べる無料学習プリントサイト。教科書解説PDF、練習問題と別冊解答、4択道場クイズ、英検クエスト、科学的勉強法「番長ラボ」、全国高校偏差値マップ、成長カルテ、大学羅針盤、知恵の木、番長の受験奥義を提供。"
     }
     </script>
 
@@ -47,6 +47,7 @@
         const KARTE_URL          = 'https://sukikolearning.github.io/print-bancho/karte.html';
         const DAIGAKU_URL        = 'https://sukikolearning.github.io/print-bancho/daigaku.html';
         const NAYAMI_URL         = 'https://sukikolearning.github.io/print-bancho/nayami.html';
+        const OUGI_URL           = 'https://sukikolearning.github.io/print-bancho/ougi.html';
         const REQUEST_API_URL    = 'https://script.google.com/macros/s/AKfycbxYHA0V3rguPS-y-rEkhv-ZvDKytg8DK2iVnoj2Bslz_r2NG0_2WFcq87dcCtEyRUNwkg/exec';
         const TOP_BANNER_IMAGE_URL = 'https://sukikolearning.github.io/print-bancho/banner_main.jpeg';
         const CHAR_IMG_NORMAL = 'https://drive.google.com/file/d/12e93yD6cXHQD6K_vnV5uenGF2eAnszU5/view?usp=drive_link';
@@ -77,7 +78,7 @@
                 <div>
                     <div class="flex items-center gap-2">
                         <span id="site-title-header" class="text-xl sm:text-2xl font-black tracking-tight text-indigo-900 leading-tight whitespace-nowrap">プリント番長</span>
-                        <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs px-2 py-0.5 rounded-md shadow-sm whitespace-nowrap">Ver.5.1</span>
+                        <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs px-2 py-0.5 rounded-md shadow-sm whitespace-nowrap">Ver.5.2</span>
                     </div>
                     <span class="text-xs text-indigo-600 font-bold whitespace-nowrap block">おうちで学べる、みんなの無料学習プリント</span>
                 </div>
@@ -91,11 +92,11 @@
                 <a id="nav-karte-link" href="#" class="px-2 py-1.5 rounded-lg hover:bg-emerald-50 hover:text-emerald-800 transition whitespace-nowrap flex items-center gap-1"><span>📈</span><span>成長カルテ</span></a>
                 <a id="nav-hennsachi-link" href="#" class="px-2 py-1.5 rounded-lg hover:bg-sky-50 hover:text-sky-700 transition whitespace-nowrap">高校偏差値</a>
                 <a id="nav-daigaku-link" href="#" class="px-2 py-1.5 rounded-lg hover:bg-violet-50 hover:text-indigo-700 transition whitespace-nowrap flex items-center gap-1"><span>🧭</span><span>大学羅針盤</span></a>
-                <a id="nav-nayami-link" href="#" class="px-2.5 py-1.5 rounded-lg hover:bg-emerald-50 text-emerald-800 bg-emerald-50/80 transition whitespace-nowrap flex items-center gap-1">
-                    <span>🌳</span><span>知恵の木</span><span class="bg-emerald-600 text-white text-[9px] px-1.5 py-0.2 rounded-full font-black">NEW</span>
+                <a id="nav-nayami-link" href="#" class="px-2 py-1.5 rounded-lg hover:bg-emerald-50 text-emerald-800 bg-emerald-50/80 transition whitespace-nowrap flex items-center gap-1"><span>🌳</span><span>知恵の木</span></a>
+                <a id="nav-ougi-link" href="#" class="px-2.5 py-1.5 rounded-lg hover:bg-amber-100 text-amber-900 bg-amber-50/90 transition whitespace-nowrap flex items-center gap-1">
+                    <span>📜</span><span>受験奥義</span><span class="bg-amber-600 text-white text-[9px] px-1.5 py-0.2 rounded-full font-black">NEW</span>
                 </a>
                 <a href="#faq" class="px-2 py-1.5 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition whitespace-nowrap hidden xl:inline">FAQ</a>
-                <a href="#request-section" class="px-2 py-1.5 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition whitespace-nowrap hidden xl:inline">リクエスト</a>
             </nav>
         </div>
     </header>
@@ -108,7 +109,7 @@
             </div>
         </section>
 
-        <!-- 上部 H1 キャッチ ＋ クイックショートカット ＋ 知恵の木導線 ＋ 今日の勉強トリビア -->
+        <!-- 上部 H1 キャッチ ＋ クイックショートカット ＋ 知恵の木＆受験奥義導線 ＋ 今日の勉強トリビア -->
         <section class="bg-white border-b border-slate-200 py-6 px-4 sm:px-6">
             <div class="max-w-6xl mx-auto space-y-4">
                 <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-5 text-center sm:text-left">
@@ -123,7 +124,7 @@
                             定期テスト・中学/高校/大学受験・英検に！<span class="text-indigo-600">塾いらずの無料学習プリント</span>「プリント番長」
                         </h1>
                         <p class="text-xs sm:text-sm text-slate-500 mt-1 leading-relaxed">
-                            教科書解説PDFと練習問題、英検RPG、4択クイズ、科学勉強法「番長ラボ」、高校偏差値マップ、成長カルテ、大学羅針盤、お悩み相談「知恵の木」を完全無料公開中！
+                            教科書解説PDFと練習問題、英検RPG、4択クイズ、科学勉強法「番長ラボ」、高校偏差値マップ、成長カルテ、大学羅針盤、知恵の木、受験奥義を完全無料公開中！
                         </p>
                     </div>
                 </div>
@@ -195,23 +196,42 @@
                     </a>
                 </div>
 
-                <!-- ★ NEW：番長のお悩み相談「知恵の木」導線バー ★ -->
-                <a id="top-nayami-link" href="#" class="bg-gradient-to-r from-emerald-800 via-teal-800 to-emerald-900 hover:from-emerald-700 hover:to-teal-800 border-2 border-emerald-400 text-white rounded-2xl px-4 py-3 flex items-center justify-between gap-3 shadow-sm hover:shadow transition group">
-                    <div class="flex items-center gap-3 min-w-0">
-                        <span class="w-10 h-10 rounded-xl bg-white/15 text-2xl flex items-center justify-center flex-shrink-0">🌳</span>
-                        <div class="min-w-0">
-                            <div class="flex flex-wrap items-center gap-1.5">
-                                <span class="bg-amber-400 text-slate-950 text-[10px] font-black px-2 py-0.5 rounded-full">NEW・匿名OK</span>
-                                <span class="font-black text-xs sm:text-sm text-amber-200">番長のお悩み相談「知恵の木」〜ひとりの悩みを、みんなの知恵に〜</span>
+                <!-- ★ 注目2大導線バー：知恵の木 ＋ 番長の受験奥義 ★ -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    <a id="top-nayami-link" href="#" class="bg-gradient-to-r from-emerald-800 via-teal-800 to-emerald-900 hover:from-emerald-700 hover:to-teal-800 border-2 border-emerald-400 text-white rounded-2xl px-4 py-3 flex items-center justify-between gap-3 shadow-sm hover:shadow transition group">
+                        <div class="flex items-center gap-3 min-w-0">
+                            <span class="w-10 h-10 rounded-xl bg-white/15 text-2xl flex items-center justify-center flex-shrink-0">🌳</span>
+                            <div class="min-w-0">
+                                <div class="flex flex-wrap items-center gap-1.5">
+                                    <span class="bg-amber-400 text-slate-950 text-[10px] font-black px-2 py-0.5 rounded-full">匿名OK</span>
+                                    <span class="font-black text-xs sm:text-sm text-amber-200 truncate">お悩み相談「知恵の木」</span>
+                                </div>
+                                <p class="text-[11px] text-emerald-100 truncate mt-0.5">勉強・進路・親子の悩みの解決ヒント＆匿名投稿！</p>
                             </div>
-                            <p class="text-[11px] text-emerald-100 truncate mt-0.5">「勉強しない」「進路がわからない」「親子の声かけ」…木の実を触って解決ヒントを見る＆悩みを匿名投稿！</p>
                         </div>
-                    </div>
-                    <span class="bg-white text-emerald-900 font-black text-xs px-3 py-1.5 rounded-xl shrink-0 hidden sm:inline-flex items-center gap-1 group-hover:bg-amber-300 transition">
-                        <span>知恵の木を見る</span>
-                        <i class="fa-solid fa-arrow-right text-[10px]"></i>
-                    </span>
-                </a>
+                        <span class="bg-white text-emerald-900 font-black text-xs px-3 py-1.5 rounded-xl shrink-0 inline-flex items-center gap-1 group-hover:bg-amber-300 transition">
+                            <span>開く</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </span>
+                    </a>
+
+                    <a id="top-ougi-link" href="#" class="bg-gradient-to-r from-slate-900 via-indigo-950 to-amber-950 hover:from-slate-800 hover:to-amber-900 border-2 border-amber-400 text-white rounded-2xl px-4 py-3 flex items-center justify-between gap-3 shadow-sm hover:shadow transition group">
+                        <div class="flex items-center gap-3 min-w-0">
+                            <span class="w-10 h-10 rounded-xl bg-white/15 text-2xl flex items-center justify-center flex-shrink-0">📜</span>
+                            <div class="min-w-0">
+                                <div class="flex flex-wrap items-center gap-1.5">
+                                    <span class="bg-amber-400 text-slate-950 text-[10px] font-black px-2 py-0.5 rounded-full">NEW・秘伝PDF</span>
+                                    <span class="font-black text-xs sm:text-sm text-amber-200 truncate">番長の受験奥義（秘伝の書）</span>
+                                </div>
+                                <p class="text-[11px] text-amber-100/90 truncate mt-0.5">中学・高校・大学受験の本番テクニックを図解PDFで伝授！</p>
+                            </div>
+                        </div>
+                        <span class="bg-amber-400 text-slate-950 font-black text-xs px-3 py-1.5 rounded-xl shrink-0 inline-flex items-center gap-1 group-hover:bg-white transition">
+                            <span>開く</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </span>
+                    </a>
+                </div>
 
                 <!-- 今日の勉強トリビア -->
                 <div id="daily-trivia-bar" class="bg-slate-50 border border-slate-200 rounded-2xl px-3.5 py-2.5 flex items-center justify-between gap-2.5 shadow-sm">
@@ -314,13 +334,13 @@
             </div>
         </section>
 
-        <!-- 特設学習・進路・お悩みツール -->
+        <!-- 特設学習・進路・お悩みツール（4段×2列＝全8ツール） -->
         <section class="py-14 bg-slate-50 border-b border-slate-200 px-4 sm:px-6 lg:px-8">
             <div class="max-w-5xl mx-auto">
                 <div class="text-center mb-8">
                     <span class="text-indigo-600 font-bold text-xs uppercase tracking-wider block mb-1">LEARNING &amp; CAREER TOOLS</span>
                     <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">プリント番長の無料学習・進路ツール</h2>
-                    <p class="text-xs sm:text-sm text-slate-500 mt-1">アプリ感覚のクイズ・科学勉強法から、高校・大学の志望校検索＆偏差値管理・お悩み相談まですべて登録不要！</p>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-1">アプリ感覚のクイズ・科学勉強法・受験奥義から、高校・大学の志望校検索＆偏差値管理・お悩み相談まですべて登録不要！</p>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -396,25 +416,30 @@
                         <div class="flex justify-end"><span class="inline-flex items-center gap-1.5 bg-indigo-50 group-hover:bg-indigo-600 text-indigo-700 group-hover:text-white border border-indigo-200 font-black text-xs px-4 py-2 rounded-xl transition"><span>大学を探す</span><i class="fa-solid fa-arrow-right text-[11px]"></i></span></div>
                     </a>
 
-                    <!-- ⑦ 番長のお悩み相談「知恵の木」（全幅カード） -->
-                    <a id="banner-nayami-link" href="#" class="md:col-span-2 group bg-white border-2 border-emerald-200 border-t-4 border-t-emerald-600 hover:border-emerald-400 rounded-2xl p-5 shadow-sm hover:shadow-md transition hover:-translate-y-0.5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <!-- ⑦ 番長のお悩み相談「知恵の木」 -->
+                    <a id="banner-nayami-link" href="#" class="group bg-white border border-emerald-200 border-t-4 border-t-emerald-600 hover:border-emerald-400 rounded-2xl p-5 shadow-sm hover:shadow-md transition hover:-translate-y-0.5 flex flex-col justify-between gap-4">
                         <div class="flex items-start gap-3.5">
                             <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl flex-shrink-0">🌳</div>
                             <div class="min-w-0 flex-1">
-                                <div class="flex flex-wrap items-center gap-1.5 mb-1">
-                                    <span class="bg-emerald-600 text-white text-[10px] font-black px-2 py-0.5 rounded-full">NEW</span>
-                                    <span class="bg-amber-50 text-amber-800 border border-amber-200 text-[10px] font-black px-2 py-0.5 rounded-full">匿名投稿 ＆ A4印刷対応</span>
-                                </div>
-                                <h3 class="text-base sm:text-lg font-black text-slate-900 group-hover:text-emerald-700 transition">番長のお悩み相談「知恵の木」｜ひとりの悩みを、みんなの知恵に。</h3>
-                                <p class="text-xs text-slate-600 mt-1 leading-relaxed">勉強しない・進路がわからない・親子の接し方など、みんなの悩みが実になって育つ大きな木！実を触ると解決策とアクションプランが見つかります。</p>
+                                <div class="flex flex-wrap items-center gap-1.5 mb-1"><span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-black px-2 py-0.5 rounded-full">匿名投稿 ＆ A4印刷</span><span class="text-[11px] font-bold text-slate-400">お悩み解決ライブラリ</span></div>
+                                <h3 class="text-base sm:text-lg font-black text-slate-900 group-hover:text-emerald-700 transition">お悩み相談「知恵の木」</h3>
+                                <p class="text-xs text-slate-600 mt-1 leading-relaxed">勉強しない・進路の不安・親子の声かけなど、みんなの悩みが実になる知恵の木で解決ヒントを発見！</p>
                             </div>
                         </div>
-                        <div class="flex justify-end shrink-0">
-                            <span class="inline-flex items-center gap-1.5 bg-emerald-600 group-hover:bg-emerald-700 text-white font-black text-xs px-5 py-2.5 rounded-xl shadow-sm transition">
-                                <span>知恵の木を開く</span>
-                                <i class="fa-solid fa-arrow-right text-[11px]"></i>
-                            </span>
+                        <div class="flex justify-end"><span class="inline-flex items-center gap-1.5 bg-emerald-50 group-hover:bg-emerald-600 text-emerald-800 group-hover:text-white border border-emerald-200 font-black text-xs px-4 py-2 rounded-xl transition"><span>知恵の木を開く</span><i class="fa-solid fa-arrow-right text-[11px]"></i></span></div>
+                    </a>
+
+                    <!-- ⑧ 番長の受験奥義（秘伝の書） -->
+                    <a id="banner-ougi-link" href="#" class="group bg-white border border-amber-300 border-t-4 border-t-amber-600 hover:border-amber-500 rounded-2xl p-5 shadow-sm hover:shadow-md transition hover:-translate-y-0.5 flex flex-col justify-between gap-4">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center text-2xl flex-shrink-0">📜</div>
+                            <div class="min-w-0 flex-1">
+                                <div class="flex flex-wrap items-center gap-1.5 mb-1"><span class="bg-amber-600 text-white text-[10px] font-black px-2 py-0.5 rounded-full">NEW</span><span class="bg-amber-50 text-amber-800 border border-amber-200 text-[10px] font-black px-2 py-0.5 rounded-full">中学・高校・大学受験別</span></div>
+                                <h3 class="text-base sm:text-lg font-black text-slate-900 group-hover:text-amber-700 transition">番長の受験奥義（秘伝の書）</h3>
+                                <p class="text-xs text-slate-600 mt-1 leading-relaxed">塾いらず！テスト本番で本当に使える5教科＋共通の受験テクニックを図解PDFで無料伝授！</p>
+                            </div>
                         </div>
+                        <div class="flex justify-end"><span class="inline-flex items-center gap-1.5 bg-amber-50 group-hover:bg-amber-600 text-amber-900 group-hover:text-white border border-amber-200 font-black text-xs px-4 py-2 rounded-xl transition"><span>奥義を見る</span><i class="fa-solid fa-arrow-right text-[11px]"></i></span></div>
                     </a>
                 </div>
             </div>
@@ -457,7 +482,6 @@
                 </div>
             </div>
         </section>
-
         <!-- 自宅学習おすすめプリンター紹介セクション -->
         <section id="printer" class="py-16 bg-gradient-to-b from-indigo-50/60 via-white to-slate-50 border-b border-slate-200">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -668,8 +692,8 @@
                         <p>小学生・中学生・高校生向けの重要単元を厳選し、教科書レベルの基礎から偏差値60以上を目指す応用問題まで無料PDFで公開しています。問題プリントと解答・解説が別冊になっているため、家庭学習での丸つけやテスト直前の反復演習に最適です。</p>
                     </div>
                     <div class="bg-white rounded-2xl border border-slate-200 p-5">
-                        <h3 class="font-extrabold text-slate-900 mb-2 flex items-center"><i class="fa-solid fa-bolt text-amber-500 mr-2"></i> 道場・英検・ラボ・進路ツール・知恵の木</h3>
-                        <p>スキマ時間には主要5教科4,200問の「4択道場」や、英検5級〜準2級プラス（計2,570問）対応の「英検クエスト」、最新研究に基づく「番長ラボ」が無料で利用可能。さらに「高校偏差値マップ」「成長カルテ」「大学羅針盤」、勉強や進路の悩みを共有・印刷できる「知恵の木」もご活用いただけます。</p>
+                        <h3 class="font-extrabold text-slate-900 mb-2 flex items-center"><i class="fa-solid fa-bolt text-amber-500 mr-2"></i> 道場・英検・ラボ・進路・知恵の木・受験奥義</h3>
+                        <p>スキマ時間には主要5教科4,200問の「4択道場」や、英検5級〜準2級プラス（計2,570問）対応の「英検クエスト」、科学的勉強法「番長ラボ」が無料で利用可能。さらに「高校偏差値マップ」「成長カルテ」「大学羅針盤」「知恵の木」、テスト本番の解き方をまとめた「番長の受験奥義」もご活用いただけます。</p>
                     </div>
                 </div>
             </div>
@@ -691,8 +715,10 @@
                 <a id="foot-karte" href="#" class="hover:text-emerald-300">📈 成長カルテ</a>
                 <a id="foot-daigaku" href="#" class="hover:text-sky-300">🧭 大学羅針盤</a>
                 <a id="foot-nayami" href="#" class="hover:text-emerald-300">🌳 知恵の木</a>
+                <a id="foot-ougi" href="#" class="hover:text-amber-300">📜 受験奥義</a>
                 <a href="#printer" class="hover:text-white">🖨️ おすすめプリンター</a>
-                <button type="button" onclick="openPrivacyModal()" class="hover:text-white underline decoration-slate-600">プライバシーポリシー・広告表記</button>
+                <a href="privacy.html" class="text-slate-200 hover:text-white underline decoration-slate-500">運営者情報・プライバシーポリシー</a>
+                <button type="button" onclick="openPrivacyModal()" class="hover:text-white underline decoration-slate-600">広告表記・免責（簡易表示）</button>
             </div>
             <p class="text-xs text-slate-500 text-center md:text-left">&copy; プリント番長 All Rights Reserved. 塾に通わなくても学べる無料プリント教材.</p>
         </div>
@@ -723,9 +749,10 @@
             </div>
             <div class="space-y-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
                 <div><h4 class="font-bold text-slate-900 mb-1">1. アクセス解析ツールについて</h4><p>当サイト「プリント番長」では、サイトの利用状況の把握とサービス品質向上のため、Googleによるアクセス解析ツール「Googleアナリティクス（GA4）」および「Googleタグマネージャー（GTM）」を利用しています。トラフィックデータの収集のためにCookieが使用されますが、このデータは匿名で収集されており、個人を特定するものではありません。Cookieを無効にすることで収集を拒否することも可能です。</p></div>
-                <div><h4 class="font-bold text-slate-900 mb-1">2. アフィリエイトプログラム・広告表記について</h4><p>当サイトは、Amazonアソシエイト・プログラム、楽天アフィリエイト、Yahoo!ショッピング等の各種アフィリエイトプログラム（もしもアフィリエイト等を含む）に参加し、適格販売により紹介料を得る場合があります。紹介リンクには「PR」等の広告表記を行っております。</p></div>
+                <div><h4 class="font-bold text-slate-900 mb-1">2. アフィリエイトプログラム・広告表記について</h4><p>当サイトは、もしもアフィリエイト等を通じて、楽天アフィリエイト、Yahoo!ショッピング等の各種アフィリエイトプログラムに参加しています。Amazonのアソシエイトとして、プリント番長は適格販売により収入を得ています。紹介リンクには「PR」等の広告表記を行っております。</p></div>
                 <div><h4 class="font-bold text-slate-900 mb-1">3. ブラウザ保存データ・お問い合わせ・お悩み投稿について</h4><p>「4択道場」「英検クエスト」「成長カルテ」「大学羅針盤」「知恵の木」の学習履歴や偏差値記録・志望校リスト・参考になった履歴は、ご利用者のブラウザ内（localStorage）に保存されます。リクエストや知恵の木フォームから送信された内容は、教材改善・匿名公開ナレッジの作成目的のみに利用いたします。</p></div>
                 <div><h4 class="font-bold text-slate-900 mb-1">4. 免責事項</h4><p>当サイトからリンクやバナーなどによって他のサイトへ移動された場合、移動先サイトで提供される情報、商品価格・在庫・サービス等について一切の責任を負いません。学習プリント・偏差値情報等については正確性に配慮して作成しておりますが、最新の入試要項・出題基準等は必ず公的機関や各公式サイトをご確認のうえご活用ください。</p></div>
+                <div class="pt-2"><a href="privacy.html" class="inline-flex items-center gap-1.5 text-indigo-700 font-bold hover:underline"><span>📄 運営者情報・プライバシーポリシー全文ページを開く</span><i class="fa-solid fa-arrow-right text-xs"></i></a></div>
             </div>
             <div class="mt-6 text-center"><button type="button" onclick="closePrivacyModal()" class="bg-slate-900 hover:bg-slate-800 text-white font-bold px-8 py-2.5 rounded-xl text-sm transition">閉じる</button></div>
         </div>
@@ -841,6 +868,7 @@
             ['nav-karte-link', 'top-karte-link', 'banner-karte-link', 'foot-karte'].forEach(id => { const el = document.getElementById(id); if (el) el.href = KARTE_URL; });
             ['nav-daigaku-link', 'top-daigaku-link', 'banner-daigaku-link', 'foot-daigaku'].forEach(id => { const el = document.getElementById(id); if (el) el.href = DAIGAKU_URL; });
             ['nav-nayami-link', 'top-nayami-link', 'banner-nayami-link', 'foot-nayami'].forEach(id => { const el = document.getElementById(id); if (el) el.href = NAYAMI_URL; });
+            ['nav-ougi-link', 'top-ougi-link', 'banner-ougi-link', 'foot-ougi'].forEach(id => { const el = document.getElementById(id); if (el) el.href = OUGI_URL; });
         }
 
         function parseGrade(raw) {
