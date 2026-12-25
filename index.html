@@ -39,20 +39,20 @@
 
     <!-- 固定の設定値 -->
     <script>
-        const SPREADSHEET_ID = '17HijRPzcvCQKrCTjwrlR0BwkqeNGCFrGJRGiwWFlG2k';
-        const HENNSACHI_PAGE_URL = 'https://sukikolearning.github.io/print-bancho/hensachi.html';
-        const QUIZ_DOJO_URL      = 'https://sukikolearning.github.io/print-bancho/dojo.html';
-        const EIKEN_QUEST_URL    = 'https://sukikolearning.github.io/print-bancho/eiken.html';
-        const LAB_URL            = 'https://sukikolearning.github.io/print-bancho/lab.html';
-        const KARTE_URL          = 'https://sukikolearning.github.io/print-bancho/karte.html';
-        const DAIGAKU_URL        = 'https://sukikolearning.github.io/print-bancho/daigaku.html';
-        const NAYAMI_URL         = 'https://sukikolearning.github.io/print-bancho/nayami.html';
-        const OUGI_URL           = 'https://sukikolearning.github.io/print-bancho/ougi.html';
-        const REQUEST_API_URL    = 'https://script.google.com/macros/s/AKfycbxYHA0V3rguPS-y-rEkhv-ZvDKytg8DK2iVnoj2Bslz_r2NG0_2WFcq87dcCtEyRUNwkg/exec';
+        const SPREADSHEET_ID       = '17HijRPzcvCQKrCTjwrlR0BwkqeNGCFrGJRGiwWFlG2k';
+        const HENNSACHI_PAGE_URL   = 'https://sukikolearning.github.io/print-bancho/hensachi.html';
+        const QUIZ_DOJO_URL        = 'https://sukikolearning.github.io/print-bancho/dojo.html';
+        const EIKEN_QUEST_URL      = 'https://sukikolearning.github.io/print-bancho/eiken.html';
+        const LAB_URL              = 'https://sukikolearning.github.io/print-bancho/lab.html';
+        const KARTE_URL            = 'https://sukikolearning.github.io/print-bancho/karte.html';
+        const DAIGAKU_URL          = 'https://sukikolearning.github.io/print-bancho/daigaku.html';
+        const NAYAMI_URL           = 'https://sukikolearning.github.io/print-bancho/nayami.html';
+        const OUGI_URL             = 'https://sukikolearning.github.io/print-bancho/ougi.html';
+        const REQUEST_API_URL      = 'https://script.google.com/macros/s/AKfycbxYHA0V3rguPS-y-rEkhv-ZvDKytg8DK2iVnoj2Bslz_r2NG0_2WFcq87dcCtEyRUNwkg/exec';
         const TOP_BANNER_IMAGE_URL = 'https://sukikolearning.github.io/print-bancho/banner_main.jpeg';
-        const CHAR_IMG_NORMAL = 'https://drive.google.com/file/d/12e93yD6cXHQD6K_vnV5uenGF2eAnszU5/view?usp=drive_link';
-        const CHAR_IMG_HAPPY  = 'https://drive.google.com/file/d/1Z9N0QfPzCWQ4aMkiIafPK5Q6LiQmqeRO/view?usp=drive_link';
-        const CHAR_IMG_JUMP   = 'https://drive.google.com/file/d/10XKcxDLA4a_wv16ZJ5E_cve_Po1GvoEj/view?usp=drive_link';
+        const CHAR_IMG_NORMAL      = 'https://drive.google.com/file/d/12e93yD6cXHQD6K_vnV5uenGF2eAnszU5/view?usp=drive_link';
+        const CHAR_IMG_HAPPY       = 'https://drive.google.com/file/d/1Z9N0QfPzCWQ4aMkiIafPK5Q6LiQmqeRO/view?usp=drive_link';
+        const CHAR_IMG_JUMP        = 'https://drive.google.com/file/d/10XKcxDLA4a_wv16ZJ5E_cve_Po1GvoEj/view?usp=drive_link';
     </script>
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -482,6 +482,7 @@
                 </div>
             </div>
         </section>
+
         <!-- 自宅学習おすすめプリンター紹介セクション -->
         <section id="printer" class="py-16 bg-gradient-to-b from-indigo-50/60 via-white to-slate-50 border-b border-slate-200">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -759,34 +760,195 @@
     </div>
 
     <script>
+        // ============================================================
+        // 1. マスタ・定数・状態管理
+        // ============================================================
         const SUBJECT_MASTER = {
-            english: { key: 'english', name: '英語', icon: 'fa-globe', order: 1, activeBtn: 'bg-emerald-600 text-white border-emerald-700 shadow-sm ring-2 ring-emerald-200', idleBtn: 'bg-emerald-50/80 text-emerald-800 border-emerald-200 hover:bg-emerald-100', activeIcon: 'text-white', idleIcon: 'text-emerald-600', unitBadge: 'bg-emerald-100 text-emerald-700 border border-emerald-200', cardHover: 'hover:border-emerald-300' },
-            math: { key: 'math', name: '数学', icon: 'fa-calculator', order: 2, activeBtn: 'bg-rose-600 text-white border-rose-700 shadow-sm ring-2 ring-rose-200', idleBtn: 'bg-rose-50/80 text-rose-800 border-rose-200 hover:bg-rose-100', activeIcon: 'text-white', idleIcon: 'text-rose-600', unitBadge: 'bg-rose-100 text-rose-700 border border-rose-200', cardHover: 'hover:border-rose-300' },
-            japanese: { key: 'japanese', name: '国語', icon: 'fa-book', order: 3, activeBtn: 'bg-blue-600 text-white border-blue-700 shadow-sm ring-2 ring-blue-200', idleBtn: 'bg-blue-50/80 text-blue-800 border-blue-200 hover:bg-blue-100', activeIcon: 'text-white', idleIcon: 'text-blue-600', unitBadge: 'bg-blue-100 text-blue-700 border border-blue-200', cardHover: 'hover:border-blue-300' },
-            science: { key: 'science', name: '理科', icon: 'fa-flask', order: 4, activeBtn: 'bg-purple-600 text-white border-purple-700 shadow-sm ring-2 ring-purple-200', idleBtn: 'bg-purple-50/80 text-purple-800 border-purple-200 hover:bg-purple-100', activeIcon: 'text-white', idleIcon: 'text-purple-600', unitBadge: 'bg-purple-100 text-purple-700 border border-purple-200', cardHover: 'hover:border-purple-300' },
-            society: { key: 'society', name: '社会', icon: 'fa-landmark', order: 5, activeBtn: 'bg-yellow-400 text-slate-900 border-yellow-500 shadow-sm ring-2 ring-yellow-200', idleBtn: 'bg-yellow-50/90 text-yellow-900 border-yellow-300 hover:bg-yellow-100', activeIcon: 'text-slate-900', idleIcon: 'text-yellow-600', unitBadge: 'bg-yellow-100 text-yellow-800 border border-yellow-300', cardHover: 'hover:border-yellow-400' }
+            english:  { key: 'english',  name: '英語', icon: 'fa-globe',      order: 1, activeBtn: 'bg-emerald-600 text-white border-emerald-700 shadow-sm ring-2 ring-emerald-200', idleBtn: 'bg-emerald-50/80 text-emerald-800 border-emerald-200 hover:bg-emerald-100', activeIcon: 'text-white',     idleIcon: 'text-emerald-600', unitBadge: 'bg-emerald-100 text-emerald-700 border border-emerald-200', cardHover: 'hover:border-emerald-300' },
+            math:     { key: 'math',     name: '数学', icon: 'fa-calculator', order: 2, activeBtn: 'bg-rose-600 text-white border-rose-700 shadow-sm ring-2 ring-rose-200',          idleBtn: 'bg-rose-50/80 text-rose-800 border-rose-200 hover:bg-rose-100',             activeIcon: 'text-white',     idleIcon: 'text-rose-600',    unitBadge: 'bg-rose-100 text-rose-700 border border-rose-200',          cardHover: 'hover:border-rose-300' },
+            japanese: { key: 'japanese', name: '国語', icon: 'fa-book',       order: 3, activeBtn: 'bg-blue-600 text-white border-blue-700 shadow-sm ring-2 ring-blue-200',          idleBtn: 'bg-blue-50/80 text-blue-800 border-blue-200 hover:bg-blue-100',             activeIcon: 'text-white',     idleIcon: 'text-blue-600',    unitBadge: 'bg-blue-100 text-blue-700 border border-blue-200',          cardHover: 'hover:border-blue-300' },
+            science:  { key: 'science',  name: '理科', icon: 'fa-flask',      order: 4, activeBtn: 'bg-purple-600 text-white border-purple-700 shadow-sm ring-2 ring-purple-200',    idleBtn: 'bg-purple-50/80 text-purple-800 border-purple-200 hover:bg-purple-100',     activeIcon: 'text-white',     idleIcon: 'text-purple-600',  unitBadge: 'bg-purple-100 text-purple-700 border border-purple-200',    cardHover: 'hover:border-purple-300' },
+            society:  { key: 'society',  name: '社会', icon: 'fa-landmark',   order: 5, activeBtn: 'bg-yellow-400 text-slate-900 border-yellow-500 shadow-sm ring-2 ring-yellow-200', idleBtn: 'bg-yellow-50/90 text-yellow-900 border-yellow-300 hover:bg-yellow-100',    activeIcon: 'text-slate-900', idleIcon: 'text-yellow-600',  unitBadge: 'bg-yellow-100 text-yellow-800 border border-yellow-300',    cardHover: 'hover:border-yellow-400' }
         };
         const DEFAULT_SUB_STYLE = { icon: 'fa-book', order: 99, activeBtn: 'bg-indigo-600 text-white border-indigo-700 shadow-sm', idleBtn: 'bg-slate-100 text-slate-600 border-slate-200 hover:bg-slate-200', activeIcon: 'text-white', idleIcon: 'text-slate-500', unitBadge: 'bg-indigo-100 text-indigo-700 border border-indigo-200', cardHover: 'hover:border-indigo-300' };
-        const TARGET_SHEETS = [{ name: '英語', key: 'english' }, { name: '数学', key: 'math' }, { name: '国語', key: 'japanese' }, { name: '理科', key: 'science' }, { name: '社会', key: 'society' }];
-        const LEVEL_CONFIG = { '基礎': { badge: 'bg-emerald-50 text-emerald-700 border-emerald-200', order: 1 }, '標準': { badge: 'bg-sky-50 text-sky-700 border-sky-200', order: 2 }, '応用': { badge: 'bg-purple-50 text-purple-700 border-purple-200', order: 3 } };
+        const TARGET_SHEETS = [
+            { name: '英語', key: 'english' },
+            { name: '数学', key: 'math' },
+            { name: '国語', key: 'japanese' },
+            { name: '理科', key: 'science' },
+            { name: '社会', key: 'society' }
+        ];
+        const LEVEL_CONFIG = {
+            '基礎': { badge: 'bg-emerald-50 text-emerald-700 border-emerald-200', order: 1 },
+            '標準': { badge: 'bg-sky-50 text-sky-700 border-sky-200',             order: 2 },
+            '応用': { badge: 'bg-purple-50 text-purple-700 border-purple-200',    order: 3 }
+        };
+        const CIRCLED_NUMS = ['①','②','③','④','⑤','⑥','⑦','⑧','⑨','⑩','⑪','⑫'];
 
-        let allGroupedUnits = [], allFaqs = [], availableGrades = [], availableSubjects = [], currentGrade = '', currentSubject = '';
-        let labTriviaList = [{ id: 'LAB-001', title: '教科書を閉じて思い出す方が記憶に定着する！', summary: '何度も読み返すより思い出す練習（想起練習）が効果的です' }];
-        let currentTriviaIdx = 0;
+        let allGroupedUnits   = [];
+        let allFaqs           = [];
+        let availableGrades   = [];
+        let availableSubjects = [];
+        let currentGrade      = '';
+        let currentSubject    = '';
+        let labTriviaList     = [{ id: 'LAB-001', title: '教科書を閉じて思い出す方が記憶に定着する！', summary: '何度も読み返すより思い出す練習（想起練習）が効果的です' }];
+        let currentTriviaIdx  = 0;
 
+        // ============================================================
+        // 2. 汎用ヘルパー・アナリティクス・画像/外部リンク初期化
+        // ============================================================
+        function escapeAttr(str) {
+            return String(str || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        }
+        function toCircledNum(n) {
+            return CIRCLED_NUMS[n - 1] || `(${n})`;
+        }
+        function cleanUrl(val) {
+            if (!val) return '';
+            const str = String(val).trim();
+            if (str === '-' || str === 'ー' || str === '―' || str === '－') return '';
+            return (str.startsWith('http://') || str.startsWith('https://')) ? str : '';
+        }
+
+        function trackTriviaClick() {
+            try {
+                if (typeof gtag !== 'function') return;
+                const item = labTriviaList[currentTriviaIdx];
+                gtag('event', 'trivia_click', {
+                    article_id: item ? item.id : '',
+                    article_title: item ? item.title.slice(0, 80) : ''
+                });
+            } catch (e) {}
+        }
+        function trackPrinterClick(modelName, mallName) {
+            try {
+                if (typeof gtag !== 'function') return;
+                gtag('event', 'printer_click', { printer_model: modelName, shop_mall: mallName });
+            } catch (e) {}
+        }
+        function trackPdfClick(el) {
+            try {
+                if (typeof gtag !== 'function' || !el) return;
+                gtag('event', 'pdf_click', {
+                    pdf_name:    (el.getAttribute('data-pdf-name') || '').slice(0, 100),
+                    pdf_grade:   (el.getAttribute('data-pdf-grade') || '').slice(0, 40),
+                    pdf_subject: (el.getAttribute('data-pdf-subject') || '').slice(0, 40),
+                    pdf_type:    (el.getAttribute('data-pdf-type') || '').slice(0, 40)
+                });
+            } catch (e) {}
+        }
+
+        function getDriveImageCandidates(rawUrl) {
+            if (!rawUrl || typeof rawUrl !== 'string') return [];
+            const trimmed = rawUrl.trim();
+            if (!trimmed) return [];
+            const match = trimmed.match(/\/d\/([a-zA-Z0-9_-]+)/) || trimmed.match(/id=([a-zA-Z0-9_-]+)/);
+            if (match && match[1]) {
+                const id = match[1];
+                return [
+                    `https://lh3.googleusercontent.com/d/${id}`,
+                    `https://drive.google.com/thumbnail?id=${id}&sz=w2000`,
+                    `https://lh4.googleusercontent.com/d/${id}`,
+                    `https://drive.google.com/uc?export=view&id=${id}`
+                ];
+            }
+            return trimmed.startsWith('http') ? [trimmed] : [];
+        }
+        function handleImgFallback(imgEl, failMode = 'hide-wrap') {
+            const rawList = imgEl.getAttribute('data-fallbacks');
+            if (rawList) {
+                const candidates = rawList.split('|');
+                const nextIdx = Number(imgEl.getAttribute('data-fb-idx') || '0') + 1;
+                if (nextIdx < candidates.length) {
+                    imgEl.setAttribute('data-fb-idx', String(nextIdx));
+                    imgEl.src = candidates[nextIdx];
+                    return;
+                }
+            }
+            if (failMode === 'hide-banner') {
+                const s = document.getElementById('hero-banner-section');
+                if (s) s.classList.add('hidden');
+            } else if (failMode === 'hide-wrap') {
+                if (imgEl.parentElement) imgEl.parentElement.classList.add('hidden');
+            } else {
+                imgEl.style.display = 'none';
+            }
+        }
+        function setImgWithFallback(imgEl, rawUrl, wrapEl = null) {
+            const candidates = getDriveImageCandidates(rawUrl);
+            if (candidates.length > 0 && imgEl) {
+                imgEl.setAttribute('data-fallbacks', candidates.join('|'));
+                imgEl.setAttribute('data-fb-idx', '0');
+                imgEl.src = candidates[0];
+                if (wrapEl) wrapEl.classList.remove('hidden');
+                return true;
+            }
+            return false;
+        }
+
+        function setupTopBanner() {
+            setImgWithFallback(
+                document.getElementById('hero-banner-img'),
+                typeof TOP_BANNER_IMAGE_URL !== 'undefined' ? TOP_BANNER_IMAGE_URL : '',
+                document.getElementById('hero-banner-section')
+            );
+        }
+        function setupCharacterImages() {
+            setImgWithFallback(document.getElementById('char-normal-img'), typeof CHAR_IMG_NORMAL !== 'undefined' ? CHAR_IMG_NORMAL : '', document.getElementById('char-normal-wrap'));
+            setImgWithFallback(document.getElementById('char-happy-img'),  typeof CHAR_IMG_HAPPY  !== 'undefined' ? CHAR_IMG_HAPPY  : '', document.getElementById('char-happy-wrap'));
+            const jumpUrl = typeof CHAR_IMG_JUMP !== 'undefined' ? CHAR_IMG_JUMP : '';
+            setImgWithFallback(document.getElementById('char-jump-img'), jumpUrl, document.getElementById('char-jump-wrap'));
+            if (!setImgWithFallback(document.getElementById('modal-char-img'), jumpUrl)) {
+                const img = document.getElementById('modal-char-img');
+                const fb  = document.getElementById('modal-fallback-icon');
+                if (img) img.style.display = 'none';
+                if (fb)  fb.style.display  = 'flex';
+            }
+        }
+        function setupExternalLinks() {
+            const hennsachiUrl = (typeof HENNSACHI_PAGE_URL !== 'undefined' && HENNSACHI_PAGE_URL.trim() !== '') ? HENNSACHI_PAGE_URL.trim() : '#';
+            const linkGroups = [
+                [hennsachiUrl,    ['nav-hennsachi-link', 'top-hennsachi-link', 'banner-hennsachi-link', 'foot-hensachi']],
+                [QUIZ_DOJO_URL,   ['nav-dojo-link',      'top-dojo-link',      'banner-dojo-link',      'foot-dojo']],
+                [EIKEN_QUEST_URL, ['nav-eiken-link',     'top-eiken-link',     'banner-eiken-link',     'foot-eiken']],
+                [LAB_URL,         ['nav-lab-link',       'top-lab-link',       'banner-lab-link',       'foot-lab']],
+                [KARTE_URL,       ['nav-karte-link',     'top-karte-link',     'banner-karte-link',     'foot-karte']],
+                [DAIGAKU_URL,     ['nav-daigaku-link',   'top-daigaku-link',   'banner-daigaku-link',   'foot-daigaku']],
+                [NAYAMI_URL,      ['nav-nayami-link',    'top-nayami-link',    'banner-nayami-link',    'foot-nayami']],
+                [OUGI_URL,        ['nav-ougi-link',      'top-ougi-link',      'banner-ougi-link',      'foot-ougi']]
+            ];
+            linkGroups.forEach(([url, ids]) => {
+                ids.forEach(id => {
+                    const el = document.getElementById(id);
+                    if (el) el.href = url;
+                });
+            });
+        }
+
+        // ============================================================
+        // 3. 今日の勉強トリビア
+        // ============================================================
         function getTodayTriviaIndex(len) {
             if (len <= 1) return 0;
-            const jst = new Date(Date.now() + 9 * 60 * 60 * 1000);
+            const jst  = new Date(Date.now() + 9 * 60 * 60 * 1000);
             const seed = jst.getUTCFullYear() * 372 + (jst.getUTCMonth() + 1) * 31 + jst.getUTCDate();
             return (seed * 17 + 5) % len;
         }
         function renderTriviaBar(idx) {
             if (!labTriviaList || !labTriviaList.length) return;
             currentTriviaIdx = ((idx % labTriviaList.length) + labTriviaList.length) % labTriviaList.length;
-            const item = labTriviaList[currentTriviaIdx], targetUrl = `${LAB_URL}?id=${encodeURIComponent(item.id)}`;
-            const linkEl = document.getElementById('daily-trivia-link'), moreEl = document.getElementById('daily-trivia-more'), textEl = document.getElementById('daily-trivia-text');
-            if (linkEl) linkEl.href = targetUrl; if (moreEl) moreEl.href = targetUrl;
-            if (textEl) { const line = item.summary ? `${item.title}｜${item.summary}` : item.title; textEl.textContent = line; textEl.title = line; }
+            const item      = labTriviaList[currentTriviaIdx];
+            const targetUrl = `${LAB_URL}?id=${encodeURIComponent(item.id)}`;
+            const linkEl    = document.getElementById('daily-trivia-link');
+            const moreEl    = document.getElementById('daily-trivia-more');
+            const textEl    = document.getElementById('daily-trivia-text');
+            if (linkEl) linkEl.href = targetUrl;
+            if (moreEl) moreEl.href = targetUrl;
+            if (textEl) {
+                const line = item.summary ? `${item.title}｜${item.summary}` : item.title;
+                textEl.textContent = line;
+                textEl.title = line;
+            }
         }
         function pickNextTrivia() {
             if (!labTriviaList || labTriviaList.length <= 1) return;
@@ -794,238 +956,393 @@
             if (nextIdx === currentTriviaIdx) nextIdx = (currentTriviaIdx + 1) % labTriviaList.length;
             renderTriviaBar(nextIdx);
         }
-        function trackTriviaClick() { try { if (typeof gtag !== 'function') return; const item = labTriviaList[currentTriviaIdx]; gtag('event', 'trivia_click', { article_id: item ? item.id : '', article_title: item ? item.title.slice(0, 80) : '' }); } catch (e) {} }
-        function trackPrinterClick(modelName, mallName) { try { if (typeof gtag !== 'function') return; gtag('event', 'printer_click', { printer_model: modelName, shop_mall: mallName }); } catch (e) {} }
-        function openPrivacyModal() { const m = document.getElementById('privacy-modal'); if (m) m.classList.remove('hidden'); }
-        function closePrivacyModal() { const m = document.getElementById('privacy-modal'); if (m) m.classList.add('hidden'); }
-
         async function fetchLabTrivia() {
             renderTriviaBar(0);
             try {
-                const res = await fetch(`https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID}/gviz/tq?tqx=out:json&headers=1&sheet=${encodeURIComponent('番長ラボ')}`);
-                if (!res.ok) return;
-                const text = await res.text(); if (text.includes('status":"error"')) return;
-                const rows = (JSON.parse(text.substring(47).slice(0, -2)).table || {}).rows || [];
+                const rows = await fetchSheetRows('番長ラボ', true);
+                if (!rows) return;
                 const loaded = [];
                 rows.forEach(r => {
-                    const c = r.c || [], id = c[0] && c[0].v != null ? String(c[0].v).trim() : '', title = c[5] && c[5].v != null ? String(c[5].v).trim() : '', summary = c[6] && c[6].v != null ? String(c[6].v).trim() : '', status = c[16] && c[16].v != null ? String(c[16].v).trim() : '';
+                    const c       = r.c || [];
+                    const id      = c[0]  && c[0].v  != null ? String(c[0].v).trim()  : '';
+                    const title   = c[5]  && c[5].v  != null ? String(c[5].v).trim()  : '';
+                    const summary = c[6]  && c[6].v  != null ? String(c[6].v).trim()  : '';
+                    const status  = c[16] && c[16].v != null ? String(c[16].v).trim() : '';
                     if (!id || id === '記事ID' || !title || (status && status !== '公開')) return;
                     loaded.push({ id, title, summary });
                 });
-                if (loaded.length > 0) { labTriviaList = loaded; renderTriviaBar(getTodayTriviaIndex(labTriviaList.length)); }
+                if (loaded.length > 0) {
+                    labTriviaList = loaded;
+                    renderTriviaBar(getTodayTriviaIndex(labTriviaList.length));
+                }
             } catch (e) {}
         }
 
-        function escapeAttr(str) { return String(str || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
-        function trackPdfClick(el) {
-            try {
-                if (typeof gtag !== 'function' || !el) return;
-                gtag('event', 'pdf_click', { pdf_name: (el.getAttribute('data-pdf-name') || '').slice(0, 100), pdf_grade: (el.getAttribute('data-pdf-grade') || '').slice(0, 40), pdf_subject: (el.getAttribute('data-pdf-subject') || '').slice(0, 40), pdf_type: (el.getAttribute('data-pdf-type') || '').slice(0, 40) });
-            } catch (e) {}
-        }
-
-        function getDriveImageCandidates(rawUrl) {
-            if (!rawUrl || typeof rawUrl !== 'string') return [];
-            const trimmed = rawUrl.trim(); if (!trimmed) return [];
-            const match = trimmed.match(/\/d\/([a-zA-Z0-9_-]+)/) || trimmed.match(/id=([a-zA-Z0-9_-]+)/);
-            if (match && match[1]) { const id = match[1]; return [`https://lh3.googleusercontent.com/d/${id}`, `https://drive.google.com/thumbnail?id=${id}&sz=w2000`, `https://lh4.googleusercontent.com/d/${id}`, `https://drive.google.com/uc?export=view&id=${id}`]; }
-            return trimmed.startsWith('http') ? [trimmed] : [];
-        }
-        function handleImgFallback(imgEl, failMode = 'hide-wrap') {
-            const rawList = imgEl.getAttribute('data-fallbacks');
-            if (rawList) {
-                const candidates = rawList.split('|'), nextIdx = Number(imgEl.getAttribute('data-fb-idx') || '0') + 1;
-                if (nextIdx < candidates.length) { imgEl.setAttribute('data-fb-idx', String(nextIdx)); imgEl.src = candidates[nextIdx]; return; }
-            }
-            if (failMode === 'hide-banner') { const s = document.getElementById('hero-banner-section'); if (s) s.classList.add('hidden'); }
-            else if (failMode === 'hide-wrap') { if (imgEl.parentElement) imgEl.parentElement.classList.add('hidden'); }
-            else imgEl.style.display = 'none';
-        }
-        function setImgWithFallback(imgEl, rawUrl, wrapEl = null) {
-            const candidates = getDriveImageCandidates(rawUrl);
-            if (candidates.length > 0 && imgEl) { imgEl.setAttribute('data-fallbacks', candidates.join('|')); imgEl.setAttribute('data-fb-idx', '0'); imgEl.src = candidates[0]; if (wrapEl) wrapEl.classList.remove('hidden'); return true; }
-            return false;
-        }
-
-        function setupTopBanner() { setImgWithFallback(document.getElementById('hero-banner-img'), typeof TOP_BANNER_IMAGE_URL !== 'undefined' ? TOP_BANNER_IMAGE_URL : '', document.getElementById('hero-banner-section')); }
-        function setupCharacterImages() {
-            setImgWithFallback(document.getElementById('char-normal-img'), typeof CHAR_IMG_NORMAL !== 'undefined' ? CHAR_IMG_NORMAL : '', document.getElementById('char-normal-wrap'));
-            setImgWithFallback(document.getElementById('char-happy-img'), typeof CHAR_IMG_HAPPY !== 'undefined' ? CHAR_IMG_HAPPY : '', document.getElementById('char-happy-wrap'));
-            const jumpUrl = typeof CHAR_IMG_JUMP !== 'undefined' ? CHAR_IMG_JUMP : '';
-            setImgWithFallback(document.getElementById('char-jump-img'), jumpUrl, document.getElementById('char-jump-wrap'));
-            if (!setImgWithFallback(document.getElementById('modal-char-img'), jumpUrl)) {
-                const img = document.getElementById('modal-char-img'), fb = document.getElementById('modal-fallback-icon');
-                if (img) img.style.display = 'none'; if (fb) fb.style.display = 'flex';
-            }
-        }
-
-        function setupExternalLinks() {
-            const hennsachiUrl = (typeof HENNSACHI_PAGE_URL !== 'undefined' && HENNSACHI_PAGE_URL.trim() !== '') ? HENNSACHI_PAGE_URL.trim() : '#';
-            ['nav-hennsachi-link', 'top-hennsachi-link', 'banner-hennsachi-link', 'foot-hensachi'].forEach(id => { const el = document.getElementById(id); if (el) el.href = hennsachiUrl; });
-            ['nav-dojo-link', 'top-dojo-link', 'banner-dojo-link', 'foot-dojo'].forEach(id => { const el = document.getElementById(id); if (el) el.href = QUIZ_DOJO_URL; });
-            ['nav-eiken-link', 'top-eiken-link', 'banner-eiken-link', 'foot-eiken'].forEach(id => { const el = document.getElementById(id); if (el) el.href = EIKEN_QUEST_URL; });
-            ['nav-lab-link', 'top-lab-link', 'banner-lab-link', 'foot-lab'].forEach(id => { const el = document.getElementById(id); if (el) el.href = LAB_URL; });
-            ['nav-karte-link', 'top-karte-link', 'banner-karte-link', 'foot-karte'].forEach(id => { const el = document.getElementById(id); if (el) el.href = KARTE_URL; });
-            ['nav-daigaku-link', 'top-daigaku-link', 'banner-daigaku-link', 'foot-daigaku'].forEach(id => { const el = document.getElementById(id); if (el) el.href = DAIGAKU_URL; });
-            ['nav-nayami-link', 'top-nayami-link', 'banner-nayami-link', 'foot-nayami'].forEach(id => { const el = document.getElementById(id); if (el) el.href = NAYAMI_URL; });
-            ['nav-ougi-link', 'top-ougi-link', 'banner-ougi-link', 'foot-ougi'].forEach(id => { const el = document.getElementById(id); if (el) el.href = OUGI_URL; });
-        }
-
+        // ============================================================
+        // 4. スプレッドシート読込・データ解析
+        // ============================================================
+        const GRADE_TABLE = [
+            { check: s => s.includes('小1'),                  res: { key: 'elem1', name: '小学1年生', order: 10  } },
+            { check: s => s.includes('小2'),                  res: { key: 'elem2', name: '小学2年生', order: 20  } },
+            { check: s => s.includes('小3'),                  res: { key: 'elem3', name: '小学3年生', order: 30  } },
+            { check: s => s.includes('小4'),                  res: { key: 'elem4', name: '小学4年生', order: 40  } },
+            { check: s => s.includes('小5'),                  res: { key: 'elem5', name: '小学5年生', order: 50  } },
+            { check: s => s.includes('小6'),                  res: { key: 'elem6', name: '小学6年生', order: 60  } },
+            { check: s => s.includes('中1') || s === '1',     res: { key: 'jh1',   name: '中学1年生', order: 110 } },
+            { check: s => s.includes('中2') || s === '2',     res: { key: 'jh2',   name: '中学2年生', order: 120 } },
+            { check: s => s.includes('中3') || s === '3',     res: { key: 'jh3',   name: '中学3年生', order: 130 } },
+            { check: s => s.includes('高1'),                  res: { key: 'hs1',   name: '高校1年生', order: 210 } },
+            { check: s => s.includes('高2'),                  res: { key: 'hs2',   name: '高校2年生', order: 220 } },
+            { check: s => s.includes('高3'),                  res: { key: 'hs3',   name: '高校3年生', order: 230 } }
+        ];
         function parseGrade(raw) {
             const str = String(raw || '').trim();
             if (str.includes('faq') || str.includes('質問') || str.includes('リクエスト')) return { key: 'faq', name: 'FAQ', order: 999 };
             if (str.includes('設定')) return { key: 'config', name: '設定', order: 999 };
-            if (str.includes('小1')) return { key: 'elem1', name: '小学1年生', order: 10 };
-            if (str.includes('小2')) return { key: 'elem2', name: '小学2年生', order: 20 };
-            if (str.includes('小3')) return { key: 'elem3', name: '小学3年生', order: 30 };
-            if (str.includes('小4')) return { key: 'elem4', name: '小学4年生', order: 40 };
-            if (str.includes('小5')) return { key: 'elem5', name: '小学5年生', order: 50 };
-            if (str.includes('小6')) return { key: 'elem6', name: '小学6年生', order: 60 };
-            if (str.includes('中1') || str === '1') return { key: 'jh1', name: '中学1年生', order: 110 };
-            if (str.includes('中2') || str === '2') return { key: 'jh2', name: '中学2年生', order: 120 };
-            if (str.includes('中3') || str === '3') return { key: 'jh3', name: '中学3年生', order: 130 };
-            if (str.includes('高1')) return { key: 'hs1', name: '高校1年生', order: 210 };
-            if (str.includes('高2')) return { key: 'hs2', name: '高校2年生', order: 220 };
-            if (str.includes('高3')) return { key: 'hs3', name: '高校3年生', order: 230 };
-            return { key: str, name: str, order: 300 };
+            const hit = GRADE_TABLE.find(item => item.check(str));
+            return hit ? hit.res : { key: str, name: str, order: 300 };
         }
         function parseSubject(raw, fallbackKey = 'english') {
             const str = String(raw || '').trim().toLowerCase();
-            if (str.includes('英') || str === 'english') return 'english';
-            if (str.includes('数') || str === 'math') return 'math';
+            if (str.includes('英') || str === 'english')  return 'english';
+            if (str.includes('数') || str === 'math')     return 'math';
             if (str.includes('国') || str === 'japanese') return 'japanese';
-            if (str.includes('理') || str === 'science') return 'science';
-            if (str.includes('社') || str === 'society') return 'society';
+            if (str.includes('理') || str === 'science')  return 'science';
+            if (str.includes('社') || str === 'society')  return 'society';
             return fallbackKey;
         }
-        function cleanUrl(val) { if (!val) return ''; val = String(val).trim(); if (val === '-' || val === 'ー' || val === '―' || val === '－') return ''; if (!val.startsWith('http://') && !val.startsWith('https://')) return ''; return val; }
 
-        async function fetchSheetRows(sheetName) {
+        async function fetchSheetRows(sheetName, withHeaders = false) {
             try {
-                const res = await fetch(`https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID}/gviz/tq?tqx=out:json${sheetName ? `&sheet=${encodeURIComponent(sheetName)}` : ''}`);
-                const text = await res.text(); if (text.includes('status":"error"')) return null;
+                const url = `https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID}/gviz/tq?tqx=out:json${withHeaders ? '&headers=1' : ''}${sheetName ? `&sheet=${encodeURIComponent(sheetName)}` : ''}`;
+                const res = await fetch(url);
+                if (!res.ok) return null;
+                const text = await res.text();
+                if (text.includes('status":"error"')) return null;
                 return (JSON.parse(text.substring(47).slice(0, -2)).table || {}).rows || [];
-            } catch (e) { return null; }
-        }
-
-        function injectFaqJsonLd(faqs) {
-            if (!faqs || !faqs.length) return;
-            const ex = document.getElementById('faq-jsonld'); if (ex) ex.remove();
-            const s = document.createElement('script'); s.type = 'application/ld+json'; s.id = 'faq-jsonld';
-            s.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': faqs.map(item => ({ '@type': 'Question', 'name': item.q, 'acceptedAnswer': { '@type': 'Answer', 'text': item.a } })) });
-            document.head.appendChild(s);
-        }
-
-        async function fetchSheetData() {
-            setupTopBanner(); setupCharacterImages(); setupExternalLinks(); fetchLabTrivia();
-            try {
-                allFaqs = []; const gradeMap = new Map(), subjectSet = new Set(), unitMap = new Map(); let fetchedCount = 0;
-                for (const target of TARGET_SHEETS) { const rows = await fetchSheetRows(target.name); if (rows && rows.length > 0) { fetchedCount++; parseRowsIntoData(rows, target.key, unitMap); } }
-                if (fetchedCount === 0) { const fb = await fetchSheetRows('問題') || await fetchSheetRows(''); if (fb && fb.length > 0) parseRowsIntoData(fb, 'english', unitMap); }
-                const validUnits = [];
-                for (const item of unitMap.values()) {
-                    let hasPdf = Boolean(item.textbookUrl && item.textbookUrl !== '');
-                    if (!hasPdf) for (const lvl of Object.keys(item.levels)) if ((item.levels[lvl] || []).some(p => p.mondaiUrl || p.kaitoUrl)) { hasPdf = true; break; }
-                    if (hasPdf) { validUnits.push(item); if (!gradeMap.has(item.gradeKey)) gradeMap.set(item.gradeKey, { key: item.gradeKey, name: item.gradeName, order: item.gradeOrder }); subjectSet.add(item.subjectKey); }
-                }
-                try {
-                    const faqRows = await fetchSheetRows('FAQ');
-                    if (faqRows && faqRows.length > 0) faqRows.forEach(r => { const c = r.c || [], q = c[0] ? String(c[0].v).trim() : '', a = c[1] ? String(c[1].v).trim() : ''; if (q && q !== '質問文' && q !== '質問' && q !== 'Q' && !q.includes('見出し')) allFaqs.push({ q, a }); });
-                } catch (e) {}
-                allGroupedUnits = validUnits;
-                availableGrades = Array.from(gradeMap.values()).sort((a, b) => a.order - b.order);
-                availableSubjects = Array.from(subjectSet).map(key => SUBJECT_MASTER[key] || { ...DEFAULT_SUB_STYLE, key, name: key }).sort((a, b) => a.order - b.order);
-                if (availableGrades.length > 0) currentGrade = (availableGrades.find(g => g.key === 'jh1') || availableGrades[0]).key;
-                if (availableSubjects.length > 0) currentSubject = availableSubjects[0].key;
-                renderGradeTabs(); renderSubjectTabs(); renderContent(); renderFAQ(); injectFaqJsonLd(allFaqs);
-            } catch (err) {
-                document.getElementById('units-container').innerHTML = '<div class="bg-red-50 border border-red-200 text-red-600 p-6 rounded-xl text-center">データの読み込みに失敗しました。スプレッドシートのIDや共有設定をご確認ください。</div>';
+            } catch (e) {
+                return null;
             }
         }
 
         function parseRowsIntoData(rows, defaultSubjectKey, unitMap) {
             rows.forEach(r => {
-                const c = r.c || [], parsedG = parseGrade(c[0] ? String(c[0].v) : '');
+                const c = r.c || [];
+                const parsedG = parseGrade(c[0] ? String(c[0].v) : '');
                 if (parsedG.key === 'faq' || parsedG.key === 'config') return;
-                const unitVal = c[2] ? String(c[2].v).trim() : '', titleVal = c[3] ? String(c[3].v).trim() : '';
+
+                const unitVal  = c[2] ? String(c[2].v).trim() : '';
+                const titleVal = c[3] ? String(c[3].v).trim() : '';
                 if (unitVal.includes('列') || titleVal.includes('タイトル') || unitVal.includes('単元番号') || unitVal === '単元') return;
-                const subKey = parseSubject(c[1] ? c[1].v : '', defaultSubjectKey), textbookUrl = c[5] && c[5].v ? cleanUrl(c[5].v) : '', levelVal = c[6] && c[6].v ? String(c[6].v).trim() : '基礎';
-                const practicePairs = []; let pairNum = 1;
-                for (let i = 7; i < c.length; i += 2) { const m = c[i] && c[i].v ? cleanUrl(c[i].v) : '', k = c[i+1] && c[i+1].v ? cleanUrl(c[i+1].v) : ''; if (m || k) { practicePairs.push({ num: pairNum++, mondaiUrl: m, kaitoUrl: k }); } }
+
+                const subKey      = parseSubject(c[1] ? c[1].v : '', defaultSubjectKey);
+                const textbookUrl = c[5] && c[5].v ? cleanUrl(c[5].v) : '';
+                const levelVal    = c[6] && c[6].v ? String(c[6].v).trim() : '基礎';
+
+                const practicePairs = [];
+                let pairNum = 1;
+                for (let i = 7; i < c.length; i += 2) {
+                    const m = c[i]   && c[i].v   ? cleanUrl(c[i].v)   : '';
+                    const k = c[i+1] && c[i+1].v ? cleanUrl(c[i+1].v) : '';
+                    if (m || k) practicePairs.push({ num: pairNum++, mondaiUrl: m, kaitoUrl: k });
+                }
+
                 if (titleVal || unitVal) {
                     const gk = `${parsedG.key}_${subKey}_${unitVal}_${titleVal}`;
-                    if (!unitMap.has(gk)) unitMap.set(gk, { gradeKey: parsedG.key, gradeName: parsedG.name, gradeOrder: parsedG.order, subjectKey: subKey, unit: unitVal, title: titleVal, desc: c[4] ? String(c[4].v) : '', textbookUrl, levels: {} });
-                    const target = unitMap.get(gk); if (!target.textbookUrl && textbookUrl) target.textbookUrl = textbookUrl; if (!target.desc && c[4]) target.desc = String(c[4].v);
+                    if (!unitMap.has(gk)) {
+                        unitMap.set(gk, {
+                            gradeKey: parsedG.key, gradeName: parsedG.name, gradeOrder: parsedG.order,
+                            subjectKey: subKey, unit: unitVal, title: titleVal,
+                            desc: c[4] ? String(c[4].v) : '',
+                            textbookUrl,
+                            levels: {}
+                        });
+                    }
+                    const target = unitMap.get(gk);
+                    if (!target.textbookUrl && textbookUrl) target.textbookUrl = textbookUrl;
+                    if (!target.desc && c[4]) target.desc = String(c[4].v);
                     if (practicePairs.length > 0) target.levels[levelVal] = practicePairs;
                 }
             });
         }
 
+        function injectFaqJsonLd(faqs) {
+            if (!faqs || !faqs.length) return;
+            const ex = document.getElementById('faq-jsonld');
+            if (ex) ex.remove();
+            const s = document.createElement('script');
+            s.type = 'application/ld+json';
+            s.id   = 'faq-jsonld';
+            s.textContent = JSON.stringify({
+                '@context': 'https://schema.org',
+                '@type': 'FAQPage',
+                'mainEntity': faqs.map(item => ({
+                    '@type': 'Question',
+                    'name': item.q,
+                    'acceptedAnswer': { '@type': 'Answer', 'text': item.a }
+                }))
+            });
+            document.head.appendChild(s);
+        }
+
+        async function fetchSheetData() {
+            setupTopBanner();
+            setupCharacterImages();
+            setupExternalLinks();
+            fetchLabTrivia();
+
+            try {
+                allFaqs = [];
+                const gradeMap   = new Map();
+                const subjectSet = new Set();
+                const unitMap    = new Map();
+                let fetchedCount = 0;
+
+                for (const target of TARGET_SHEETS) {
+                    const rows = await fetchSheetRows(target.name);
+                    if (rows && rows.length > 0) {
+                        fetchedCount++;
+                        parseRowsIntoData(rows, target.key, unitMap);
+                    }
+                }
+                if (fetchedCount === 0) {
+                    const fb = await fetchSheetRows('問題') || await fetchSheetRows('');
+                    if (fb && fb.length > 0) parseRowsIntoData(fb, 'english', unitMap);
+                }
+
+                const validUnits = [];
+                for (const item of unitMap.values()) {
+                    let hasPdf = Boolean(item.textbookUrl && item.textbookUrl !== '');
+                    if (!hasPdf) {
+                        for (const lvl of Object.keys(item.levels)) {
+                            if ((item.levels[lvl] || []).some(p => p.mondaiUrl || p.kaitoUrl)) {
+                                hasPdf = true;
+                                break;
+                            }
+                        }
+                    }
+                    if (hasPdf) {
+                        validUnits.push(item);
+                        if (!gradeMap.has(item.gradeKey)) {
+                            gradeMap.set(item.gradeKey, { key: item.gradeKey, name: item.gradeName, order: item.gradeOrder });
+                        }
+                        subjectSet.add(item.subjectKey);
+                    }
+                }
+
+                try {
+                    const faqRows = await fetchSheetRows('FAQ');
+                    if (faqRows && faqRows.length > 0) {
+                        faqRows.forEach(r => {
+                            const c = r.c || [];
+                            const q = c[0] ? String(c[0].v).trim() : '';
+                            const a = c[1] ? String(c[1].v).trim() : '';
+                            if (q && q !== '質問文' && q !== '質問' && q !== 'Q' && !q.includes('見出し')) {
+                                allFaqs.push({ q, a });
+                            }
+                        });
+                    }
+                } catch (e) {}
+
+                allGroupedUnits   = validUnits;
+                availableGrades   = Array.from(gradeMap.values()).sort((a, b) => a.order - b.order);
+                availableSubjects = Array.from(subjectSet)
+                    .map(key => SUBJECT_MASTER[key] || { ...DEFAULT_SUB_STYLE, key, name: key })
+                    .sort((a, b) => a.order - b.order);
+
+                if (availableGrades.length > 0) {
+                    currentGrade = (availableGrades.find(g => g.key === 'jh1') || availableGrades[0]).key;
+                }
+                if (availableSubjects.length > 0) {
+                    currentSubject = availableSubjects[0].key;
+                }
+
+                renderGradeTabs();
+                renderSubjectTabs();
+                renderContent();
+                renderFAQ();
+                injectFaqJsonLd(allFaqs);
+            } catch (err) {
+                document.getElementById('units-container').innerHTML = '<div class="bg-red-50 border border-red-200 text-red-600 p-6 rounded-xl text-center">データの読み込みに失敗しました。スプレッドシートのIDや共有設定をご確認ください。</div>';
+            }
+        }
+
+        // ============================================================
+        // 5. UI描画（学年タブ・教科タブ・プリント一覧・FAQ）
+        // ============================================================
+        function getGradeTabClass(isActive) {
+            return isActive
+                ? 'grade-tab px-6 py-2.5 rounded-lg text-sm font-bold transition whitespace-nowrap bg-white text-indigo-600 shadow-sm'
+                : 'grade-tab px-6 py-2.5 rounded-lg text-sm font-bold transition whitespace-nowrap text-slate-600 hover:text-slate-900';
+        }
         function renderGradeTabs() {
             const container = document.getElementById('grades-tabs-container');
-            if (!availableGrades.length) { container.innerHTML = '<span class="text-sm text-slate-400 py-1 px-3">現在ダウンロード可能なプリントを準備中です</span>'; return; }
-            container.innerHTML = availableGrades.map(g => `<button onclick="setGrade('${g.key}')" id="btn-grade-${g.key}" class="grade-tab px-6 py-2.5 rounded-lg text-sm font-bold transition whitespace-nowrap ${g.key === currentGrade ? 'bg-white text-indigo-600 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">${g.name}</button>`).join('');
+            if (!availableGrades.length) {
+                container.innerHTML = '<span class="text-sm text-slate-400 py-1 px-3">現在ダウンロード可能なプリントを準備中です</span>';
+                return;
+            }
+            container.innerHTML = availableGrades
+                .map(g => `<button onclick="setGrade('${g.key}')" id="btn-grade-${g.key}" class="${getGradeTabClass(g.key === currentGrade)}">${g.name}</button>`)
+                .join('');
         }
         function renderSubjectTabs() {
-            const container = document.getElementById('subjects-tabs-container'), active = availableSubjects.filter(sub => allGroupedUnits.some(u => u.gradeKey === currentGrade && u.subjectKey === sub.key));
+            const container = document.getElementById('subjects-tabs-container');
+            const active    = availableSubjects.filter(sub => allGroupedUnits.some(u => u.gradeKey === currentGrade && u.subjectKey === sub.key));
             if (!active.length) { container.innerHTML = ''; return; }
             if (!active.some(s => s.key === currentSubject)) currentSubject = active[0].key;
-            container.innerHTML = active.map(sub => { const isA = sub.key === currentSubject, st = SUBJECT_MASTER[sub.key] || DEFAULT_SUB_STYLE; return `<button onclick="setSubject('${sub.key}')" id="btn-sub-${sub.key}" class="sub-tab px-5 py-2.5 rounded-xl text-sm font-extrabold border-2 transition flex items-center space-x-2 ${isA ? st.activeBtn : st.idleBtn}"><i class="fa-solid ${sub.icon} ${isA ? st.activeIcon : st.idleIcon}"></i><span>${sub.name}</span></button>`; }).join('');
+
+            container.innerHTML = active.map(sub => {
+                const isA = sub.key === currentSubject;
+                const st  = SUBJECT_MASTER[sub.key] || DEFAULT_SUB_STYLE;
+                return `<button onclick="setSubject('${sub.key}')" id="btn-sub-${sub.key}" class="sub-tab px-5 py-2.5 rounded-xl text-sm font-extrabold border-2 transition flex items-center space-x-2 ${isA ? st.activeBtn : st.idleBtn}"><i class="fa-solid ${sub.icon} ${isA ? st.activeIcon : st.idleIcon}"></i><span>${sub.name}</span></button>`;
+            }).join('');
         }
         function setGrade(gradeKey) {
             currentGrade = gradeKey;
-            availableGrades.forEach(g => { const b = document.getElementById(`btn-grade-${g.key}`); if (b) b.className = (g.key === gradeKey) ? "grade-tab px-6 py-2.5 rounded-lg text-sm font-bold transition whitespace-nowrap bg-white text-indigo-600 shadow-sm" : "grade-tab px-6 py-2.5 rounded-lg text-sm font-bold transition whitespace-nowrap text-slate-600 hover:text-slate-900"; });
-            renderSubjectTabs(); renderContent();
+            availableGrades.forEach(g => {
+                const b = document.getElementById(`btn-grade-${g.key}`);
+                if (b) b.className = getGradeTabClass(g.key === gradeKey);
+            });
+            renderSubjectTabs();
+            renderContent();
         }
-        function setSubject(subKey) { currentSubject = subKey; renderSubjectTabs(); renderContent(); }
-        function toCircledNum(n) { return ['①','②','③','④','⑤','⑥','⑦','⑧','⑨','⑩','⑪','⑫'][n - 1] || `(${n})`; }
-        function toggleUnit(id) { const c = document.getElementById(`unit-body-${id}`), a = document.getElementById(`unit-arrow-${id}`); if (c.classList.contains('hidden')) { c.classList.remove('hidden'); a.classList.add('rotate-180'); } else { c.classList.add('hidden'); a.classList.remove('rotate-180'); } }
+        function setSubject(subKey) {
+            currentSubject = subKey;
+            renderSubjectTabs();
+            renderContent();
+        }
+        function toggleUnit(id) {
+            const c = document.getElementById(`unit-body-${id}`);
+            const a = document.getElementById(`unit-arrow-${id}`);
+            if (c.classList.contains('hidden')) {
+                c.classList.remove('hidden');
+                a.classList.add('rotate-180');
+            } else {
+                c.classList.add('hidden');
+                a.classList.remove('rotate-180');
+            }
+        }
+
+        function renderPracticePairHtml(pair, pairsLength, item, subName, unitLabel, lvl) {
+            const ns  = pairsLength > 1 ? toCircledNum(pair.num) : '';
+            const mTN = `${item.gradeName}｜${subName}｜${unitLabel}｜${lvl}｜問題${ns}`;
+            const kTN = `${item.gradeName}｜${subName}｜${unitLabel}｜${lvl}｜解答${ns}`;
+            const mondaiLink = pair.mondaiUrl
+                ? `<a href="${pair.mondaiUrl}" target="_blank" rel="noopener noreferrer" onclick="trackPdfClick(this)" data-pdf-name="${escapeAttr(mTN)}" data-pdf-grade="${escapeAttr(item.gradeName)}" data-pdf-subject="${escapeAttr(subName)}" data-pdf-type="問題" class="bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 font-bold px-2.5 py-1 rounded-md text-xs transition flex items-center space-x-1 shadow-sm"><i class="fa-solid fa-file-arrow-down text-[11px] text-indigo-500"></i><span>問題${ns}</span></a>`
+                : '';
+            const kaitoLink = pair.kaitoUrl
+                ? `<a href="${pair.kaitoUrl}" target="_blank" rel="noopener noreferrer" onclick="trackPdfClick(this)" data-pdf-name="${escapeAttr(kTN)}" data-pdf-grade="${escapeAttr(item.gradeName)}" data-pdf-subject="${escapeAttr(subName)}" data-pdf-type="解答" class="bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 font-bold px-2.5 py-1 rounded-md text-xs transition flex items-center space-x-1 shadow-sm"><i class="fa-solid fa-circle-check text-[11px] text-amber-500"></i><span>解答${ns}</span></a>`
+                : '';
+            return `<div class="flex items-center space-x-1 bg-slate-50 border border-slate-200/80 p-1 rounded-lg">${mondaiLink}${kaitoLink}</div>`;
+        }
+
+        function renderUnitCardHtml(item, index, subStyle, subName) {
+            const levelNames = Object.keys(item.levels).sort((a, b) => (LEVEL_CONFIG[a] || { order: 99 }).order - (LEVEL_CONFIG[b] || { order: 99 }).order);
+            const unitLabel  = [item.unit, item.title].filter(Boolean).join(' ');
+            const tbTrackName = `${item.gradeName}｜${subName}｜${unitLabel}｜教科書PDF`;
+
+            const textbookBadge = item.textbookUrl
+                ? '<span class="text-[11px] sm:text-xs px-2 py-0.5 rounded font-black border bg-teal-600 text-white border-teal-700 shadow-sm inline-flex items-center space-x-1" title="教科書・解説PDFあり"><i class="fa-solid fa-book-open text-[10px]"></i><span>教</span></span>'
+                : '';
+            const levelBadges = levelNames
+                .map(lvl => `<span class="text-xs px-2 py-0.5 rounded font-bold border ${(LEVEL_CONFIG[lvl] || {}).badge || 'bg-slate-100 text-slate-600 border-slate-200'}">${lvl}</span>`)
+                .join('');
+            const textbookBox = item.textbookUrl
+                ? `<div class="bg-white border border-emerald-200/80 rounded-xl p-3 sm:p-3.5 flex flex-wrap items-center justify-between gap-3 shadow-sm mb-1"><div class="flex items-center space-x-2 text-emerald-950 text-xs sm:text-sm font-bold"><i class="fa-solid fa-book-open text-emerald-600 flex-shrink-0"></i><span>まずは教科書・解説を読んで理解しよう</span></div><a href="${item.textbookUrl}" target="_blank" rel="noopener noreferrer" onclick="trackPdfClick(this)" data-pdf-name="${escapeAttr(tbTrackName)}" data-pdf-grade="${escapeAttr(item.gradeName)}" data-pdf-subject="${escapeAttr(subName)}" data-pdf-type="教科書" class="bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-bold px-3.5 py-1.5 rounded-lg text-xs transition flex items-center justify-center space-x-1.5 shadow-sm flex-shrink-0"><i class="fa-solid fa-file-pdf text-emerald-600"></i><span>教科書・解説 (PDF)</span></a></div>`
+                : '';
+
+            const levelsHtml = levelNames.map(lvl => {
+                const pairs = item.levels[lvl] || [];
+                if (!pairs.length) return '';
+                const conf      = LEVEL_CONFIG[lvl] || { badge: 'bg-slate-100 text-slate-700 border-slate-200' };
+                const pairsHtml = pairs.map(pair => renderPracticePairHtml(pair, pairs.length, item, subName, unitLabel, lvl)).join('');
+                return `<div class="bg-white border border-slate-200 rounded-xl p-3 sm:p-3.5 flex flex-col sm:flex-row sm:items-center gap-3 shadow-sm"><div class="flex-shrink-0"><span class="text-xs font-bold px-3 py-1 rounded-md border ${conf.badge}">${lvl}</span></div><div class="flex flex-wrap items-center gap-2">${pairsHtml}</div></div>`;
+            }).join('');
+
+            return `<div class="bg-white rounded-2xl shadow-sm border border-slate-200 ${subStyle.cardHover} transition overflow-hidden">
+                <div onclick="toggleUnit(${index})" class="p-5 sm:p-6 flex items-center justify-between cursor-pointer select-none bg-white hover:bg-slate-50/80 transition">
+                    <div class="flex items-center space-x-3 sm:space-x-4">
+                        <span class="${subStyle.unitBadge} font-bold text-xs sm:text-sm px-3 py-1 rounded-full flex-shrink-0">${item.unit}</span>
+                        <div>
+                            <h3 class="text-base sm:text-lg font-bold text-slate-900 leading-snug">${item.title}</h3>
+                            ${item.desc ? `<p class="text-xs sm:text-sm text-slate-500 mt-0.5 line-clamp-1">${item.desc}</p>` : ''}
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-2 sm:space-x-3 flex-shrink-0 ml-2">
+                        ${textbookBadge}
+                        <div class="hidden sm:flex items-center space-x-1.5">${levelBadges}</div>
+                        <div id="unit-arrow-${index}" class="w-8 h-8 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center text-xs transition-transform duration-200"><i class="fa-solid fa-chevron-down"></i></div>
+                    </div>
+                </div>
+                <div id="unit-body-${index}" class="hidden border-t border-slate-100 bg-slate-50/50 p-5 sm:p-6 space-y-4">
+                    ${textbookBox}
+                    <div class="space-y-2.5">${levelsHtml}</div>
+                </div>
+            </div>`;
+        }
 
         function renderContent() {
-            const container = document.getElementById('units-container'), filtered = allGroupedUnits.filter(u => u.gradeKey === currentGrade && u.subjectKey === currentSubject);
-            if (!filtered.length) { container.innerHTML = '<div class="bg-indigo-50/60 border border-indigo-100 rounded-2xl p-10 text-center"><h3 class="text-xl font-bold text-indigo-900 mb-2">準備中です</h3><p class="text-indigo-700 text-sm">問題や解答のプリントがアップロードされると、ここに自動表示されます。</p></div>'; return; }
-            const subStyle = SUBJECT_MASTER[currentSubject] || DEFAULT_SUB_STYLE, subName = subStyle.name || currentSubject;
-            container.innerHTML = '<div class="space-y-3">' + filtered.map((item, index) => {
-                const levelNames = Object.keys(item.levels).sort((a, b) => (LEVEL_CONFIG[a] || { order: 99 }).order - (LEVEL_CONFIG[b] || { order: 99 }).order);
-                const unitLabel = [item.unit, item.title].filter(Boolean).join(' '), tbTrackName = `${item.gradeName}｜${subName}｜${unitLabel}｜教科書PDF`;
-                return `<div class="bg-white rounded-2xl shadow-sm border border-slate-200 ${subStyle.cardHover} transition overflow-hidden">
-                    <div onclick="toggleUnit(${index})" class="p-5 sm:p-6 flex items-center justify-between cursor-pointer select-none bg-white hover:bg-slate-50/80 transition">
-                        <div class="flex items-center space-x-3 sm:space-x-4"><span class="${subStyle.unitBadge} font-bold text-xs sm:text-sm px-3 py-1 rounded-full flex-shrink-0">${item.unit}</span><div><h3 class="text-base sm:text-lg font-bold text-slate-900 leading-snug">${item.title}</h3>${item.desc ? `<p class="text-xs sm:text-sm text-slate-500 mt-0.5 line-clamp-1">${item.desc}</p>` : ''}</div></div>
-                        <div class="flex items-center space-x-2 sm:space-x-3 flex-shrink-0 ml-2">${item.textbookUrl ? '<span class="text-[11px] sm:text-xs px-2 py-0.5 rounded font-black border bg-teal-600 text-white border-teal-700 shadow-sm inline-flex items-center space-x-1" title="教科書・解説PDFあり"><i class="fa-solid fa-book-open text-[10px]"></i><span>教</span></span>' : ''}<div class="hidden sm:flex items-center space-x-1.5">${levelNames.map(lvl => `<span class="text-xs px-2 py-0.5 rounded font-bold border ${(LEVEL_CONFIG[lvl] || {}).badge || 'bg-slate-100 text-slate-600 border-slate-200'}">${lvl}</span>`).join('')}</div><div id="unit-arrow-${index}" class="w-8 h-8 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center text-xs transition-transform duration-200"><i class="fa-solid fa-chevron-down"></i></div></div>
-                    </div>
-                    <div id="unit-body-${index}" class="hidden border-t border-slate-100 bg-slate-50/50 p-5 sm:p-6 space-y-4">
-                        ${item.textbookUrl ? `<div class="bg-white border border-emerald-200/80 rounded-xl p-3 sm:p-3.5 flex flex-wrap items-center justify-between gap-3 shadow-sm mb-1"><div class="flex items-center space-x-2 text-emerald-950 text-xs sm:text-sm font-bold"><i class="fa-solid fa-book-open text-emerald-600 flex-shrink-0"></i><span>まずは教科書・解説を読んで理解しよう</span></div><a href="${item.textbookUrl}" target="_blank" rel="noopener noreferrer" onclick="trackPdfClick(this)" data-pdf-name="${escapeAttr(tbTrackName)}" data-pdf-grade="${escapeAttr(item.gradeName)}" data-pdf-subject="${escapeAttr(subName)}" data-pdf-type="教科書" class="bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-bold px-3.5 py-1.5 rounded-lg text-xs transition flex items-center justify-center space-x-1.5 shadow-sm flex-shrink-0"><i class="fa-solid fa-file-pdf text-emerald-600"></i><span>教科書・解説 (PDF)</span></a></div>` : ''}
-                        <div class="space-y-2.5">${levelNames.map(lvl => {
-                            const pairs = item.levels[lvl] || []; if (!pairs.length) return '';
-                            const conf = LEVEL_CONFIG[lvl] || { badge: 'bg-slate-100 text-slate-700 border-slate-200' };
-                            return `<div class="bg-white border border-slate-200 rounded-xl p-3 sm:p-3.5 flex flex-col sm:flex-row sm:items-center gap-3 shadow-sm"><div class="flex-shrink-0"><span class="text-xs font-bold px-3 py-1 rounded-md border ${conf.badge}">${lvl}</span></div><div class="flex flex-wrap items-center gap-2">${pairs.map(pair => {
-                                const ns = pairs.length > 1 ? toCircledNum(pair.num) : '', mTN = `${item.gradeName}｜${subName}｜${unitLabel}｜${lvl}｜問題${ns}`, kTN = `${item.gradeName}｜${subName}｜${unitLabel}｜${lvl}｜解答${ns}`;
-                                return `<div class="flex items-center space-x-1 bg-slate-50 border border-slate-200/80 p-1 rounded-lg">${pair.mondaiUrl ? `<a href="${pair.mondaiUrl}" target="_blank" rel="noopener noreferrer" onclick="trackPdfClick(this)" data-pdf-name="${escapeAttr(mTN)}" data-pdf-grade="${escapeAttr(item.gradeName)}" data-pdf-subject="${escapeAttr(subName)}" data-pdf-type="問題" class="bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 font-bold px-2.5 py-1 rounded-md text-xs transition flex items-center space-x-1 shadow-sm"><i class="fa-solid fa-file-arrow-down text-[11px] text-indigo-500"></i><span>問題${ns}</span></a>` : ''}${pair.kaitoUrl ? `<a href="${pair.kaitoUrl}" target="_blank" rel="noopener noreferrer" onclick="trackPdfClick(this)" data-pdf-name="${escapeAttr(kTN)}" data-pdf-grade="${escapeAttr(item.gradeName)}" data-pdf-subject="${escapeAttr(subName)}" data-pdf-type="解答" class="bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 font-bold px-2.5 py-1 rounded-md text-xs transition flex items-center space-x-1 shadow-sm"><i class="fa-solid fa-circle-check text-[11px] text-amber-500"></i><span>解答${ns}</span></a>` : ''}</div>`;
-                            }).join('')}</div></div>`;
-                        }).join('')}</div>
-                    </div>
-                </div>`;
-            }).join('') + '</div>';
+            const container = document.getElementById('units-container');
+            const filtered  = allGroupedUnits.filter(u => u.gradeKey === currentGrade && u.subjectKey === currentSubject);
+            if (!filtered.length) {
+                container.innerHTML = '<div class="bg-indigo-50/60 border border-indigo-100 rounded-2xl p-10 text-center"><h3 class="text-xl font-bold text-indigo-900 mb-2">準備中です</h3><p class="text-indigo-700 text-sm">問題や解答のプリントがアップロードされると、ここに自動表示されます。</p></div>';
+                return;
+            }
+            const subStyle = SUBJECT_MASTER[currentSubject] || DEFAULT_SUB_STYLE;
+            const subName  = subStyle.name || currentSubject;
+            container.innerHTML = '<div class="space-y-3">' + filtered.map((item, index) => renderUnitCardHtml(item, index, subStyle, subName)).join('') + '</div>';
         }
 
         function renderFAQ() {
             const container = document.getElementById('faq-container');
-            if (!allFaqs.length) { container.innerHTML = '<div class="text-center py-6 text-slate-400 text-sm">FAQを読み込んでいます...</div>'; return; }
-            container.innerHTML = allFaqs.map(item => `<div class="bg-white p-5 sm:p-6 rounded-xl shadow-sm border border-slate-200"><h3 class="font-bold text-slate-900 text-base mb-2 flex items-center"><span class="text-indigo-600 font-bold mr-2 text-lg">Q.</span>${item.q}</h3><p class="text-slate-600 text-sm pl-6 leading-relaxed">${item.a}</p></div>`).join('');
+            if (!allFaqs.length) {
+                container.innerHTML = '<div class="text-center py-6 text-slate-400 text-sm">FAQを読み込んでいます...</div>';
+                return;
+            }
+            container.innerHTML = allFaqs
+                .map(item => `<div class="bg-white p-5 sm:p-6 rounded-xl shadow-sm border border-slate-200"><h3 class="font-bold text-slate-900 text-base mb-2 flex items-center"><span class="text-indigo-600 font-bold mr-2 text-lg">Q.</span>${item.q}</h3><p class="text-slate-600 text-sm pl-6 leading-relaxed">${item.a}</p></div>`)
+                .join('');
         }
+
+        // ============================================================
+        // 6. モーダル・フォーム送信・初期起動
+        // ============================================================
+        function openPrivacyModal()  { const m = document.getElementById('privacy-modal'); if (m) m.classList.remove('hidden'); }
+        function closePrivacyModal() { const m = document.getElementById('privacy-modal'); if (m) m.classList.add('hidden'); }
+        function closeModal()        { document.getElementById('success-modal').classList.add('hidden'); }
 
         async function submitFeedback(e) {
             e.preventDefault();
-            const btn = document.getElementById('fb-submit-btn'), originalText = btn.innerHTML;
-            btn.disabled = true; btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i><span>送信中...</span>';
-            const payload = { type: document.getElementById('fb-type').value, target: document.getElementById('fb-target').value, content: document.getElementById('fb-content').value };
+            const btn          = document.getElementById('fb-submit-btn');
+            const originalText = btn.innerHTML;
+            btn.disabled       = true;
+            btn.innerHTML      = '<i class="fa-solid fa-spinner fa-spin"></i><span>送信中...</span>';
+
+            const payload = {
+                type:    document.getElementById('fb-type').value,
+                target:  document.getElementById('fb-target').value,
+                content: document.getElementById('fb-content').value
+            };
+
             try {
-                if (REQUEST_API_URL && REQUEST_API_URL.includes('script.google.com')) await fetch(REQUEST_API_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload) });
-                document.getElementById('success-modal').classList.remove('hidden'); document.getElementById('feedback-form').reset();
-            } catch (err) { alert('送信に失敗しました。インターネット接続をご確認のうえ、もう一度お試しください。'); }
-            finally { btn.disabled = false; btn.innerHTML = originalText; }
+                if (REQUEST_API_URL && REQUEST_API_URL.includes('script.google.com')) {
+                    await fetch(REQUEST_API_URL, {
+                        method: 'POST',
+                        mode: 'no-cors',
+                        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                        body: JSON.stringify(payload)
+                    });
+                }
+                document.getElementById('success-modal').classList.remove('hidden');
+                document.getElementById('feedback-form').reset();
+            } catch (err) {
+                alert('送信に失敗しました。インターネット接続をご確認のうえ、もう一度お試しください。');
+            } finally {
+                btn.disabled  = false;
+                btn.innerHTML = originalText;
+            }
         }
-        function closeModal() { document.getElementById('success-modal').classList.add('hidden'); }
+
         fetchSheetData();
     </script>
 </body>
