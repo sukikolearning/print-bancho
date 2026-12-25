@@ -55,6 +55,10 @@
     const LAB_URL         = 'https://sukikolearning.github.io/print-bancho/lab.html';
     const HENSACHI_URL    = 'https://sukikolearning.github.io/print-bancho/hensachi.html';
     const KARTE_URL       = 'https://sukikolearning.github.io/print-bancho/karte.html';
+    const DAIGAKU_URL     = 'https://sukikolearning.github.io/print-bancho/daigaku.html';
+    const OUGI_URL        = 'https://sukikolearning.github.io/print-bancho/ougi.html';
+    const NAYAMI_URL      = 'https://sukikolearning.github.io/print-bancho/nayami.html';
+    const PRIVACY_URL     = 'https://sukikolearning.github.io/print-bancho/privacy.html';
 
     const BANNER_CANDIDATES = [
       'https://sukikolearning.github.io/print-bancho/banner_karte.jpeg',
@@ -90,38 +94,53 @@
 <body class="min-h-screen flex flex-col justify-between">
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9QV93TN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
-  <!-- ヘッダー -->
+  <!-- ヘッダー（＋統一9ページ横スクロールナビ） -->
   <header class="no-print bg-gradient-to-r from-indigo-950 via-slate-900 to-indigo-900 text-white border-b-4 border-emerald-400 sticky top-0 z-40 shadow-md">
-    <div class="max-w-5xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
-      <div class="flex items-center space-x-2.5">
-        <div class="bg-gradient-to-br from-emerald-400 to-teal-500 text-slate-950 w-9 h-9 sm:w-10 sm:h-10 rounded-xl shadow flex items-center justify-center flex-shrink-0 font-black text-lg">
-          <i class="fa-solid fa-chart-line"></i>
-        </div>
-        <div>
-          <div class="flex items-center gap-2">
-            <span class="text-base sm:text-xl font-black tracking-tight text-white leading-tight whitespace-nowrap">成長カルテ</span>
-            <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs px-2 py-0.5 rounded-md shadow-sm whitespace-nowrap">Ver.1.2</span>
+    <div class="max-w-5xl mx-auto px-3 sm:px-6">
+      <div class="h-14 sm:h-16 flex items-center justify-between gap-2">
+        <div class="flex items-center space-x-2.5">
+          <div class="bg-gradient-to-br from-emerald-400 to-teal-500 text-slate-950 w-9 h-9 sm:w-10 sm:h-10 rounded-xl shadow flex items-center justify-center flex-shrink-0 font-black text-lg">
+            <i class="fa-solid fa-chart-line"></i>
           </div>
-          <span class="text-[10px] sm:text-xs text-emerald-200 font-bold block">小・中・高対応！偏差値日記＆志望校グラフ</span>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="text-base sm:text-xl font-black tracking-tight text-white leading-tight whitespace-nowrap">成長カルテ</span>
+              <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs px-2 py-0.5 rounded-md shadow-sm whitespace-nowrap">Ver.1.3</span>
+            </div>
+            <span class="text-[10px] sm:text-xs text-emerald-200 font-bold block">小・中・高対応！偏差値日記＆志望校グラフ</span>
+          </div>
+        </div>
+
+        <div class="flex items-center space-x-1.5 sm:space-x-2 text-xs font-bold">
+          <a id="nav-hensachi" href="#" target="_blank" rel="noopener noreferrer" class="bg-indigo-500/30 hover:bg-indigo-500/50 border border-indigo-300/40 text-indigo-100 px-2.5 py-1.5 rounded-xl transition whitespace-nowrap">
+            🗺️ <span class="hidden sm:inline">偏差値マップ</span>
+          </a>
+          <a id="nav-dojo" href="#" class="bg-orange-500/20 hover:bg-orange-500/30 border border-orange-400/60 text-amber-200 px-2.5 py-1.5 rounded-xl transition whitespace-nowrap">
+            🔥 <span class="hidden sm:inline">4択道場</span>
+          </a>
+          <a id="nav-home" href="#" class="bg-white/10 hover:bg-white/20 border border-white/25 text-white px-2.5 sm:px-3 py-1.5 rounded-xl transition flex items-center space-x-1 whitespace-nowrap">
+            <i class="fa-solid fa-arrow-left text-[11px]"></i>
+            <span>トップ</span>
+          </a>
         </div>
       </div>
 
-      <nav class="flex items-center space-x-1.5 sm:space-x-2 text-xs font-bold">
-        <a id="nav-hensachi" href="#" target="_blank" rel="noopener noreferrer" class="bg-indigo-500/30 hover:bg-indigo-500/50 border border-indigo-300/40 text-indigo-100 px-2.5 py-1.5 rounded-xl transition whitespace-nowrap">
-          🗺️ <span class="hidden sm:inline">偏差値マップ</span>
-        </a>
-        <a id="nav-dojo" href="#" class="bg-orange-500/20 hover:bg-orange-500/30 border border-orange-400/60 text-amber-200 px-2.5 py-1.5 rounded-xl transition whitespace-nowrap">
-          🔥 <span class="hidden sm:inline">4択道場</span>
-        </a>
-        <a id="nav-home" href="#" class="bg-white/10 hover:bg-white/20 border border-white/25 text-white px-2.5 sm:px-3 py-1.5 rounded-xl transition flex items-center space-x-1 whitespace-nowrap">
-          <i class="fa-solid fa-arrow-left text-[11px]"></i>
-          <span>トップ</span>
-        </a>
+      <!-- 統一9ページ横スクロールナビ -->
+      <nav class="flex items-center gap-1 overflow-x-auto pb-2 pt-0.5 text-xs font-bold whitespace-nowrap scrollbar-none">
+        <a id="bar-home" href="#" class="px-2.5 py-1 rounded-md text-slate-200 hover:bg-white/10 transition"><i class="fa-solid fa-file-pdf mr-1 text-rose-400"></i>無料プリント</a>
+        <a id="bar-dojo" href="#" class="px-2.5 py-1 rounded-md text-slate-200 hover:bg-white/10 transition"><i class="fa-solid fa-bolt mr-1 text-amber-400"></i>4択道場</a>
+        <a id="bar-eiken" href="#" class="px-2.5 py-1 rounded-md text-slate-200 hover:bg-white/10 transition"><i class="fa-solid fa-shield-halved mr-1 text-emerald-400"></i>英検クエスト</a>
+        <a id="bar-lab" href="#" class="px-2.5 py-1 rounded-md text-slate-200 hover:bg-white/10 transition"><i class="fa-solid fa-flask mr-1 text-purple-300"></i>番長ラボ</a>
+        <a id="bar-hensachi" href="#" class="px-2.5 py-1 rounded-md text-slate-200 hover:bg-white/10 transition"><i class="fa-solid fa-map-location-dot mr-1 text-sky-400"></i>高校偏差値</a>
+        <span class="px-2.5 py-1 rounded-md bg-emerald-400 text-slate-950 font-black border border-emerald-300"><i class="fa-solid fa-chart-line mr-1"></i>成長カルテ</span>
+        <a id="bar-daigaku" href="#" class="px-2.5 py-1 rounded-md text-slate-200 hover:bg-white/10 transition"><i class="fa-solid fa-compass mr-1 text-indigo-300"></i>大学羅針盤</a>
+        <a id="bar-ougi" href="#" class="px-2.5 py-1 rounded-md text-slate-200 hover:bg-white/10 transition"><i class="fa-solid fa-scroll mr-1 text-amber-400"></i>受験奥義</a>
+        <a id="bar-nayami" href="#" class="px-2.5 py-1 rounded-md text-slate-200 hover:bg-white/10 transition"><i class="fa-solid fa-tree mr-1 text-emerald-400"></i>知恵の木</a>
       </nav>
     </div>
   </header>
 
-  <!-- トップバナー画像エリア（他ページ統一デザイン） -->
+  <!-- トップバナー画像エリア -->
   <section id="top-banner-wrapper" class="no-print hidden w-full bg-gradient-to-r from-sky-100 via-blue-50 to-emerald-50 border-b-4 border-emerald-400 shadow-sm">
     <div class="max-w-5xl mx-auto overflow-hidden">
       <img id="top-banner-img" src="" alt="成長カルテ｜テスト・模試の偏差値＆目標校ナビ 偏差値成長日記" referrerpolicy="no-referrer" class="w-full h-auto block object-contain select-none" />
@@ -130,7 +149,7 @@
 
   <main class="flex-grow max-w-5xl w-full mx-auto px-3 sm:px-6 py-5 sm:py-7 space-y-6">
 
-    <!-- 印刷専用ヘッダー＆QRコード（画面非表示・印刷時のみ表示） -->
+    <!-- 印刷専用ヘッダー＆QRコード -->
     <section class="hidden print:flex items-center justify-between gap-4 border-b-2 border-slate-800 pb-3 mb-2">
       <div class="space-y-1">
         <div class="flex items-center gap-2">
@@ -175,23 +194,33 @@
           <i class="fa-solid fa-print"></i>
           <span>印刷</span>
         </button>
+        <button type="button" onclick="shareKarteOnLine()" class="bg-[#06C755] hover:bg-[#05b34c] text-white text-xs font-black px-3 py-2 rounded-xl transition flex items-center gap-1" title="このツールをLINEでシェア">
+          <i class="fa-brands fa-line text-sm"></i><span>LINE</span>
+        </button>
+        <button type="button" id="karte-copy-url-btn" onclick="copyKarteUrl('karte-copy-url-btn')" class="bg-white/15 hover:bg-white/25 border border-white/30 text-white text-xs font-bold px-3 py-2 rounded-xl transition flex items-center gap-1" title="ツールURLをコピー">
+          <i class="fa-regular fa-copy"></i>
+        </button>
       </div>
     </section>
 
     <!-- ① 目標校設定 ＆ 現在の合格圏内判定 -->
     <section class="grid grid-cols-1 lg:grid-cols-12 gap-4 print-break-inside">
-      <!-- 左：目標校設定 -->
       <div class="lg:col-span-7 bg-white rounded-3xl border border-slate-200 shadow-sm p-5 space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <h2 class="text-base font-black text-slate-900 flex items-center gap-2">
             <span class="bg-indigo-600 text-white w-6 h-6 rounded-full inline-flex items-center justify-center text-xs">1</span>
             <span>目標の学校・目標偏差値をセット</span>
           </h2>
-          <a id="goal-hensachi-link" href="#" target="_blank" rel="noopener noreferrer" class="no-print text-xs font-black text-indigo-700 bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 px-3 py-1.5 rounded-xl transition flex items-center gap-1.5">
-            <i class="fa-solid fa-map-location-dot"></i>
-            <span>高校偏差値マップで調べる</span>
-            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-          </a>
+          <div class="no-print flex flex-wrap gap-1.5">
+            <a id="goal-hensachi-link" href="#" target="_blank" rel="noopener noreferrer" class="text-[11px] font-black text-indigo-700 bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 px-2.5 py-1.5 rounded-xl transition flex items-center gap-1">
+              <i class="fa-solid fa-map-location-dot"></i>
+              <span>高校偏差値マップ</span>
+            </a>
+            <a id="goal-daigaku-link" href="#" target="_blank" rel="noopener noreferrer" class="text-[11px] font-black text-violet-700 bg-violet-50 hover:bg-violet-100 border border-violet-200 px-2.5 py-1.5 rounded-xl transition flex items-center gap-1">
+              <span>🧭</span>
+              <span>大学羅針盤</span>
+            </a>
+          </div>
         </div>
 
         <p class="no-print text-[11px] text-slate-500 leading-relaxed">
@@ -227,7 +256,6 @@
         </div>
       </div>
 
-      <!-- 右：現在の位置・判定カード -->
       <div id="status-card" class="lg:col-span-5 bg-white rounded-3xl border-2 border-slate-200 shadow-sm p-5 flex flex-col justify-between gap-3">
         <div class="flex items-start justify-between gap-2">
           <div>
@@ -237,9 +265,7 @@
           <div id="status-char-box" class="w-12 h-12 rounded-2xl bg-amber-50 border border-amber-200 p-1 flex items-center justify-center overflow-hidden flex-shrink-0"></div>
         </div>
 
-        <div id="status-body" class="space-y-3 flex-grow flex flex-col justify-center">
-          <!-- JSで描画 -->
-        </div>
+        <div id="status-body" class="space-y-3 flex-grow flex flex-col justify-center"></div>
       </div>
     </section>
 
@@ -254,7 +280,6 @@
           <p class="text-[11px] text-slate-500 mt-0.5">赤い点線が第1志望ラインです。未受験の教科は自動でスキップして繋がります。</p>
         </div>
 
-        <!-- 表示切替＆学年フィルタ -->
         <div class="no-print flex flex-wrap items-center gap-2">
           <div class="bg-slate-100 p-1 rounded-xl inline-flex text-xs font-black">
             <button type="button" onclick="setChartMode('overall')" id="mode-btn-overall" class="px-3 py-1.5 rounded-lg transition">総合</button>
@@ -265,7 +290,6 @@
         </div>
       </div>
 
-      <!-- グラフキャンバス or 空状態 -->
       <div id="chart-empty-state" class="hidden py-10 text-center space-y-3 bg-slate-50 rounded-2xl border border-dashed border-slate-300">
         <p class="text-sm font-black text-slate-700">まだテストの記録がありません</p>
         <p class="text-xs text-slate-500">下のフォームからテスト・模試の結果を入力すると、ここに成長グラフが表示されます！</p>
@@ -299,7 +323,6 @@
       <form id="record-form" onsubmit="saveRecord(event)" class="space-y-4">
         <input type="hidden" id="rec-id" value="" />
 
-        <!-- 学年・受験日・テスト名 -->
         <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
           <div class="sm:col-span-3">
             <label class="block text-xs font-black text-slate-700 mb-1">学年 <span class="text-rose-500">*</span></label>
@@ -336,7 +359,6 @@
           </div>
         </div>
 
-        <!-- 総合偏差値 ＋ 主要5教科 -->
         <div class="bg-slate-50 rounded-2xl border border-slate-200 p-4 space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <span class="text-xs font-black text-slate-800">受けた教科の偏差値を入力（2科・3科・4科・5科どれでも空欄OK！）</span>
@@ -370,7 +392,6 @@
             </div>
           </div>
 
-          <!-- 実技4教科（9教科用アコーディオン） -->
           <div>
             <button type="button" onclick="togglePracticalFields()" class="text-xs font-black text-indigo-700 hover:text-indigo-900 flex items-center gap-1.5 py-1">
               <i id="practical-arrow" class="fa-solid fa-chevron-right text-[10px] transition-transform"></i>
@@ -397,7 +418,6 @@
           </div>
         </div>
 
-        <!-- 振り返りメモ＋送信 -->
         <div class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-end">
           <div class="flex-1">
             <label class="block text-xs font-black text-slate-700 mb-1">振り返り一言メモ（任意・偏差値日記）</label>
@@ -447,16 +467,21 @@
 
   </main>
 
-  <!-- フッター -->
+  <!-- フッター（全10ページ統一導線） -->
   <footer class="no-print bg-slate-900 text-slate-400 border-t-4 border-emerald-400 mt-10 py-8 text-center text-xs px-4 space-y-2">
     <div class="flex flex-wrap justify-center gap-4 font-bold">
-      <a id="foot-home" href="#" class="hover:text-emerald-300">🏠 プリント番長 トップ</a>
-      <a id="foot-dojo" href="#" class="hover:text-emerald-300">🔥 4択道場</a>
-      <a id="foot-eiken" href="#" class="hover:text-emerald-300">⚔️ 英検クエスト</a>
-      <a id="foot-lab" href="#" class="hover:text-emerald-300">🧪 番長ラボ</a>
-      <a id="foot-hensachi" href="#" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-300">🗺️ 高校偏差値マップ</a>
+      <a id="foot-home" href="#" class="hover:text-emerald-300">🏠 無料プリント</a>
+      <a id="foot-dojo" href="#" class="hover:text-amber-300">⚡ 4択道場</a>
+      <a id="foot-eiken" href="#" class="hover:text-amber-300">⚔️ 英検クエスト</a>
+      <a id="foot-lab" href="#" class="hover:text-cyan-300">🧪 番長ラボ</a>
+      <a id="foot-hensachi" href="#" target="_blank" rel="noopener noreferrer" class="hover:text-sky-300">🗺️ 高校偏差値</a>
+      <span class="text-emerald-300">📈 成長カルテ</span>
+      <a id="foot-daigaku" href="#" class="hover:text-indigo-300">🧭 大学羅針盤</a>
+      <a id="foot-ougi" href="#" class="hover:text-amber-300">📜 受験奥義</a>
+      <a id="foot-nayami" href="#" class="hover:text-emerald-300">🌳 知恵の木</a>
+      <a id="foot-privacy" href="#" class="hover:text-white underline decoration-slate-500">運営者情報・プライバシーポリシー</a>
     </div>
-    <p class="text-slate-500">&copy; プリント番長「成長カルテ」 All Rights Reserved.</p>
+    <p class="text-slate-500">&copy; プリント番長「成長カルテ」 Ver.1.3 All Rights Reserved.</p>
   </footer>
 
   <!-- バックアップ / 復元モーダル -->
@@ -496,6 +521,9 @@
   </div>
 
   <script>
+    // ============================================================
+    // 1. マスタ・定数・状態管理
+    // ============================================================
     const STORAGE_KEY = 'print_bancho_karte_v1';
     const GRADE_ORDER = ['小1','小2','小3','小4','小5','小6','中1','中2','中3','高1','高2','高3'];
 
@@ -512,190 +540,107 @@
     ];
 
     let state = {
-      goals: {
-        g1Name: '',
-        g1Score: null,
-        g2Name: '',
-        g2Score: null
-      },
+      goals: { g1Name: '', g1Score: null, g2Name: '', g2Score: null },
       records: []
     };
-
-    let chartMode = 'overall'; // 'overall' | '5sub' | '9sub'
-    let gradeFilter = 'all';   // 'all' | '小1' ... '高3'
+    let chartMode     = 'overall';
+    let gradeFilter   = 'all';
     let chartInstance = null;
 
-    function $id(id) { return document.getElementById(id); }
+    // ============================================================
+    // 2. 汎用ヘルパー・画像設定・外部リンク初期化・SNSシェア
+    // ============================================================
+    const $id = id => document.getElementById(id);
 
     function esc(str) {
-      return String(str || '').replace(/[&<>'"]/g, tag => ({
-        '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;'
-      }[tag] || tag));
+      return String(str || '').replace(/[&<>'"]/g, tag => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[tag] || tag));
     }
-
-    function isElemGrade(grade) {
-      return String(grade || '').startsWith('小');
-    }
-
-    function getSubjectLabel(subDef, grade) {
-      if (subDef.key === 'math') {
-        return isElemGrade(grade) ? '算数' : '数学';
-      }
-      return subDef.label;
-    }
-
+    const isElemGrade       = grade => String(grade || '').startsWith('小');
+    const getSubjectLabel   = (subDef, grade) => (subDef.key === 'math' && isElemGrade(grade)) ? '算数' : subDef.label;
     function getChartMathLabel(records) {
       if (!records || records.length === 0) return '数学';
-      const hasElem = records.some(r => isElemGrade(r.grade));
-      const hasNonElem = records.some(r => !isElemGrade(r.grade));
-      if (hasElem && !hasNonElem) return '算数';
-      if (hasElem && hasNonElem) return '数学/算数';
-      return '数学';
+      const hasElem = records.some(r => isElemGrade(r.grade)), hasNonElem = records.some(r => !isElemGrade(r.grade));
+      return (hasElem && !hasNonElem) ? '算数' : (hasElem ? '数学/算数' : '数学');
     }
-
     function updateFormSubjectLabels() {
-      const g = $id('rec-grade') ? $id('rec-grade').value : '中3';
-      const lbl = $id('label-rec-math');
+      const g = $id('rec-grade') ? $id('rec-grade').value : '中3', lbl = $id('label-rec-math');
       if (lbl) lbl.textContent = isElemGrade(g) ? '算数' : '数学';
     }
 
     function setupTopBanner() {
-      const wrapper = $id('top-banner-wrapper');
-      const img = $id('top-banner-img');
+      const wrapper = $id('top-banner-wrapper'), img = $id('top-banner-img');
       if (!wrapper || !img || !Array.isArray(BANNER_CANDIDATES) || BANNER_CANDIDATES.length === 0) return;
       let idx = 0;
-      img.onload = () => {
-        wrapper.classList.remove('hidden');
-      };
-      img.onerror = () => {
-        idx++;
-        if (idx < BANNER_CANDIDATES.length) {
-          img.src = BANNER_CANDIDATES[idx];
-        } else {
-          wrapper.classList.add('hidden');
-        }
-      };
+      img.onload  = () => wrapper.classList.remove('hidden');
+      img.onerror = () => { idx++; if (idx < BANNER_CANDIDATES.length) img.src = BANNER_CANDIDATES[idx]; else wrapper.classList.add('hidden'); };
       img.src = BANNER_CANDIDATES[0];
     }
 
-    function renderPrintQrCode() {
-      const imgEl = $id('print-qr-img');
-      if (!imgEl || typeof qrcode !== 'function') return;
-      try {
-        const qr = qrcode(0, 'H');
-        qr.addData(KARTE_URL);
-        qr.make();
-        const count = qr.getModuleCount();
-        const size = 240;
-        const margin = 12;
-        const cell = (size - margin * 2) / count;
-        const canvas = document.createElement('canvas');
-        canvas.width = size;
-        canvas.height = size;
-        const ctx = canvas.getContext('2d');
-
-        ctx.fillStyle = '#ffffff';
-        ctx.fillRect(0, 0, size, size);
-
-        ctx.fillStyle = '#1e1b4b';
-        for (let r = 0; r < count; r++) {
-          for (let c = 0; c < count; c++) {
-            if (qr.isDark(r, c)) {
-              ctx.fillRect(
-                Math.floor(margin + c * cell),
-                Math.floor(margin + r * cell),
-                Math.ceil(cell),
-                Math.ceil(cell)
-              );
-            }
-          }
-        }
-
-        const updateImg = () => {
-          try { imgEl.src = canvas.toDataURL('image/png'); } catch (e) {}
-        };
-        updateImg();
-
-        const icon = new Image();
-        icon.crossOrigin = 'anonymous';
-        icon.onload = () => {
-          try {
-            const boxSize = Math.round(size * 0.24);
-            const x = Math.round((size - boxSize) / 2);
-            const y = Math.round((size - boxSize) / 2);
-            ctx.fillStyle = '#ffffff';
-            ctx.fillRect(x - 3, y - 3, boxSize + 6, boxSize + 6);
-            ctx.drawImage(icon, x, y, boxSize, boxSize);
-            updateImg();
-          } catch (e) {}
-        };
-        icon.src = 'favicon.jpg';
-      } catch (e) {}
-    }
-
-    function updatePrintDateLabel() {
-      const el = $id('print-date-label');
-      if (!el) return;
-      const now = new Date();
-      el.textContent = `印刷日：${now.getFullYear()}年${now.getMonth() + 1}月${now.getDate()}日`;
-    }
-
-    function triggerPrint() {
-      updatePrintDateLabel();
-      renderPrintQrCode();
-      if (chartInstance) {
-        try { chartInstance.resize(); } catch (e) {}
-      }
-      setTimeout(() => window.print(), 120);
-    }
-
     function getDriveImageCandidates(rawUrl) {
-      const trimmed = String(rawUrl || '').trim();
-      const match = trimmed.match(/\/d\/([a-zA-Z0-9_-]+)/) || trimmed.match(/id=([a-zA-Z0-9_-]+)/);
+      const match = String(rawUrl || '').trim().match(/\/d\/([a-zA-Z0-9_-]+)/) || String(rawUrl || '').trim().match(/id=([a-zA-Z0-9_-]+)/);
       if (match && match[1]) {
         const id = match[1];
-        return [
-          `https://lh3.googleusercontent.com/d/${id}`,
-          `https://drive.google.com/thumbnail?id=${id}&sz=w1000`,
-          `https://lh4.googleusercontent.com/d/${id}`
-        ];
+        return [`https://lh3.googleusercontent.com/d/${id}`, `https://drive.google.com/thumbnail?id=${id}&sz=w1000`, `https://lh4.googleusercontent.com/d/${id}`];
       }
       return [];
     }
-
     function setCharImg(boxId, rawUrl, fallbackEmoji) {
       const box = $id(boxId);
       if (!box) return;
       const cands = getDriveImageCandidates(rawUrl);
-      if (cands.length === 0) {
-        box.innerHTML = `<span class="text-2xl">${fallbackEmoji}</span>`;
-        return;
-      }
+      if (cands.length === 0) { box.innerHTML = `<span class="text-2xl">${fallbackEmoji}</span>`; return; }
       const img = document.createElement('img');
-      img.alt = 'プリント番長';
-      img.referrerPolicy = 'no-referrer';
-      img.className = 'w-full h-full object-contain';
+      img.alt = 'プリント番長'; img.referrerPolicy = 'no-referrer'; img.className = 'w-full h-full object-contain';
       let idx = 0;
-      img.onerror = () => {
-        idx++;
-        if (idx < cands.length) img.src = cands[idx];
-        else box.innerHTML = `<span class="text-2xl">${fallbackEmoji}</span>`;
-      };
+      img.onerror = () => { idx++; if (idx < cands.length) img.src = cands[idx]; else box.innerHTML = `<span class="text-2xl">${fallbackEmoji}</span>`; };
       img.src = cands[0];
-      box.innerHTML = '';
-      box.appendChild(img);
+      box.innerHTML = ''; box.appendChild(img);
     }
 
     function setupLinks() {
-      ['nav-home', 'foot-home'].forEach(id => { if ($id(id)) $id(id).href = MAIN_SITE_URL; });
-      ['nav-dojo', 'foot-dojo'].forEach(id => { if ($id(id)) $id(id).href = DOJO_URL; });
-      if ($id('foot-eiken')) $id('foot-eiken').href = EIKEN_QUEST_URL;
-      if ($id('foot-lab')) $id('foot-lab').href = LAB_URL;
-      ['nav-hensachi', 'goal-hensachi-link', 'foot-hensachi'].forEach(id => {
-        if ($id(id)) $id(id).href = HENSACHI_URL;
+      const linkMap = [
+        [MAIN_SITE_URL,   ['nav-home', 'bar-home', 'foot-home']],
+        [DOJO_URL,        ['nav-dojo', 'bar-dojo', 'foot-dojo']],
+        [EIKEN_QUEST_URL, ['bar-eiken', 'foot-eiken']],
+        [LAB_URL,         ['bar-lab', 'foot-lab']],
+        [HENSACHI_URL,    ['nav-hensachi', 'bar-hensachi', 'goal-hensachi-link', 'foot-hensachi']],
+        [DAIGAKU_URL,     ['bar-daigaku', 'goal-daigaku-link', 'foot-daigaku']],
+        [OUGI_URL,        ['bar-ougi', 'foot-ougi']],
+        [NAYAMI_URL,      ['bar-nayami', 'foot-nayami']],
+        [PRIVACY_URL,     ['foot-privacy']]
+      ];
+      linkMap.forEach(([url, ids]) => {
+        ids.forEach(id => { const el = $id(id); if (el) el.href = url; });
       });
     }
 
+    function shareKarteOnLine() {
+      const text = '無料・登録不要の「成長カルテ」｜小・中・高の模試やテスト偏差値をグラフ化して目標校までの距離を見える化！';
+      try { if (typeof gtag === 'function') gtag('event', 'karte_share', { method: 'line' }); } catch (e) {}
+      window.open(`https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(KARTE_URL)}&text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
+    }
+    async function copyKarteUrl(btnId) {
+      try { if (typeof gtag === 'function') gtag('event', 'karte_share', { method: 'copy_url' }); } catch (e) {}
+      let copied = false;
+      try { if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(KARTE_URL); copied = true; } } catch (e) {}
+      if (!copied) {
+        const ta = document.createElement('textarea');
+        ta.value = KARTE_URL; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { copied = document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+      const btn = $id(btnId);
+      if (btn && copied) {
+        const orig = btn.innerHTML;
+        btn.innerHTML = '<i class="fa-solid fa-check text-emerald-300"></i>';
+        setTimeout(() => { btn.innerHTML = orig; }, 2000);
+      }
+    }
+
+    // ============================================================
+    // 3. ローカル保存・目標・テスト記録CRUD
+    // ============================================================
     function loadState() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
@@ -703,9 +648,9 @@
           const parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
             state.goals = {
-              g1Name: parsed.goals?.g1Name || '',
+              g1Name:  parsed.goals?.g1Name || '',
               g1Score: parsed.goals?.g1Score != null ? Number(parsed.goals.g1Score) : null,
-              g2Name: parsed.goals?.g2Name || '',
+              g2Name:  parsed.goals?.g2Name || '',
               g2Score: parsed.goals?.g2Score != null ? Number(parsed.goals.g2Score) : null
             };
             state.records = Array.isArray(parsed.records) ? parsed.records : [];
@@ -713,44 +658,25 @@
         }
       } catch (e) {}
     }
-
     function persistState() {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-      } catch (e) {
-        alert('ブラウザの保存容量がいっぱいか、保存がブロックされています。');
-      }
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+      catch (e) { alert('ブラウザの保存容量がいっぱいか、保存がブロックされています。'); }
     }
-
     function parseNumOrNull(val) {
       if (val === '' || val === null || val === undefined) return null;
       const n = Number(val);
       return Number.isFinite(n) ? Math.round(n * 10) / 10 : null;
     }
-
     function computeRecordOverall(rec) {
       if (rec.total != null && Number.isFinite(rec.total)) return rec.total;
-      const mainVals = ['en', 'math', 'jp', 'sci', 'soc']
-        .map(k => rec.scores?.[k])
-        .filter(v => v != null && Number.isFinite(v));
-      if (mainVals.length > 0) {
-        const avg = mainVals.reduce((a, b) => a + b, 0) / mainVals.length;
-        return Math.round(avg * 10) / 10;
-      }
-      const allVals = SUBJECT_DEFS
-        .map(s => rec.scores?.[s.key])
-        .filter(v => v != null && Number.isFinite(v));
-      if (allVals.length > 0) {
-        const avg = allVals.reduce((a, b) => a + b, 0) / allVals.length;
-        return Math.round(avg * 10) / 10;
-      }
-      return null;
+      const mainVals = ['en', 'math', 'jp', 'sci', 'soc'].map(k => rec.scores?.[k]).filter(v => v != null && Number.isFinite(v));
+      if (mainVals.length > 0) return Math.round((mainVals.reduce((a, b) => a + b, 0) / mainVals.length) * 10) / 10;
+      const allVals = SUBJECT_DEFS.map(s => rec.scores?.[s.key]).filter(v => v != null && Number.isFinite(v));
+      return allVals.length > 0 ? Math.round((allVals.reduce((a, b) => a + b, 0) / allVals.length) * 10) / 10 : null;
     }
-
     function getSortedRecords(asc = true) {
       return [...state.records].sort((a, b) => {
-        const dA = a.date || '';
-        const dB = b.date || '';
+        const dA = a.date || '', dB = b.date || '';
         if (dA !== dB) return asc ? dA.localeCompare(dB) : dB.localeCompare(dA);
         return asc ? (a.createdAt || 0) - (b.createdAt || 0) : (b.createdAt || 0) - (a.createdAt || 0);
       });
@@ -758,22 +684,19 @@
 
     function saveGoals() {
       state.goals = {
-        g1Name: $id('goal1-name').value.trim(),
+        g1Name:  $id('goal1-name').value.trim(),
         g1Score: parseNumOrNull($id('goal1-score').value),
-        g2Name: $id('goal2-name').value.trim(),
+        g2Name:  $id('goal2-name').value.trim(),
         g2Score: parseNumOrNull($id('goal2-score').value)
       };
-      persistState();
-      renderAll();
-
+      persistState(); renderAll();
       const msg = $id('goal-saved-msg');
       msg.classList.remove('opacity-0');
       setTimeout(() => msg.classList.add('opacity-0'), 2200);
     }
 
     function togglePracticalFields(forceOpen = null) {
-      const wrap = $id('practical-fields-wrap');
-      const arrow = $id('practical-arrow');
+      const wrap = $id('practical-fields-wrap'), arrow = $id('practical-arrow');
       const shouldOpen = forceOpen !== null ? forceOpen : wrap.classList.contains('hidden');
       wrap.classList.toggle('hidden', !shouldOpen);
       arrow.classList.toggle('rotate-90', shouldOpen);
@@ -781,101 +704,42 @@
 
     function saveRecord(e) {
       e.preventDefault();
-      const editId = $id('rec-id').value.trim();
-      const grade = $id('rec-grade').value;
-      const date = $id('rec-date').value;
-      const name = $id('rec-name').value.trim();
-      const total = parseNumOrNull($id('rec-total').value);
-      const memo = $id('rec-memo').value.trim();
-
-      const scores = {};
-      let hasAnyScore = total != null;
-      SUBJECT_DEFS.forEach(s => {
-        const val = parseNumOrNull($id(`rec-${s.key}`).value);
-        if (val != null) {
-          scores[s.key] = val;
-          hasAnyScore = true;
-        }
-      });
-
-      if (!name || !date) {
-        alert('受験日とテスト名を入力してください。');
-        return;
-      }
-      if (!hasAnyScore) {
-        alert('総合偏差値または教科の偏差値を1つ以上入力してください。');
-        return;
-      }
+      const editId = $id('rec-id').value.trim(), grade = $id('rec-grade').value, date = $id('rec-date').value, name = $id('rec-name').value.trim();
+      const total = parseNumOrNull($id('rec-total').value), memo = $id('rec-memo').value.trim();
+      const scores = {}; let hasAnyScore = total != null;
+      SUBJECT_DEFS.forEach(s => { const val = parseNumOrNull($id(`rec-${s.key}`).value); if (val != null) { scores[s.key] = val; hasAnyScore = true; } });
+      if (!name || !date) { alert('受験日とテスト名を入力してください。'); return; }
+      if (!hasAnyScore) { alert('総合偏差値または教科の偏差値を1つ以上入力してください。'); return; }
 
       if (editId) {
         const idx = state.records.findIndex(r => r.id === editId);
-        if (idx >= 0) {
-          state.records[idx] = {
-            ...state.records[idx],
-            grade, date, name, total, scores, memo
-          };
-        }
+        if (idx >= 0) state.records[idx] = { ...state.records[idx], grade, date, name, total, scores, memo };
       } else {
-        state.records.push({
-          id: 'R_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
-          grade, date, name, total, scores, memo,
-          createdAt: Date.now()
-        });
+        state.records.push({ id: 'R_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6), grade, date, name, total, scores, memo, createdAt: Date.now() });
       }
-
-      persistState();
-      resetForm(grade);
-      renderAll();
+      persistState(); resetForm(grade); renderAll();
     }
 
     function editRecord(id) {
       const r = state.records.find(item => item.id === id);
       if (!r) return;
-      $id('rec-id').value = r.id;
-      $id('rec-grade').value = r.grade || '中3';
-      $id('rec-date').value = r.date || '';
-      $id('rec-name').value = r.name || '';
-      $id('rec-total').value = r.total != null ? r.total : '';
-      $id('rec-memo').value = r.memo || '';
-
+      $id('rec-id').value = r.id; $id('rec-grade').value = r.grade || '中3'; $id('rec-date').value = r.date || '';
+      $id('rec-name').value = r.name || ''; $id('rec-total').value = r.total != null ? r.total : ''; $id('rec-memo').value = r.memo || '';
       let hasPractical = false;
-      SUBJECT_DEFS.forEach(s => {
-        const v = r.scores?.[s.key];
-        $id(`rec-${s.key}`).value = v != null ? v : '';
-        if (!s.isMain && v != null) hasPractical = true;
-      });
+      SUBJECT_DEFS.forEach(s => { const v = r.scores?.[s.key]; $id(`rec-${s.key}`).value = v != null ? v : ''; if (!s.isMain && v != null) hasPractical = true; });
       if (hasPractical) togglePracticalFields(true);
       updateFormSubjectLabels();
-
       $id('form-heading').textContent = '記録を編集する';
       $id('save-record-btn').innerHTML = '<i class="fa-solid fa-check"></i><span>変更を保存する</span>';
       $id('cancel-edit-btn').classList.remove('hidden');
       $id('record-form-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
-
-    function deleteRecord(id) {
-      if (!confirm('このテスト記録を削除しますか？')) return;
-      state.records = state.records.filter(r => r.id !== id);
-      persistState();
-      renderAll();
-    }
-
-    function clearAllRecords() {
-      if (!confirm('登録されているすべてのテスト記録を消去しますか？（目標校の設定は残ります）')) return;
-      state.records = [];
-      persistState();
-      resetForm();
-      renderAll();
-    }
+    function deleteRecord(id) { if (!confirm('このテスト記録を削除しますか？')) return; state.records = state.records.filter(r => r.id !== id); persistState(); renderAll(); }
+    function clearAllRecords() { if (!confirm('登録されているすべてのテスト記録を消去しますか？（目標校の設定は残ります）')) return; state.records = []; persistState(); resetForm(); renderAll(); }
 
     function resetForm(keepGrade = null) {
-      $id('rec-id').value = '';
-      $id('rec-name').value = '';
-      $id('rec-total').value = '';
-      $id('rec-memo').value = '';
-      if (keepGrade && GRADE_ORDER.includes(keepGrade)) {
-        $id('rec-grade').value = keepGrade;
-      }
+      $id('rec-id').value = ''; $id('rec-name').value = ''; $id('rec-total').value = ''; $id('rec-memo').value = '';
+      if (keepGrade && GRADE_ORDER.includes(keepGrade)) $id('rec-grade').value = keepGrade;
       SUBJECT_DEFS.forEach(s => { $id(`rec-${s.key}`).value = ''; });
       $id('rec-date').value = new Date().toISOString().slice(0, 10);
       $id('form-heading').textContent = 'テスト・模試の結果を記録する';
@@ -884,290 +748,128 @@
       updateFormSubjectLabels();
     }
 
-    function setChartMode(mode) {
-      chartMode = mode;
-      updateControlButtons();
-      renderChart();
-    }
-
-    function setGradeFilter(gf) {
-      gradeFilter = gf;
-      updateControlButtons();
-      renderChart();
-    }
-
+    // ============================================================
+    // 4. 判定カード・Chart.jsグラフ・履歴描画
+    // ============================================================
+    function setChartMode(mode) { chartMode = mode; updateControlButtons(); renderChart(); }
+    function setGradeFilter(gf) { gradeFilter = gf; updateControlButtons(); renderChart(); }
     function renderGradeFilterBar() {
       const bar = $id('grade-filter-bar');
       if (!bar) return;
       const availableGrades = GRADE_ORDER.filter(g => state.records.some(r => r.grade === g));
-      if (gradeFilter !== 'all' && !availableGrades.includes(gradeFilter)) {
-        gradeFilter = 'all';
-      }
+      if (gradeFilter !== 'all' && !availableGrades.includes(gradeFilter)) gradeFilter = 'all';
       const items = [{ key: 'all', label: '全期間' }, ...availableGrades.map(g => ({ key: g, label: g }))];
-      bar.innerHTML = items.map(it => {
-        const active = gradeFilter === it.key;
-        return `<button type="button" onclick="setGradeFilter('${esc(it.key)}')" class="px-2.5 py-1.5 rounded-lg transition ${active ? 'bg-slate-900 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900'}">${esc(it.label)}</button>`;
-      }).join('');
+      bar.innerHTML = items.map(it => `<button type="button" onclick="setGradeFilter('${esc(it.key)}')" class="px-2.5 py-1.5 rounded-lg transition ${gradeFilter === it.key ? 'bg-slate-900 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900'}">${esc(it.label)}</button>`).join('');
     }
-
     function updateControlButtons() {
       ['overall', '5sub', '9sub'].forEach(m => {
         const btn = $id(`mode-btn-${m}`);
-        if (!btn) return;
-        btn.className = (chartMode === m)
-          ? 'px-3 py-1.5 rounded-lg bg-indigo-600 text-white shadow-sm transition'
-          : 'px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition';
+        if (btn) btn.className = (chartMode === m) ? 'px-3 py-1.5 rounded-lg bg-indigo-600 text-white shadow-sm transition' : 'px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition';
       });
       renderGradeFilterBar();
     }
-
     function renderGoalInputs() {
-      $id('goal1-name').value = state.goals.g1Name || '';
-      $id('goal1-score').value = state.goals.g1Score != null ? state.goals.g1Score : '';
-      $id('goal2-name').value = state.goals.g2Name || '';
-      $id('goal2-score').value = state.goals.g2Score != null ? state.goals.g2Score : '';
+      $id('goal1-name').value = state.goals.g1Name || ''; $id('goal1-score').value = state.goals.g1Score != null ? state.goals.g1Score : '';
+      $id('goal2-name').value = state.goals.g2Name || ''; $id('goal2-score').value = state.goals.g2Score != null ? state.goals.g2Score : '';
     }
 
     function renderStatusCard() {
-      const box = $id('status-body');
-      const sortedDesc = getSortedRecords(false);
-      const latest = sortedDesc[0];
-
+      const box = $id('status-body'), sortedDesc = getSortedRecords(false), latest = sortedDesc[0];
       if (!latest) {
         setCharImg('status-char-box', CHAR_IMG_NORMAL, '🎓');
-        box.innerHTML = `
-          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center space-y-1.5">
-            <p class="text-xs sm:text-sm font-black text-slate-700">テスト結果を1件記録すると判定が出ます！</p>
-            <p class="text-[11px] text-slate-500">目標校との差や、今やるべきおすすめ教科を自動でお知らせします。</p>
-          </div>
-        `;
+        box.innerHTML = '<div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center space-y-1.5"><p class="text-xs sm:text-sm font-black text-slate-700">テスト結果を1件記録すると判定が出ます！</p><p class="text-[11px] text-slate-500">目標校との差や、今やるべきおすすめ教科を自動でお知らせします。</p></div>';
         return;
       }
 
-      const latestOverall = computeRecordOverall(latest);
-      const g1Score = state.goals.g1Score;
-      const g1Label = state.goals.g1Name || '第1志望校';
-
+      const latestOverall = computeRecordOverall(latest), g1Score = state.goals.g1Score, g1Label = state.goals.g1Name || '第1志望校';
       let diffHtml = '';
       if (latestOverall != null && g1Score != null) {
         const diff = Math.round((latestOverall - g1Score) * 10) / 10;
         if (diff >= 0) {
           setCharImg('status-char-box', CHAR_IMG_JUMP, '🎉');
-          diffHtml = `
-            <div class="bg-emerald-50 border-2 border-emerald-300 rounded-2xl p-3.5">
-              <div class="text-xs font-black text-emerald-800">🎉 ${esc(g1Label)}（偏差値${g1Score}）合格圏内！</div>
-              <div class="text-xl sm:text-2xl font-black text-emerald-700 mt-0.5">現在 ${latestOverall} <span class="text-xs font-bold">（目標 +${diff}）</span></div>
-            </div>
-          `;
+          diffHtml = `<div class="bg-emerald-50 border-2 border-emerald-300 rounded-2xl p-3.5"><div class="text-xs font-black text-emerald-800">🎉 ${esc(g1Label)}（偏差値${g1Score}）合格圏内！</div><div class="text-xl sm:text-2xl font-black text-emerald-700 mt-0.5">現在 ${latestOverall} <span class="text-xs font-bold">（目標 +${diff}）</span></div></div>`;
         } else if (diff >= -3) {
           setCharImg('status-char-box', CHAR_IMG_HAPPY, '🔥');
-          diffHtml = `
-            <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-3.5">
-              <div class="text-xs font-black text-amber-900">🔥 ${esc(g1Label)}（偏差値${g1Score}）まであと少し！</div>
-              <div class="text-xl sm:text-2xl font-black text-amber-700 mt-0.5">現在 ${latestOverall} <span class="text-xs font-bold">（あと +${Math.abs(diff)}）</span></div>
-            </div>
-          `;
+          diffHtml = `<div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-3.5"><div class="text-xs font-black text-amber-900">🔥 ${esc(g1Label)}（偏差値${g1Score}）まであと少し！</div><div class="text-xl sm:text-2xl font-black text-amber-700 mt-0.5">現在 ${latestOverall} <span class="text-xs font-bold">（あと +${Math.abs(diff)}）</span></div></div>`;
         } else {
           setCharImg('status-char-box', CHAR_IMG_NORMAL, '💪');
-          diffHtml = `
-            <div class="bg-indigo-50 border-2 border-indigo-200 rounded-2xl p-3.5">
-              <div class="text-xs font-black text-indigo-900">💪 ${esc(g1Label)}（偏差値${g1Score}）への挑戦中！</div>
-              <div class="text-xl sm:text-2xl font-black text-indigo-700 mt-0.5">現在 ${latestOverall} <span class="text-xs font-bold">（あと +${Math.abs(diff)}）</span></div>
-            </div>
-          `;
+          diffHtml = `<div class="bg-indigo-50 border-2 border-indigo-200 rounded-2xl p-3.5"><div class="text-xs font-black text-indigo-900">💪 ${esc(g1Label)}（偏差値${g1Score}）への挑戦中！</div><div class="text-xl sm:text-2xl font-black text-indigo-700 mt-0.5">現在 ${latestOverall} <span class="text-xs font-bold">（あと +${Math.abs(diff)}）</span></div></div>`;
         }
       } else {
         setCharImg('status-char-box', CHAR_IMG_HAPPY, '📊');
-        diffHtml = `
-          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5">
-            <div class="text-xs font-bold text-slate-600">最新の記録（${esc(latest.name)}）</div>
-            <div class="text-xl font-black text-slate-900 mt-0.5">総合偏差値 ${latestOverall != null ? latestOverall : '—'}</div>
-            <div class="text-[11px] text-indigo-600 font-bold mt-0.5">※ 左で目標偏差値を保存すると合格圏判定が出ます</div>
-          </div>
-        `;
+        diffHtml = `<div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5"><div class="text-xs font-bold text-slate-600">最新の記録（${esc(latest.name)}）</div><div class="text-xl font-black text-slate-900 mt-0.5">総合偏差値 ${latestOverall != null ? latestOverall : '—'}</div><div class="text-[11px] text-indigo-600 font-bold mt-0.5">※ 左で目標偏差値を保存すると合格圏判定が出ます</div></div>`;
       }
 
       let weakest = null;
-      SUBJECT_DEFS.filter(s => s.isMain).forEach(s => {
-        const v = latest.scores?.[s.key];
-        if (v != null && (!weakest || v < weakest.val)) {
-          weakest = { def: s, val: v };
-        }
-      });
-
+      SUBJECT_DEFS.filter(s => s.isMain).forEach(s => { const v = latest.scores?.[s.key]; if (v != null && (!weakest || v < weakest.val)) weakest = { def: s, val: v }; });
       const weakestLabel = weakest ? getSubjectLabel(weakest.def, latest.grade) : '';
       const prescriptionHtml = weakest ? `
         <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3 space-y-2">
-          <div class="text-[11px] font-black text-slate-700 flex items-center justify-between">
-            <span>💊 のびしろ教科：<strong class="text-rose-600">${weakestLabel}（${weakest.val}）</strong></span>
-          </div>
+          <div class="text-[11px] font-black text-slate-700"><span>💊 のびしろ教科：<strong class="text-rose-600">${weakestLabel}（${weakest.val}）</strong></span></div>
           <div class="no-print flex flex-wrap gap-1.5 text-[11px] font-black">
             <a href="${MAIN_SITE_URL}#prints" class="bg-indigo-600 hover:bg-indigo-700 text-white px-2.5 py-1.5 rounded-lg transition">📄 ${weakestLabel}プリント</a>
-            <a href="${DOJO_URL}" class="bg-orange-500 hover:bg-orange-600 text-white px-2.5 py-1.5 rounded-lg transition">🔥 4択道場で特訓</a>
-            <a href="${LAB_URL}" class="bg-cyan-600 hover:bg-cyan-700 text-white px-2.5 py-1.5 rounded-lg transition">🧪 科学勉強法</a>
+            <a href="${DOJO_URL}" class="bg-orange-500 hover:bg-orange-600 text-white px-2.5 py-1.5 rounded-lg transition">🔥 4択道場</a>
+            <a href="${OUGI_URL}" class="bg-amber-600 hover:bg-amber-700 text-white px-2.5 py-1.5 rounded-lg transition">📜 受験奥義</a>
+            <a href="${LAB_URL}" class="bg-cyan-600 hover:bg-cyan-700 text-white px-2.5 py-1.5 rounded-lg transition">🧪 勉強法</a>
           </div>
-        </div>
-      ` : '';
+        </div>` : '';
 
       box.innerHTML = diffHtml + prescriptionHtml;
     }
 
     function renderChart() {
-      const sorted = getSortedRecords(true).filter(r => {
-        if (gradeFilter === 'all') return true;
-        return r.grade === gradeFilter;
-      });
-
-      const emptyEl = $id('chart-empty-state');
-      const wrapEl = $id('chart-canvas-wrap');
-
+      const sorted = getSortedRecords(true).filter(r => gradeFilter === 'all' || r.grade === gradeFilter);
+      const emptyEl = $id('chart-empty-state'), wrapEl = $id('chart-canvas-wrap');
       if (sorted.length === 0) {
-        emptyEl.classList.remove('hidden');
-        wrapEl.classList.add('hidden');
-        if (chartInstance) {
-          chartInstance.destroy();
-          chartInstance = null;
-        }
+        emptyEl.classList.remove('hidden'); wrapEl.classList.add('hidden');
+        if (chartInstance) { chartInstance.destroy(); chartInstance = null; }
         return;
       }
+      emptyEl.classList.add('hidden'); wrapEl.classList.remove('hidden');
 
-      emptyEl.classList.add('hidden');
-      wrapEl.classList.remove('hidden');
-
-      const labels = sorted.map(r => `[${r.grade}] ${r.name}`);
-      const datasets = [];
-      const mathLabel = getChartMathLabel(sorted);
-
+      const labels = sorted.map(r => `[${r.grade}] ${r.name}`), datasets = [], mathLabel = getChartMathLabel(sorted);
       if (chartMode === 'overall') {
-        datasets.push({
-          label: '総合偏差値',
-          data: sorted.map(r => computeRecordOverall(r)),
-          borderColor: '#0f172a',
-          backgroundColor: '#0f172a',
-          borderWidth: 3,
-          pointRadius: 5,
-          pointHoverRadius: 7,
-          tension: 0.25,
-          spanGaps: true
-        });
+        datasets.push({ label: '総合偏差値', data: sorted.map(r => computeRecordOverall(r)), borderColor: '#0f172a', backgroundColor: '#0f172a', borderWidth: 3, pointRadius: 5, pointHoverRadius: 7, tension: 0.25, spanGaps: true });
       } else {
-        const targetDefs = chartMode === '5sub'
-          ? SUBJECT_DEFS.filter(s => s.isMain)
-          : SUBJECT_DEFS;
-
+        const targetDefs = chartMode === '5sub' ? SUBJECT_DEFS.filter(s => s.isMain) : SUBJECT_DEFS;
         targetDefs.forEach(s => {
           const vals = sorted.map(r => (r.scores && r.scores[s.key] != null ? r.scores[s.key] : null));
           if (vals.some(v => v != null)) {
-            datasets.push({
-              label: s.key === 'math' ? mathLabel : s.label,
-              data: vals,
-              borderColor: s.color,
-              backgroundColor: s.color,
-              borderWidth: s.isMain ? 2.5 : 2,
-              borderDash: s.isMain ? [] : [4, 3],
-              pointRadius: 4,
-              pointHoverRadius: 6,
-              tension: 0.2,
-              spanGaps: true
-            });
+            datasets.push({ label: s.key === 'math' ? mathLabel : s.label, data: vals, borderColor: s.color, backgroundColor: s.color, borderWidth: s.isMain ? 2.5 : 2, borderDash: s.isMain ? [] : [4, 3], pointRadius: 4, pointHoverRadius: 6, tension: 0.2, spanGaps: true });
           }
         });
       }
 
-      if (state.goals.g1Score != null) {
-        const g1Title = state.goals.g1Name ? `🎯 ${state.goals.g1Name}` : '🎯 第1志望ライン';
-        datasets.push({
-          label: `${g1Title} (${state.goals.g1Score})`,
-          data: sorted.map(() => state.goals.g1Score),
-          borderColor: '#e11d48',
-          backgroundColor: '#e11d48',
-          borderWidth: 2,
-          borderDash: [6, 6],
-          pointRadius: 0,
-          pointHoverRadius: 0,
-          fill: false
-        });
-      }
+      if (state.goals.g1Score != null) datasets.push({ label: `${state.goals.g1Name ? '🎯 ' + state.goals.g1Name : '🎯 第1志望ライン'} (${state.goals.g1Score})`, data: sorted.map(() => state.goals.g1Score), borderColor: '#e11d48', backgroundColor: '#e11d48', borderWidth: 2, borderDash: [6, 6], pointRadius: 0, pointHoverRadius: 0, fill: false });
+      if (state.goals.g2Score != null) datasets.push({ label: `${state.goals.g2Name ? '🚩 ' + state.goals.g2Name : '🚩 第2志望ライン'} (${state.goals.g2Score})`, data: sorted.map(() => state.goals.g2Score), borderColor: '#f59e0b', backgroundColor: '#f59e0b', borderWidth: 2, borderDash: [3, 4], pointRadius: 0, pointHoverRadius: 0, fill: false });
 
-      if (state.goals.g2Score != null) {
-        const g2Title = state.goals.g2Name ? `🚩 ${state.goals.g2Name}` : '🚩 第2志望ライン';
-        datasets.push({
-          label: `${g2Title} (${state.goals.g2Score})`,
-          data: sorted.map(() => state.goals.g2Score),
-          borderColor: '#f59e0b',
-          backgroundColor: '#f59e0b',
-          borderWidth: 2,
-          borderDash: [3, 4],
-          pointRadius: 0,
-          pointHoverRadius: 0,
-          fill: false
-        });
-      }
-
-      if (chartInstance) {
-        chartInstance.destroy();
-      }
-
-      const ctx = $id('growthChart').getContext('2d');
-      chartInstance = new Chart(ctx, {
+      if (chartInstance) chartInstance.destroy();
+      chartInstance = new Chart($id('growthChart').getContext('2d'), {
         type: 'line',
         data: { labels, datasets },
         options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          interaction: { mode: 'index', intersect: false },
+          responsive: true, maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
           plugins: {
-            legend: {
-              position: 'bottom',
-              labels: {
-                boxWidth: 14,
-                font: { family: "'Noto Sans JP', sans-serif", weight: 'bold', size: 11 }
-              }
-            },
-            tooltip: {
-              callbacks: {
-                afterTitle: (items) => {
-                  const idx = items[0]?.dataIndex;
-                  const rec = idx != null ? sorted[idx] : null;
-                  return rec ? `受験日: ${rec.date}${rec.memo ? ' / ' + rec.memo : ''}` : '';
-                }
-              }
-            }
+            legend: { position: 'bottom', labels: { boxWidth: 14, font: { family: "'Noto Sans JP', sans-serif", weight: 'bold', size: 11 } } },
+            tooltip: { callbacks: { afterTitle: items => { const idx = items[0]?.dataIndex, rec = idx != null ? sorted[idx] : null; return rec ? `受験日: ${rec.date}${rec.memo ? ' / ' + rec.memo : ''}` : ''; } } }
           },
           scales: {
-            y: {
-              suggestedMin: 35,
-              suggestedMax: 75,
-              grid: { color: 'rgba(148, 163, 184, 0.2)' },
-              ticks: { font: { weight: 'bold' } }
-            },
-            x: {
-              grid: { display: false },
-              ticks: { font: { size: 11, weight: 'bold' } }
-            }
+            y: { suggestedMin: 35, suggestedMax: 75, grid: { color: 'rgba(148, 163, 184, 0.2)' }, ticks: { font: { weight: 'bold' } } },
+            x: { grid: { display: false }, ticks: { font: { size: 11, weight: 'bold' } } }
           }
         }
       });
     }
 
     function renderHistory() {
-      const listEl = $id('history-list');
-      const sortedDesc = getSortedRecords(false);
+      const listEl = $id('history-list'), sortedDesc = getSortedRecords(false);
       $id('history-count-badge').textContent = `${sortedDesc.length}件`;
       $id('clear-all-btn').classList.toggle('hidden', sortedDesc.length === 0);
-
-      if (sortedDesc.length === 0) {
-        listEl.innerHTML = '<p class="text-xs text-slate-400 text-center py-4">まだ履歴がありません。上のフォームから最初の1件を記録してみましょう！</p>';
-        return;
-      }
+      if (sortedDesc.length === 0) { listEl.innerHTML = '<p class="text-xs text-slate-400 text-center py-4">まだ履歴がありません。上のフォームから最初の1件を記録してみましょう！</p>'; return; }
 
       listEl.innerHTML = sortedDesc.map(r => {
         const overall = computeRecordOverall(r);
-        const badges = SUBJECT_DEFS
-          .filter(s => r.scores && r.scores[s.key] != null)
-          .map(s => `<span class="text-[11px] font-bold px-2 py-0.5 rounded-lg border ${s.badge}">${getSubjectLabel(s, r.grade)} ${r.scores[s.key]}</span>`)
-          .join('');
-
+        const badges = SUBJECT_DEFS.filter(s => r.scores && r.scores[s.key] != null).map(s => `<span class="text-[11px] font-bold px-2 py-0.5 rounded-lg border ${s.badge}">${getSubjectLabel(s, r.grade)} ${r.scores[s.key]}</span>`).join('');
         return `
           <div class="bg-slate-50/80 border border-slate-200 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 print-break-inside">
             <div class="space-y-1.5 min-w-0">
@@ -1180,154 +882,110 @@
               <div class="flex flex-wrap gap-1.5">${badges}</div>
               ${r.memo ? `<p class="text-xs text-slate-600 font-medium">📝 ${esc(r.memo)}</p>` : ''}
             </div>
-
             <div class="no-print flex items-center gap-2 flex-shrink-0">
-              <button type="button" onclick="editRecord('${esc(r.id)}')" class="bg-white hover:bg-indigo-50 border border-slate-300 text-slate-700 font-bold px-3 py-1.5 rounded-xl text-xs transition">
-                ✏️ 編集
-              </button>
-              <button type="button" onclick="deleteRecord('${esc(r.id)}')" class="bg-white hover:bg-rose-50 border border-rose-200 text-rose-600 font-bold px-3 py-1.5 rounded-xl text-xs transition">
-                🗑️ 削除
-              </button>
+              <button type="button" onclick="editRecord('${esc(r.id)}')" class="bg-white hover:bg-indigo-50 border border-slate-300 text-slate-700 font-bold px-3 py-1.5 rounded-xl text-xs transition">✏️ 編集</button>
+              <button type="button" onclick="deleteRecord('${esc(r.id)}')" class="bg-white hover:bg-rose-50 border border-rose-200 text-rose-600 font-bold px-3 py-1.5 rounded-xl text-xs transition">🗑️ 削除</button>
             </div>
-          </div>
-        `;
+          </div>`;
       }).join('');
     }
 
+    // ============================================================
+    // 5. サンプルデータ・バックアップ＆復元・QR印刷
+    // ============================================================
     function loadSampleData(type = 'jh') {
       if (state.records.length > 0 && !confirm('現在の記録にサンプルデータを追加しますか？')) return;
-
       if (type === 'elem') {
-        state.goals = {
-          g1Name: state.goals.g1Name || '〇〇附属中学校',
-          g1Score: state.goals.g1Score || 60,
-          g2Name: state.goals.g2Name || '△△中学校',
-          g2Score: state.goals.g2Score || 54
-        };
-        const elemSamples = [
+        state.goals = { g1Name: state.goals.g1Name || '〇〇附属中学校', g1Score: state.goals.g1Score || 60, g2Name: state.goals.g2Name || '△△中学校', g2Score: state.goals.g2Score || 54 };
+        [
           { id: 'SE_1', grade: '小5', date: '2025-05-18', name: '5年5月公開模試', total: 50.2, scores: { math: 49, jp: 53, sci: 48, soc: 51 }, memo: 'まずは4科模試のスタートライン！' },
           { id: 'SE_2', grade: '小5', date: '2025-11-09', name: '5年11月実力テスト', total: 53.6, scores: { math: 52, jp: 55, sci: 53, soc: 54 }, memo: '算数の割合と図形を特訓してアップ' },
           { id: 'SE_3', grade: '小6', date: '2026-04-12', name: '6年春期合判模試', total: 56.4, scores: { math: 56, jp: 57, sci: 55, soc: 57 }, memo: '4科バランスが良くなってきた！' },
           { id: 'SE_4', grade: '小6', date: '2026-09-06', name: '6年9月合格判定模試', total: 59.1, scores: { math: 58, jp: 60, sci: 58, soc: 60 }, memo: '第1志望まであと＋0.9！過去問を進める' }
-        ];
-        elemSamples.forEach(s => {
-          if (!state.records.some(r => r.id === s.id)) state.records.push(s);
-        });
+        ].forEach(s => { if (!state.records.some(r => r.id === s.id)) state.records.push(s); });
         resetForm('小6');
       } else {
-        state.goals = {
-          g1Name: state.goals.g1Name || '〇〇県立第一高校（普通科）',
-          g1Score: state.goals.g1Score || 62,
-          g2Name: state.goals.g2Name || '△△高校（進学コース）',
-          g2Score: state.goals.g2Score || 56
-        };
-        const jhSamples = [
+        state.goals = { g1Name: state.goals.g1Name || '〇〇県立第一高校（普通科）', g1Score: state.goals.g1Score || 62, g2Name: state.goals.g2Name || '△△高校（進学コース）', g2Score: state.goals.g2Score || 56 };
+        [
           { id: 'S_1', grade: '中1', date: '2024-06-15', name: '1年6月〇〇模試', total: 51.5, scores: { en: 53, math: 49, jp: 52.5 }, memo: 'まずは3教科模試からスタート！' },
           { id: 'S_2', grade: '中1', date: '2024-11-20', name: '1年後期中間テスト', total: 54.0, scores: { en: 56, math: 50, jp: 54, sci: 55, soc: 55 }, memo: '5教科バランスよく上がった' },
           { id: 'S_3', grade: '中2', date: '2025-06-10', name: '2年6月実力模試', total: 56.8, scores: { en: 59, math: 53, jp: 56, sci: 58, soc: 58 }, memo: '英語が伸びてきた！数学は関数を復習' },
           { id: 'S_4', grade: '中2', date: '2026-01-15', name: '2年学年末テスト', total: 58.6, scores: { en: 61, math: 55, jp: 57, sci: 60, soc: 60 }, memo: 'プリント番長の4択道場で理社がアップ' },
           { id: 'S_5', grade: '中3', date: '2026-07-05', name: '3年夏休み前模試', total: 60.4, scores: { en: 63, math: 57, jp: 59, sci: 61, soc: 62 }, memo: '第1志望まであと少し！' }
-        ];
-        jhSamples.forEach(s => {
-          if (!state.records.some(r => r.id === s.id)) state.records.push(s);
-        });
+        ].forEach(s => { if (!state.records.some(r => r.id === s.id)) state.records.push(s); });
         resetForm('中3');
       }
-
-      persistState();
-      renderAll();
+      persistState(); renderAll();
     }
 
-    function openBackupModal() {
-      $id('backup-textarea').value = JSON.stringify(state);
-      $id('backup-msg').classList.add('hidden');
-      $id('backup-modal').classList.remove('hidden');
-    }
-
-    function closeBackupModal() {
-      $id('backup-modal').classList.add('hidden');
-    }
-
+    function openBackupModal() { $id('backup-textarea').value = JSON.stringify(state); $id('backup-msg').classList.add('hidden'); $id('backup-modal').classList.remove('hidden'); }
+    function closeBackupModal() { $id('backup-modal').classList.add('hidden'); }
     async function copyBackupText() {
       const txt = $id('backup-textarea').value;
-      try {
-        await navigator.clipboard.writeText(txt);
-        showBackupMsg('✓ バックアップデータをコピーしました！');
-      } catch (e) {
-        $id('backup-textarea').select();
-        document.execCommand('copy');
-        showBackupMsg('✓ コピーしました！');
-      }
+      try { await navigator.clipboard.writeText(txt); } catch (e) { $id('backup-textarea').select(); document.execCommand('copy'); }
+      showBackupMsg('✓ バックアップデータをコピーしました！');
     }
-
     function downloadBackupFile() {
-      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `print_bancho_karte_${new Date().toISOString().slice(0, 10)}.json`;
-      a.click();
-      URL.revokeObjectURL(url);
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' }), url = URL.createObjectURL(blob), a = document.createElement('a');
+      a.href = url; a.download = `print_bancho_karte_${new Date().toISOString().slice(0, 10)}.json`; a.click(); URL.revokeObjectURL(url);
       showBackupMsg('✓ バックアップファイルを保存しました！');
     }
-
     function restoreBackupText() {
       const raw = $id('backup-textarea').value.trim();
       if (!raw) return;
       try {
         const parsed = JSON.parse(raw);
-        if (!parsed || !Array.isArray(parsed.records)) {
-          throw new Error('形式が正しくありません');
-        }
+        if (!parsed || !Array.isArray(parsed.records)) throw new Error('形式エラー');
         if (!confirm('現在のカルテデータを上書きして復元しますか？')) return;
-        state = {
-          goals: {
-            g1Name: parsed.goals?.g1Name || '',
-            g1Score: parsed.goals?.g1Score != null ? Number(parsed.goals.g1Score) : null,
-            g2Name: parsed.goals?.g2Name || '',
-            g2Score: parsed.goals?.g2Score != null ? Number(parsed.goals.g2Score) : null
-          },
-          records: parsed.records
-        };
-        persistState();
-        renderAll();
-        showBackupMsg('✓ データを復元しました！');
-      } catch (e) {
-        alert('データの形式が正しくないため復元できませんでした。全文をコピーして貼り付けているかご確認ください。');
-      }
+        state = { goals: { g1Name: parsed.goals?.g1Name || '', g1Score: parsed.goals?.g1Score != null ? Number(parsed.goals.g1Score) : null, g2Name: parsed.goals?.g2Name || '', g2Score: parsed.goals?.g2Score != null ? Number(parsed.goals.g2Score) : null }, records: parsed.records };
+        persistState(); renderAll(); showBackupMsg('✓ データを復元しました！');
+      } catch (e) { alert('データの形式が正しくないため復元できませんでした。全文をコピーして貼り付けているかご確認ください。'); }
+    }
+    function showBackupMsg(text) { const el = $id('backup-msg'); el.textContent = text; el.classList.remove('hidden'); }
+
+    function renderPrintQrCode() {
+      const imgEl = $id('print-qr-img');
+      if (!imgEl || typeof qrcode !== 'function') return;
+      try {
+        const qr = qrcode(0, 'H'); qr.addData(KARTE_URL); qr.make();
+        const count = qr.getModuleCount(), size = 240, margin = 12, cell = (size - margin * 2) / count;
+        const canvas = document.createElement('canvas'); canvas.width = size; canvas.height = size;
+        const ctx = canvas.getContext('2d');
+        ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, size, size);
+        ctx.fillStyle = '#1e1b4b';
+        for (let r = 0; r < count; r++) for (let c = 0; c < count; c++) if (qr.isDark(r, c)) ctx.fillRect(Math.floor(margin + c * cell), Math.floor(margin + r * cell), Math.ceil(cell), Math.ceil(cell));
+        const updateImg = () => { try { imgEl.src = canvas.toDataURL('image/png'); } catch (e) {} };
+        updateImg();
+        const icon = new Image(); icon.crossOrigin = 'anonymous';
+        icon.onload = () => { try { const bs = Math.round(size * 0.24), x = Math.round((size - bs) / 2), y = Math.round((size - bs) / 2); ctx.fillStyle = '#ffffff'; ctx.fillRect(x - 3, y - 3, bs + 6, bs + 6); ctx.drawImage(icon, x, y, bs, bs); updateImg(); } catch (e) {} };
+        icon.src = 'favicon.jpg';
+      } catch (e) {}
+    }
+    function updatePrintDateLabel() {
+      const el = $id('print-date-label');
+      if (el) { const now = new Date(); el.textContent = `印刷日：${now.getFullYear()}年${now.getMonth() + 1}月${now.getDate()}日`; }
+    }
+    function triggerPrint() {
+      updatePrintDateLabel(); renderPrintQrCode();
+      if (chartInstance) try { chartInstance.resize(); } catch (e) {}
+      setTimeout(() => window.print(), 120);
     }
 
-    function showBackupMsg(text) {
-      const el = $id('backup-msg');
-      el.textContent = text;
-      el.classList.remove('hidden');
-    }
-
+    // ============================================================
+    // 6. 全体描画・起動
+    // ============================================================
     function renderAll() {
-      renderGoalInputs();
-      renderStatusCard();
-      updateControlButtons();
-      renderChart();
-      renderHistory();
-      updatePrintDateLabel();
+      renderGoalInputs(); renderStatusCard(); updateControlButtons(); renderChart(); renderHistory(); updatePrintDateLabel();
     }
 
     window.addEventListener('beforeprint', () => {
-      updatePrintDateLabel();
-      renderPrintQrCode();
-      if (chartInstance) {
-        try { chartInstance.resize(); } catch (e) {}
-      }
+      updatePrintDateLabel(); renderPrintQrCode();
+      if (chartInstance) try { chartInstance.resize(); } catch (e) {}
     });
 
     window.addEventListener('DOMContentLoaded', () => {
-      setupLinks();
-      setupTopBanner();
-      setCharImg('hero-char-box', CHAR_IMG_HAPPY, '📈');
-      renderPrintQrCode();
-      loadState();
-      resetForm();
-      renderAll();
+      setupLinks(); setupTopBanner(); setCharImg('hero-char-box', CHAR_IMG_HAPPY, '📈');
+      renderPrintQrCode(); loadState(); resetForm(); renderAll();
     });
   </script>
 </body>
