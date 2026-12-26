@@ -23,7 +23,6 @@
   j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-M9QV93TN');</script>
-  <!-- End Google Tag Manager -->
 
   <!-- GA4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XY68V2ZK74"></script>
@@ -67,7 +66,6 @@
     body { font-family: 'Noto Sans JP', sans-serif; background-color: #f8fafc; color: #0f172a; }
     .font-wa { font-family: 'Shippori Mincho', 'Noto Sans JP', serif; }
 
-    /* 和風陣形ステージ背景 */
     .arena-bg {
       background:
         radial-gradient(circle at 50% 48%, rgba(251, 191, 36, 0.18) 0%, rgba(30, 27, 75, 0.0) 55%),
@@ -80,27 +78,11 @@
       background-size: 20px 20px;
     }
 
-    /* 巻物浮遊アニメーション */
-    @keyframes floatScrollA {
-      0%, 100% { transform: translateY(0px) rotate(-0.6deg); }
-      50% { transform: translateY(-9px) rotate(0.6deg); }
-    }
-    @keyframes floatScrollB {
-      0%, 100% { transform: translateY(-2px) rotate(0.6deg); }
-      50% { transform: translateY(-11px) rotate(-0.6deg); }
-    }
-    @keyframes pulseGold {
-      0%, 100% { filter: drop-shadow(0 0 12px rgba(251, 191, 36, 0.45)); }
-      50% { filter: drop-shadow(0 0 24px rgba(251, 191, 36, 0.9)); }
-    }
-    @keyframes shimmerSweep {
-      0% { transform: translateX(-140%) skewX(-20deg); }
-      60%, 100% { transform: translateX(240%) skewX(-20deg); }
-    }
-    @keyframes badgePulse {
-      0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.06); }
-    }
+    @keyframes floatScrollA { 0%, 100% { transform: translateY(0px) rotate(-0.6deg); } 50% { transform: translateY(-9px) rotate(0.6deg); } }
+    @keyframes floatScrollB { 0%, 100% { transform: translateY(-2px) rotate(0.6deg); } 50% { transform: translateY(-11px) rotate(-0.6deg); } }
+    @keyframes pulseGold { 0%, 100% { filter: drop-shadow(0 0 12px rgba(251, 191, 36, 0.45)); } 50% { filter: drop-shadow(0 0 24px rgba(251, 191, 36, 0.9)); } }
+    @keyframes shimmerSweep { 0% { transform: translateX(-140%) skewX(-20deg); } 60%, 100% { transform: translateX(240%) skewX(-20deg); } }
+    @keyframes badgePulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.06); } }
 
     .scroll-float-1 { animation: floatScrollA 4.2s ease-in-out infinite; }
     .scroll-float-2 { animation: floatScrollB 4.7s ease-in-out infinite 0.5s; }
@@ -109,40 +91,23 @@
     .scroll-float-5 { animation: floatScrollA 4.9s ease-in-out infinite 0.8s; }
     .scroll-float-center { animation: floatScrollB 3.8s ease-in-out infinite, pulseGold 3.2s ease-in-out infinite; }
 
-    .shimmer-overlay {
-      position: relative;
-      overflow: hidden;
-    }
+    .shimmer-overlay { position: relative; overflow: hidden; }
     .shimmer-overlay::after {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 45%;
-      height: 100%;
+      content: ''; position: absolute; top: 0; left: 0; width: 45%; height: 100%;
       background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
-      animation: shimmerSweep 3.8s ease-in-out infinite;
-      pointer-events: none;
+      animation: shimmerSweep 3.8s ease-in-out infinite; pointer-events: none;
     }
-    .badge-wakuwaku {
-      animation: badgePulse 2.4s ease-in-out infinite;
-    }
+    .badge-wakuwaku { animation: badgePulse 2.4s ease-in-out infinite; }
 
-    .scroll-node {
-      transition: transform 0.25s ease, filter 0.25s ease;
-    }
-    .scroll-node:hover {
-      z-index: 30;
-    }
-    .scroll-node:hover .scroll-card {
-      transform: scale(1.09);
-    }
+    .scroll-node { transition: transform 0.25s ease, filter 0.25s ease; }
+    .scroll-node:hover { z-index: 30; }
+    .scroll-node:hover .scroll-card { transform: scale(1.09); }
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9QV93TN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
-  <!-- ヘッダー -->
+  <!-- ヘッダー（＋統一9ページ横スクロールナビ） -->
   <header class="bg-white/95 backdrop-blur border-b border-slate-200 sticky top-0 z-40 shadow-sm">
     <div class="max-w-7xl mx-auto px-3 sm:px-6">
       <div class="flex items-center justify-between h-14 sm:h-16 gap-2">
@@ -152,7 +117,7 @@
             <div class="leading-tight min-w-0">
               <div class="flex items-center gap-1.5">
                 <span class="font-black text-base sm:text-lg text-slate-900 tracking-tight truncate">プリント番長</span>
-                <span class="bg-amber-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shrink-0">Ver.1.1</span>
+                <span class="bg-amber-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shrink-0">Ver.1.2</span>
               </div>
               <p class="text-[10px] sm:text-xs text-slate-500 font-bold truncate">番長の受験奥義（秘伝の書）｜図解PDF伝授</p>
             </div>
@@ -168,6 +133,7 @@
         </div>
       </div>
 
+      <!-- 統一9ページ横スクロールナビ -->
       <nav class="flex items-center gap-1 overflow-x-auto pb-2 pt-0.5 text-xs font-bold whitespace-nowrap scrollbar-none">
         <a href="index.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-file-pdf mr-1 text-rose-600"></i>無料プリント</a>
         <a href="dojo.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-bolt mr-1 text-amber-500"></i>4択道場</a>
@@ -176,15 +142,15 @@
         <a href="hensachi.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-map-location-dot mr-1 text-sky-600"></i>高校偏差値</a>
         <a href="karte.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-chart-line mr-1 text-teal-600"></i>成長カルテ</a>
         <a href="daigaku.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-compass mr-1 text-indigo-600"></i>大学羅針盤</a>
-        <a href="nayami.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-tree mr-1 text-emerald-600"></i>知恵の木</a>
         <span class="px-2.5 py-1 rounded-md bg-amber-50 text-amber-800 border border-amber-300"><i class="fa-solid fa-scroll mr-1 text-amber-600"></i>受験奥義</span>
+        <a href="nayami.html" class="px-2.5 py-1 rounded-md text-slate-600 hover:bg-slate-100 transition"><i class="fa-solid fa-tree mr-1 text-emerald-600"></i>知恵の木</a>
       </nav>
     </div>
   </header>
 
   <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-4 sm:py-6">
 
-    <!-- バナーエリア（他ページ完全統一フォーマット） -->
+    <!-- バナーエリア -->
     <section class="max-w-5xl mx-auto mb-6">
       <div class="rounded-2xl overflow-hidden shadow-md border border-slate-200 bg-white">
         <img src="banner_ougi.jpeg"
@@ -228,13 +194,23 @@
       </div>
     </section>
 
-    <!-- 読み込みステータス -->
+    <!-- 読み込みステータス＆シェア -->
     <div id="data-status-bar" data-nosnippet class="mb-5 flex flex-wrap items-center justify-between gap-2 bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-xs">
       <div class="flex items-center gap-2">
         <span id="status-dot" class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse"></span>
         <span id="status-text" class="font-bold text-slate-700">秘伝の書データベースを読み込み中...</span>
       </div>
-      <div id="stage-pdf-summary" class="text-slate-500 font-bold"></div>
+      <div class="flex flex-wrap items-center gap-2.5">
+        <span id="stage-pdf-summary" class="text-slate-500 font-bold"></span>
+        <div class="flex items-center gap-1.5 pl-2 border-l border-slate-200">
+          <button type="button" onclick="shareOugiOnLine()" class="inline-flex items-center gap-1 bg-[#06C755] hover:bg-[#05b34c] text-white font-black text-[11px] px-2.5 py-1 rounded-lg shadow-sm transition cursor-pointer" title="LINEで友達・保護者に送る">
+            <i class="fa-brands fa-line text-sm"></i><span>LINE</span>
+          </button>
+          <button type="button" id="ougi-copy-url-btn" onclick="copyOugiUrl('ougi-copy-url-btn')" class="inline-flex items-center gap-1 bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300 font-bold text-[11px] px-2.5 py-1 rounded-lg transition cursor-pointer" title="このページのURLをコピー">
+            <i class="fa-regular fa-copy"></i><span>URLコピー</span>
+          </button>
+        </div>
+      </div>
     </div>
 
     <!-- STEP 1：3大受験ステージ切り替えタブ -->
@@ -245,12 +221,11 @@
       <div id="stage-tabs" class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-4 max-w-4xl mx-auto"></div>
     </section>
 
-    <!-- STEP 2（メイン主役）：五角形浮遊「秘伝の書」ビジュアル陣形 -->
+    <!-- STEP 2：五角形浮遊「秘伝の書」ビジュアル陣形 -->
     <section class="mb-8">
       <div class="arena-bg rounded-3xl border-2 border-amber-500/50 shadow-2xl p-3 sm:p-6">
         <div class="arena-pattern absolute inset-0 pointer-events-none"></div>
 
-        <!-- 陣形タイトルバー -->
         <div class="relative z-10 flex flex-wrap items-center justify-between gap-2 mb-2 sm:mb-3 px-1">
           <div class="flex items-center gap-2">
             <span id="arena-stage-badge" class="bg-amber-500 text-slate-950 text-[11px] font-black px-2.5 py-0.5 rounded-full shadow">中学受験の陣</span>
@@ -261,9 +236,7 @@
           </span>
         </div>
 
-        <!-- 五角形ステージ本体 -->
         <div class="relative w-full max-w-3xl mx-auto h-[410px] sm:h-[520px] md:h-[560px] select-none">
-          <!-- 五角形・五芒星ラインSVG -->
           <svg viewBox="0 0 1000 1000" preserveAspectRatio="none" class="absolute inset-0 w-full h-full pointer-events-none opacity-50">
             <defs>
               <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
@@ -273,11 +246,8 @@
             </defs>
             <circle cx="500" cy="500" r="350" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="8 8" opacity="0.5" />
             <circle cx="500" cy="500" r="220" fill="url(#centerGlow)" />
-            <!-- 外周五角形 -->
             <polygon points="500,150 815,375 705,815 295,815 185,375" fill="none" stroke="#f59e0b" stroke-width="2.5" opacity="0.75" />
-            <!-- 内側五芒星 -->
             <polygon points="500,150 705,815 185,375 815,375 295,815" fill="none" stroke="#fde68a" stroke-width="1.5" opacity="0.4" />
-            <!-- 中心からの結び線 -->
             <line x1="500" y1="500" x2="500" y2="150" stroke="#60a5fa" stroke-width="2" opacity="0.55" />
             <line x1="500" y1="500" x2="815" y2="375" stroke="#fb7185" stroke-width="2" opacity="0.55" />
             <line x1="500" y1="500" x2="705" y2="815" stroke="#34d399" stroke-width="2" opacity="0.55" />
@@ -285,7 +255,6 @@
             <line x1="500" y1="500" x2="185" y2="375" stroke="#a78bfa" stroke-width="2" opacity="0.55" />
           </svg>
 
-          <!-- 6つの浮遊巻物ノード -->
           <div id="pentagon-nodes" class="absolute inset-0"></div>
         </div>
 
@@ -303,8 +272,8 @@
     </section>
 
     <!-- 他ページとの連動ステップ -->
-    <section class="bg-gradient-to-br from-amber-50 via-white to-indigo-50 border border-amber-200 rounded-2xl p-5 sm:p-6 shadow-sm mb-8">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+    <section class="bg-gradient-to-br from-amber-50 via-white to-indigo-50 border border-amber-200 rounded-2xl p-5 sm:p-6 shadow-sm mb-8 space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
           <span class="inline-block bg-amber-600 text-white text-[10px] font-black px-2 py-0.5 rounded mb-1">プリント番長 合格フルセット</span>
           <h2 class="font-black text-base sm:text-lg text-slate-900">奥義と合わせて使えば効果倍増！おすすめ連動ツール</h2>
@@ -315,6 +284,12 @@
         <a href="index.html" class="bg-white border border-rose-200 hover:border-rose-400 rounded-xl p-3.5 transition shadow-sm group"><div class="font-black text-rose-700 mb-1 group-hover:underline"><i class="fa-solid fa-file-pdf mr-1"></i>無料学習プリント</div><p class="text-slate-600 leading-relaxed">奥義を覚えたら基礎単元を紙プリントで徹底演習！小中高の弱点補強に。</p></a>
         <a href="hensachi.html" class="bg-white border border-sky-200 hover:border-sky-400 rounded-xl p-3.5 transition shadow-sm group"><div class="font-black text-sky-700 mb-1 group-hover:underline"><i class="fa-solid fa-map-location-dot mr-1"></i>高校偏差値全国マップ</div><p class="text-slate-600 leading-relaxed">高校受験の志望校ライン・過去問リンクを47都道府県別にワンクリック確認！</p></a>
         <a href="daigaku.html" class="bg-white border border-indigo-200 hover:border-indigo-400 rounded-xl p-3.5 transition shadow-sm group"><div class="font-black text-indigo-700 mb-1 group-hover:underline"><i class="fa-solid fa-compass mr-1"></i>大学羅針盤</div><p class="text-slate-600 leading-relaxed">大学受験の学部特徴・受験必要教科・偏差値検索とA4志望校シート作成！</p></a>
+      </div>
+      <div class="pt-2 border-t border-amber-200/70 flex flex-wrap gap-2 text-[11px] font-bold">
+        <a href="dojo.html" class="bg-white hover:bg-amber-50 text-amber-800 border border-amber-200 px-3 py-1.5 rounded-xl transition">⚡ 4択道場（5教科4,200問）で実戦練習</a>
+        <a href="eiken.html" class="bg-white hover:bg-emerald-50 text-emerald-800 border border-emerald-200 px-3 py-1.5 rounded-xl transition">⚔️ 英検クエスト（5級〜準2級+）</a>
+        <a href="karte.html" class="bg-white hover:bg-teal-50 text-teal-800 border border-teal-200 px-3 py-1.5 rounded-xl transition">📈 成長カルテで偏差値記録</a>
+        <a href="nayami.html" class="bg-white hover:bg-emerald-50 text-emerald-800 border border-emerald-200 px-3 py-1.5 rounded-xl transition">🌳 お悩み相談「知恵の木」</a>
       </div>
     </section>
 
@@ -329,19 +304,20 @@
     </section>
   </main>
 
+  <!-- フッター（全10ページ統一導線） -->
   <footer class="bg-slate-900 text-slate-300 py-8 px-4 mt-auto">
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
       <div class="flex items-center gap-2.5">
         <img src="favicon.jpg" alt="プリント番長" class="w-8 h-8 rounded-lg object-cover border border-slate-700">
-        <div><p class="font-bold text-white">プリント番長｜番長の受験奥義（秘伝の書）</p><p class="text-slate-400">〜 塾いらず！本当に使える「受験テクニック」を図解PDFで伝授 〜</p></div>
+        <div><p class="font-bold text-white">プリント番長｜番長の受験奥義（秘伝の書） Ver.1.2</p><p class="text-slate-400">〜 塾いらず！本当に使える「受験テクニック」を図解PDFで伝授 〜</p></div>
       </div>
       <div class="flex flex-wrap items-center justify-center gap-3 font-medium">
-        <a href="index.html" class="hover:text-white">無料プリント</a><a href="dojo.html" class="hover:text-white">4択道場</a><a href="eiken.html" class="hover:text-white">英検クエスト</a><a href="lab.html" class="hover:text-white">番長ラボ</a><a href="hensachi.html" class="hover:text-white">高校偏差値マップ</a><a href="karte.html" class="hover:text-white">成長カルテ</a><a href="daigaku.html" class="hover:text-white">大学羅針盤</a><a href="nayami.html" class="hover:text-white">知恵の木</a><a href="ougi.html" class="text-amber-300 font-bold">受験奥義</a>
+        <a href="index.html" class="hover:text-white">無料プリント</a><a href="dojo.html" class="hover:text-white">4択道場</a><a href="eiken.html" class="hover:text-white">英検クエスト</a><a href="lab.html" class="hover:text-white">番長ラボ</a><a href="hensachi.html" class="hover:text-white">高校偏差値マップ</a><a href="karte.html" class="hover:text-white">成長カルテ</a><a href="daigaku.html" class="hover:text-white">大学羅針盤</a><span class="text-amber-300 font-bold">受験奥義</span><a href="nayami.html" class="hover:text-white">知恵の木</a><a href="privacy.html" class="hover:text-white underline decoration-slate-500">運営者情報・プライバシーポリシー</a>
       </div>
     </div>
   </footer>
 
-  <!-- 公開予定ワクワク予告モーダル（PDF未貼付の巻物をクリック時） -->
+  <!-- 公開予定ワクワク予告モーダル -->
   <div id="preview-modal" onclick="if(event.target===this) closeModal('preview-modal')" class="hidden fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
     <div class="bg-white rounded-3xl shadow-2xl max-w-lg w-full overflow-hidden border-2 border-amber-400">
       <div id="preview-modal-header" class="px-5 py-4 bg-gradient-to-r from-slate-950 via-indigo-950 to-amber-950 text-white flex items-start justify-between gap-3"></div>
@@ -349,7 +325,7 @@
     </div>
   </div>
 
-  <!-- 複数PDF選択モーダル（将来、1つの巻物に2本以上のPDFが登録された場合） -->
+  <!-- 複数PDF選択モーダル -->
   <div id="multi-pdf-modal" onclick="if(event.target===this) closeModal('multi-pdf-modal')" class="hidden fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
     <div class="bg-white rounded-2xl shadow-2xl max-w-xl w-full max-h-[88vh] flex flex-col overflow-hidden">
       <div id="multi-pdf-header" class="px-5 py-4 border-b border-slate-200 bg-slate-50 flex items-center justify-between gap-3"></div>
@@ -358,6 +334,9 @@
   </div>
 
   <script>
+    // ============================================================
+    // 1. 定数・ステージ/教科メタ・デモデータ
+    // ============================================================
     const CHAR_URLS = {
       smile: 'https://drive.google.com/thumbnail?id=1Z9N0QfPzCWQ4aMkiIafPK5Q6LiQmqeRO&sz=w400',
       smileFallback: 'https://lh3.googleusercontent.com/d/1Z9N0QfPzCWQ4aMkiIafPK5Q6LiQmqeRO',
@@ -367,22 +346,20 @@
 
     const STAGES = [
       { id: '中学受験', label: '小学生・中学受験の陣', short: '中学受験', sub: '小学生＋保護者向け', icon: 'fa-child-reaching', activeClass: 'bg-sky-600 text-white border-sky-600 shadow-md', badgeColor: 'bg-sky-500 text-white' },
-      { id: '高校受験', label: '中学生・高校受験の陣', short: '高校受験', sub: '中学生＋保護者向け', icon: 'fa-school', activeClass: 'bg-indigo-600 text-white border-indigo-600 shadow-md', badgeColor: 'bg-indigo-500 text-white' },
+      { id: '高校受験', label: '中学生・高校受験の陣', short: '高校受験', sub: '中学生＋保護者向け', icon: 'fa-school',         activeClass: 'bg-indigo-600 text-white border-indigo-600 shadow-md', badgeColor: 'bg-indigo-500 text-white' },
       { id: '大学受験', label: '高校生・大学受験の陣', short: '大学受験', sub: '高校生＋保護者向け', icon: 'fa-graduation-cap', activeClass: 'bg-amber-600 text-white border-amber-600 shadow-md', badgeColor: 'bg-amber-500 text-slate-950' }
     ];
 
-    // 5教科統一カラー＋中心（共通・総奥義）
     const SUBJECT_META = {
-      '共通': { scrollTitle: '総奥義の巻', color: '#d97706', body: '#fef3c7', dark: '#78350f', border: '#fbbf24', pos: { left: '50%', top: '50%' }, floatClass: 'scroll-float-center', isCenter: true },
-      '国語': { scrollTitle: '読解の書',   color: '#1d4ed8', body: '#dbeafe', dark: '#1e3a8a', border: '#60a5fa', pos: { left: '50%', top: '15%' }, floatClass: 'scroll-float-1', isCenter: false },
-      '数学': { scrollTitle: '解法の書',   color: '#be123c', body: '#ffe4e6', dark: '#881337', border: '#fb7185', pos: { left: '81.5%', top: '37.5%' }, floatClass: 'scroll-float-2', isCenter: false },
-      '英語': { scrollTitle: '攻略の書',   color: '#047857', body: '#d1fae5', dark: '#064e3b', border: '#34d399', pos: { left: '70.5%', top: '81.5%' }, floatClass: 'scroll-float-3', isCenter: false },
-      '社会': { scrollTitle: '記憶の書',   color: '#ca8a04', body: '#fef9c3', dark: '#713f12', border: '#facc15', pos: { left: '29.5%', top: '81.5%' }, floatClass: 'scroll-float-4', isCenter: false },
-      '理科': { scrollTitle: '思考の書',   color: '#6d28d9', body: '#ede9fe', dark: '#4c1d95', border: '#a78bfa', pos: { left: '18.5%', top: '37.5%' }, floatClass: 'scroll-float-5', isCenter: false }
+      '共通': { scrollTitle: '総奥義の巻', color: '#d97706', body: '#fef3c7', dark: '#78350f', border: '#fbbf24', pos: { left: '50%', top: '50%' },    floatClass: 'scroll-float-center', isCenter: true },
+      '国語': { scrollTitle: '読解の書',   color: '#1d4ed8', body: '#dbeafe', dark: '#1e3a8a', border: '#60a5fa', pos: { left: '50%', top: '15%' },    floatClass: 'scroll-float-1',      isCenter: false },
+      '数学': { scrollTitle: '解法の書',   color: '#be123c', body: '#ffe4e6', dark: '#881337', border: '#fb7185', pos: { left: '81.5%', top: '37.5%' }, floatClass: 'scroll-float-2',      isCenter: false },
+      '英語': { scrollTitle: '攻略の書',   color: '#047857', body: '#d1fae5', dark: '#064e3b', border: '#34d399', pos: { left: '70.5%', top: '81.5%' }, floatClass: 'scroll-float-3',      isCenter: false },
+      '社会': { scrollTitle: '記憶の書',   color: '#ca8a04', body: '#fef9c3', dark: '#713f12', border: '#facc15', pos: { left: '29.5%', top: '81.5%' }, floatClass: 'scroll-float-4',      isCenter: false },
+      '理科': { scrollTitle: '思考の書',   color: '#6d28d9', body: '#ede9fe', dark: '#4c1d95', border: '#a78bfa', pos: { left: '18.5%', top: '37.5%' }, floatClass: 'scroll-float-5',      isCenter: false }
     };
     const SUBJECT_ORDER = ['共通', '国語', '数学', '英語', '社会', '理科'];
 
-    // フォールバック用（シート未読込時でもワクワク表示）
     const DEMO_OUGI = [
       { id: 'OG-E00', status: '公開予定', stage: '中学受験', subject: '共通', category: '時間配分・見直し', title: '中学受験「余白の使い方＆5分前検算ルーティン」', summary: '頭の中で解くな！余白の整理と最後の5分見直しで10点変わる', pdfUrl: '' },
       { id: 'OG-E01', status: '公開予定', stage: '中学受験', subject: '国語', category: '読解・記述', title: '物語文「気持ちの変化3ステップ」＆説明文の接続詞術', summary: '主人公の「出来事→行動→気持ち」と「しかし」の後ろに印をつけろ！', pdfUrl: '' },
@@ -392,15 +369,47 @@
       { id: 'OG-E05', status: '公開予定', stage: '中学受験', subject: '理科', category: '実験・計算', title: '中学受験理科「てこ・ふりこ・水溶液」表整理テクニック', summary: '理科の計算は「変わる条件」と「変わらない条件」を表にせよ！', pdfUrl: '' }
     ];
 
-    let allOugi = [];
+    let allOugi      = [];
     let currentStage = '中学受験';
 
+    // ============================================================
+    // 2. 汎用ヘルパー・SNSシェア・起動
+    // ============================================================
     function trackEvent(eventName, params = {}) {
       try {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({ event: eventName, ...params });
         if (typeof gtag === 'function') gtag('event', eventName, params);
       } catch (e) {}
+    }
+
+    function getStageShareUrl() {
+      return `${OUGI_CONFIG.SITE_URL}?stage=${encodeURIComponent(currentStage)}`;
+    }
+    function shareOugiOnLine() {
+      const shareUrl = getStageShareUrl();
+      const text = `番長の受験奥義（${currentStage}）｜〜塾いらず！本当に使える受験テクニックを図解PDFで無料伝授〜`;
+      trackEvent('ougi_share', { method: 'line', stage: currentStage });
+      window.open(`https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(shareUrl)}&text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
+    }
+    async function copyOugiUrl(btnId) {
+      const shareUrl = getStageShareUrl();
+      trackEvent('ougi_share', { method: 'copy_url', stage: currentStage });
+      let copied = false;
+      try { if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(shareUrl); copied = true; } } catch (e) {}
+      if (!copied) {
+        const ta = document.createElement('textarea');
+        ta.value = shareUrl; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { copied = document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+      const btn = document.getElementById(btnId);
+      if (btn && copied) {
+        const orig = btn.innerHTML;
+        btn.innerHTML = '<i class="fa-solid fa-check text-emerald-600"></i><span>コピー済!</span>';
+        setTimeout(() => { btn.innerHTML = orig; }, 2000);
+      }
     }
 
     document.addEventListener('DOMContentLoaded', async () => {
@@ -412,10 +421,8 @@
       renderPentagon();
     });
 
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
-        ['preview-modal', 'multi-pdf-modal'].forEach(id => closeModal(id));
-      }
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') ['preview-modal', 'multi-pdf-modal'].forEach(id => closeModal(id));
     });
 
     function initStageFromUrl() {
@@ -425,116 +432,85 @@
       else if (p === 'univ' || p === '大学受験') currentStage = '大学受験';
       else if (p === 'es' || p === '中学受験') currentStage = '中学受験';
     }
+    function updateStageUrlParam(stageId) {
+      try {
+        const url = new URL(window.location.href);
+        url.searchParams.set('stage', stageId);
+        window.history.replaceState({}, '', url.toString());
+      } catch (e) {}
+    }
 
     function normalizeSubject(subj) {
       const s = String(subj || '').trim();
       if (s === '算数') return '数学';
-      if (SUBJECT_META[s]) return s;
-      return '共通';
+      return SUBJECT_META[s] ? s : '共通';
     }
-
-    function getDisplaySubjectName(subjKey, stageId) {
-      if (subjKey === '数学' && stageId === '中学受験') return '算数';
-      return subjKey;
-    }
+    const getDisplaySubjectName = (subjKey, stageId) => (subjKey === '数学' && stageId === '中学受験') ? '算数' : subjKey;
 
     function extractDriveFileId(url) {
       const u = String(url || '').trim();
-      if (!u) return '';
-      const m1 = u.match(/\/file\/d\/([a-zA-Z0-9_-]+)/);
-      if (m1) return m1[1];
-      const m2 = u.match(/[?&]id=([a-zA-Z0-9_-]+)/);
-      if (m2) return m2[1];
-      return '';
+      const m = u.match(/\/file\/d\/([a-zA-Z0-9_-]+)/) || u.match(/[?&]id=([a-zA-Z0-9_-]+)/);
+      return m ? m[1] : '';
     }
-
     function resolvePdfLinks(url) {
       const u = String(url || '').trim();
       if (!u || !/^https?:\/\//i.test(u)) return { hasPdf: false, viewUrl: '', downloadUrl: '' };
       const driveId = extractDriveFileId(u);
-      if (driveId) {
-        return {
-          hasPdf: true,
-          viewUrl: `https://drive.google.com/file/d/${driveId}/view`,
-          downloadUrl: `https://drive.google.com/uc?export=download&id=${driveId}`
-        };
-      }
-      return { hasPdf: true, viewUrl: u, downloadUrl: u };
+      return driveId
+        ? { hasPdf: true, viewUrl: `https://drive.google.com/file/d/${driveId}/view`, downloadUrl: `https://drive.google.com/uc?export=download&id=${driveId}` }
+        : { hasPdf: true, viewUrl: u, downloadUrl: u };
     }
 
+    // ============================================================
+    // 3. スプレッドシート読込
+    // ============================================================
     async function loadOugiDatabase() {
-      const statusDot = document.getElementById('status-dot');
-      const statusText = document.getElementById('status-text');
+      const statusDot = document.getElementById('status-dot'), statusText = document.getElementById('status-text');
       const sheetId = (OUGI_CONFIG.SPREADSHEET_ID || '').trim();
-
       try {
-        const url = `https://docs.google.com/spreadsheets/d/${sheetId}/gviz/tq?tqx=out:json&sheet=${encodeURIComponent(OUGI_CONFIG.SHEET_NAME)}`;
-        const res = await fetch(url);
+        const res = await fetch(`https://docs.google.com/spreadsheets/d/${sheetId}/gviz/tq?tqx=out:json&sheet=${encodeURIComponent(OUGI_CONFIG.SHEET_NAME)}`);
         if (!res.ok) throw new Error('Network error');
-        const text = await res.text();
-        const jsonMatch = text.match(/google\.visualization\.Query\.setResponse\(([\s\S]*)\);?/);
+        const jsonMatch = (await res.text()).match(/google\.visualization\.Query\.setResponse\(([\s\S]*)\);?/);
         if (!jsonMatch) throw new Error('Invalid gviz response');
 
-        const data = JSON.parse(jsonMatch[1]);
-        const rows = (data.table && data.table.rows) ? data.table.rows : [];
-        const parsed = [];
-
+        const rows = (JSON.parse(jsonMatch[1]).table || {}).rows || [], parsed = [];
         for (let idx = 0; idx < rows.length; idx++) {
-          const c = rows[idx].c || [];
-          const cell = i => (c[i] && c[i].v !== null && c[i].v !== undefined) ? String(c[i].v).trim() : '';
-          const id = cell(0);
-          const status = cell(1);
-          const stage = cell(2);
-          const title = cell(5);
+          const c = rows[idx].c || [], cell = i => (c[i] && c[i].v !== null && c[i].v !== undefined) ? String(c[i].v).trim() : '';
+          const id = cell(0), status = cell(1), stage = cell(2), title = cell(5);
           if (idx === 0 && (id === '奥義ID' || title === '奥義タイトル')) continue;
-          // 下書き・非公開・廃止のみ除外（公開・公開予定・準備中などは表示）
           if (status === '下書き' || status === '非公開' || status === '廃止') continue;
           if (!stage && !title) continue;
 
           parsed.push(enrichOugi({
-            id: id || `OG-${idx + 1}`,
-            status: status || '公開',
-            stage: stage || '高校受験',
-            subject: cell(3) || '共通',
-            category: cell(4),
-            title,
-            summary: cell(6),
-            detail: cell(7),
-            pdfUrl: cell(8),
-            level: cell(10) || '★秘伝',
-            order: parseInt(cell(11), 10) || 999,
-            comment: cell(13)
+            id: id || `OG-${idx + 1}`, status: status || '公開', stage: stage || '高校受験', subject: cell(3) || '共通',
+            category: cell(4), title, summary: cell(6), detail: cell(7), pdfUrl: cell(8), level: cell(10) || '★秘伝',
+            order: parseInt(cell(11), 10) || 999, comment: cell(13)
           }));
         }
 
         if (parsed.length === 0) {
           allOugi = DEMO_OUGI.map(enrichOugi);
-          statusDot.className = 'w-2.5 h-2.5 rounded-full bg-amber-400';
-          statusText.textContent = 'スプレッドシート『受験奥義』の公開データ準備中（予告表示モード）';
+          statusDot.className = 'w-2.5 h-2.5 rounded-full bg-amber-400'; statusText.textContent = 'スプレッドシート『受験奥義』の公開データ準備中（予告表示モード）';
         } else {
           allOugi = parsed;
           const readyCount = allOugi.filter(o => o.pdf.hasPdf).length;
           statusDot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-500';
-          statusText.textContent = readyCount > 0
-            ? `受験奥義データベース連携済み（図解PDF ${readyCount}本公開中／順次解禁中！）`
-            : `受験奥義データベース連携済み（図解PDFを鋭意制作中！近日順次解禁！）`;
+          statusText.textContent = readyCount > 0 ? `受験奥義データベース連携済み（図解PDF ${readyCount}本公開中／順次解禁中！）` : '受験奥義データベース連携済み（図解PDFを鋭意制作中！近日順次解禁！）';
         }
       } catch (err) {
         console.warn('Ougi spreadsheet fallback:', err);
         allOugi = DEMO_OUGI.map(enrichOugi);
-        statusDot.className = 'w-2.5 h-2.5 rounded-full bg-amber-400';
-        statusText.textContent = 'スプレッドシート『受験奥義』接続待ち（予告表示モード）';
+        statusDot.className = 'w-2.5 h-2.5 rounded-full bg-amber-400'; statusText.textContent = 'スプレッドシート『受験奥義』接続待ち（予告表示モード）';
       }
     }
+    function enrichOugi(item) { return { ...item, subjectKey: normalizeSubject(item.subject), pdf: resolvePdfLinks(item.pdfUrl) }; }
 
-    function enrichOugi(item) {
-      const subjectKey = normalizeSubject(item.subject);
-      const pdf = resolvePdfLinks(item.pdfUrl);
-      return { ...item, subjectKey, pdf };
-    }
-
+    // ============================================================
+    // 4. ステージタブ・五角形陣形・モーダル描画
+    // ============================================================
     function selectStage(stageId) {
       currentStage = stageId;
+      updateStageUrlParam(stageId);
       trackEvent('ougi_stage_change', { stage: stageId });
       renderStageTabs();
       renderPentagon();
@@ -542,22 +518,14 @@
 
     function renderStageTabs() {
       document.getElementById('stage-tabs').innerHTML = STAGES.map(st => {
-        const isActive = st.id === currentStage;
-        const readyCount = allOugi.filter(o => o.stage === st.id && o.pdf.hasPdf).length;
+        const isActive = st.id === currentStage, readyCount = allOugi.filter(o => o.stage === st.id && o.pdf.hasPdf).length;
         return `
           <button onclick="selectStage('${st.id}')" class="flex items-center justify-between gap-2 px-4 py-3 rounded-2xl border-2 text-left transition cursor-pointer ${isActive ? st.activeClass : 'bg-white hover:bg-slate-50 text-slate-700 border-slate-200'}">
             <div class="flex items-center gap-2.5 min-w-0">
-              <div class="w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${isActive ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'}">
-                <i class="fa-solid ${st.icon} text-base"></i>
-              </div>
-              <div class="min-w-0">
-                <div class="font-black text-xs sm:text-sm truncate">${st.label}</div>
-                <div class="text-[10px] ${isActive ? 'text-white/90' : 'text-slate-500'} font-bold">${st.sub}</div>
-              </div>
+              <div class="w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${isActive ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'}"><i class="fa-solid ${st.icon} text-base"></i></div>
+              <div class="min-w-0"><div class="font-black text-xs sm:text-sm truncate">${st.label}</div><div class="text-[10px] ${isActive ? 'text-white/90' : 'text-slate-500'} font-bold">${st.sub}</div></div>
             </div>
-            <span class="text-[11px] font-black px-2 py-0.5 rounded-full shrink-0 ${isActive ? 'bg-white/20 text-white' : 'bg-amber-50 text-amber-800 border border-amber-200'}">
-              ${readyCount > 0 ? `${readyCount}冊公開中` : '近日解禁'}
-            </span>
+            <span class="text-[11px] font-black px-2 py-0.5 rounded-full shrink-0 ${isActive ? 'bg-white/20 text-white' : 'bg-amber-50 text-amber-800 border border-amber-200'}">${readyCount > 0 ? `${readyCount}冊公開中` : '近日解禁'}</span>
           </button>`;
       }).join('');
     }
@@ -565,20 +533,13 @@
     function buildScrollSvg(meta, isReady) {
       return `
         <svg viewBox="0 0 150 92" class="w-full h-auto drop-shadow-lg">
-          <!-- 左の軸棒 -->
           <rect x="4" y="10" width="12" height="72" rx="4" fill="${meta.dark}" stroke="#fbbf24" stroke-width="1.8" />
-          <circle cx="10" cy="8" r="5" fill="#fbbf24" />
-          <circle cx="10" cy="84" r="5" fill="#fbbf24" />
-          <!-- 巻物本体（和紙） -->
+          <circle cx="10" cy="8" r="5" fill="#fbbf24" /><circle cx="10" cy="84" r="5" fill="#fbbf24" />
           <rect x="14" y="14" width="122" height="64" rx="5" fill="${meta.body}" stroke="${isReady ? '#10b981' : meta.color}" stroke-width="${isReady ? '3' : '2.5'}" />
-          <!-- 内側飾り枠 -->
           <rect x="21" y="20" width="108" height="52" rx="3" fill="none" stroke="${meta.color}" stroke-width="1.1" stroke-dasharray="3 2" opacity="0.75" />
-          <!-- 中央組紐リボン -->
           <rect x="70" y="13" width="10" height="66" fill="${meta.color}" opacity="0.16" />
-          <!-- 右の軸棒 -->
           <rect x="134" y="10" width="12" height="72" rx="4" fill="${meta.dark}" stroke="#fbbf24" stroke-width="1.8" />
-          <circle cx="140" cy="8" r="5" fill="#fbbf24" />
-          <circle cx="140" cy="84" r="5" fill="#fbbf24" />
+          <circle cx="140" cy="8" r="5" fill="#fbbf24" /><circle cx="140" cy="84" r="5" fill="#fbbf24" />
         </svg>`;
     }
 
@@ -588,99 +549,55 @@
       document.getElementById('arena-stage-badge').className = `text-[11px] font-black px-2.5 py-0.5 rounded-full shadow ${stageMeta.badgeColor}`;
       document.getElementById('arena-stage-title').textContent = `${stageMeta.short}：五教科＋総奥義の秘伝陣形`;
 
-      const stageItems = allOugi.filter(o => o.stage === currentStage);
-      const totalReady = stageItems.filter(o => o.pdf.hasPdf).length;
+      const stageItems = allOugi.filter(o => o.stage === currentStage), totalReady = stageItems.filter(o => o.pdf.hasPdf).length;
       document.getElementById('stage-pdf-summary').textContent = `${stageMeta.short}：図解PDF ${totalReady} / 6 巻公開中`;
 
       document.getElementById('pentagon-nodes').innerHTML = SUBJECT_ORDER.map(key => {
-        const meta = SUBJECT_META[key];
-        const dispSubj = getDisplaySubjectName(key, currentStage);
-        const subjItems = stageItems.filter(o => o.subjectKey === key).sort((a, b) => a.order - b.order);
-        const pdfItems = subjItems.filter(o => o.pdf.hasPdf);
+        const meta = SUBJECT_META[key], dispSubj = getDisplaySubjectName(key, currentStage);
+        const pdfItems = stageItems.filter(o => o.subjectKey === key).sort((a, b) => a.order - b.order).filter(o => o.pdf.hasPdf);
+        const sizeClass = meta.isCenter ? 'w-32 sm:w-44 md:w-48' : 'w-28 sm:w-36 md:w-40';
 
-        const sizeClass = meta.isCenter
-          ? 'w-32 sm:w-44 md:w-48'
-          : 'w-28 sm:w-36 md:w-40';
-
-        // ステータス札（PDFが公開されているか／近日解禁か）
         let statusPill = '';
-        if (pdfItems.length >= 2) {
-          statusPill = `<span class="inline-flex items-center gap-1 bg-emerald-600 text-white text-[9px] sm:text-[10px] font-black px-2 py-0.5 rounded-full shadow-md border border-emerald-200"><i class="fa-solid fa-file-pdf"></i>${pdfItems.length}本のPDFを選ぶ</span>`;
-        } else if (pdfItems.length === 1) {
-          statusPill = `<span class="inline-flex items-center gap-1 bg-rose-600 text-white text-[9px] sm:text-[10px] font-black px-2 py-0.5 rounded-full shadow-md border border-rose-200"><i class="fa-solid fa-file-pdf"></i>PDFを開く <i class="fa-solid fa-arrow-up-right-from-square text-[8px]"></i></span>`;
-        } else {
-          const comingLabel = meta.isCenter ? '👑 最終奥義・近日解禁！' : '🔥 近日解禁！';
-          statusPill = `<span class="badge-wakuwaku inline-flex items-center gap-1 bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 text-slate-950 text-[9px] sm:text-[10px] font-black px-2 py-0.5 rounded-full shadow-md border border-amber-100">${comingLabel}</span>`;
-        }
+        if (pdfItems.length >= 2) statusPill = `<span class="inline-flex items-center gap-1 bg-emerald-600 text-white text-[9px] sm:text-[10px] font-black px-2 py-0.5 rounded-full shadow-md border border-emerald-200"><i class="fa-solid fa-file-pdf"></i>${pdfItems.length}本のPDFを選ぶ</span>`;
+        else if (pdfItems.length === 1) statusPill = `<span class="inline-flex items-center gap-1 bg-rose-600 text-white text-[9px] sm:text-[10px] font-black px-2 py-0.5 rounded-full shadow-md border border-rose-200"><i class="fa-solid fa-file-pdf"></i>PDFを開く <i class="fa-solid fa-arrow-up-right-from-square text-[8px]"></i></span>`;
+        else statusPill = `<span class="badge-wakuwaku inline-flex items-center gap-1 bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 text-slate-950 text-[9px] sm:text-[10px] font-black px-2 py-0.5 rounded-full shadow-md border border-amber-100">${meta.isCenter ? '👑 最終奥義・近日解禁！' : '🔥 近日解禁！'}</span>`;
 
         const innerVisual = `
           <div class="relative w-full shimmer-overlay rounded-lg">
             ${buildScrollSvg(meta, pdfItems.length > 0)}
             <div class="absolute inset-0 flex flex-col items-center justify-center px-3 pointer-events-none">
-              <span class="text-[9px] sm:text-[10px] font-black px-2 py-0.2 rounded-full mb-0.5 shadow-sm" style="background-color:${meta.color}; color:#ffffff;">
-                ${meta.isCenter ? '全教科共通' : escapeHtml(dispSubj)}
-              </span>
-              <span class="font-wa font-extrabold text-xs sm:text-sm md:text-base leading-tight drop-shadow-sm text-center" style="color:${meta.dark};">
-                ${meta.isCenter ? `${stageMeta.short}・総奥義` : `${escapeHtml(dispSubj)}・${meta.scrollTitle}`}
-              </span>
+              <span class="text-[9px] sm:text-[10px] font-black px-2 py-0.2 rounded-full mb-0.5 shadow-sm" style="background-color:${meta.color}; color:#ffffff;">${meta.isCenter ? '全教科共通' : escapeHtml(dispSubj)}</span>
+              <span class="font-wa font-extrabold text-xs sm:text-sm md:text-base leading-tight drop-shadow-sm text-center" style="color:${meta.dark};">${meta.isCenter ? `${stageMeta.short}・総奥義` : `${escapeHtml(dispSubj)}・${meta.scrollTitle}`}</span>
             </div>
           </div>
           <div class="-mt-1.5 relative z-10">${statusPill}</div>`;
 
-        // 1本だけPDFがある場合は直接 <a> タグにして、クリック即別タブでPDFを開く！
         if (pdfItems.length === 1) {
           const target = pdfItems[0];
-          return `
-            <div style="left:${meta.pos.left}; top:${meta.pos.top}; transform: translate(-50%, -50%);" class="absolute scroll-node z-10">
-              <a href="${escapeAttr(target.pdf.viewUrl)}" target="_blank" rel="noopener noreferrer"
-                 onclick="trackScrollPdf('${escapeAttr(key)}', '${escapeAttr(target.id)}')"
-                 class="${meta.floatClass} scroll-card ${sizeClass} group relative flex flex-col items-center cursor-pointer focus:outline-none">
-                ${innerVisual}
-              </a>
-            </div>`;
+          return `<div style="left:${meta.pos.left}; top:${meta.pos.top}; transform: translate(-50%, -50%);" class="absolute scroll-node z-10"><a href="${escapeAttr(target.pdf.viewUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackScrollPdf('${escapeAttr(key)}', '${escapeAttr(target.id)}')" class="${meta.floatClass} scroll-card ${sizeClass} group relative flex flex-col items-center cursor-pointer focus:outline-none">${innerVisual}</a></div>`;
         }
-
-        // 複数PDFがある場合、または近日解禁（未貼付）の場合はボタンでモーダルを開く
-        const clickHandler = pdfItems.length >= 2
-          ? `openMultiPdfModal('${escapeAttr(key)}')`
-          : `openComingSoonModal('${escapeAttr(key)}')`;
-
-        return `
-          <div style="left:${meta.pos.left}; top:${meta.pos.top}; transform: translate(-50%, -50%);" class="absolute scroll-node z-10">
-            <button onclick="${clickHandler}"
-                    class="${meta.floatClass} scroll-card ${sizeClass} group relative flex flex-col items-center cursor-pointer focus:outline-none">
-              ${innerVisual}
-            </button>
-          </div>`;
+        const clickHandler = pdfItems.length >= 2 ? `openMultiPdfModal('${escapeAttr(key)}')` : `openComingSoonModal('${escapeAttr(key)}')`;
+        return `<div style="left:${meta.pos.left}; top:${meta.pos.top}; transform: translate(-50%, -50%);" class="absolute scroll-node z-10"><button onclick="${clickHandler}" class="${meta.floatClass} scroll-card ${sizeClass} group relative flex flex-col items-center cursor-pointer focus:outline-none">${innerVisual}</button></div>`;
       }).join('');
     }
 
-    function trackScrollPdf(subjectKey, ougiId) {
-      trackEvent('ougi_pdf_click', { stage: currentStage, subject: subjectKey, ougi_id: ougiId });
-    }
+    function trackScrollPdf(subjectKey, ougiId) { trackEvent('ougi_pdf_click', { stage: currentStage, subject: subjectKey, ougi_id: ougiId }); }
 
     function openComingSoonModal(subjectKey) {
-      const meta = SUBJECT_META[subjectKey] || SUBJECT_META['共通'];
-      const dispSubj = subjectKey === '共通' ? `${currentStage}・総奥義` : `${currentStage}・${getDisplaySubjectName(subjectKey, currentStage)}`;
-      const plannedItems = allOugi.filter(o => o.stage === currentStage && o.subjectKey === subjectKey);
-      const firstItem = plannedItems[0] || null;
-
+      const meta = SUBJECT_META[subjectKey] || SUBJECT_META['共通'], dispSubj = subjectKey === '共通' ? `${currentStage}・総奥義` : `${currentStage}・${getDisplaySubjectName(subjectKey, currentStage)}`;
+      const firstItem = allOugi.find(o => o.stage === currentStage && o.subjectKey === subjectKey) || null;
       trackEvent('ougi_coming_soon_click', { stage: currentStage, subject: subjectKey });
 
       document.getElementById('preview-modal-header').innerHTML = `
         <div class="min-w-0">
-          <span class="inline-block bg-amber-400 text-slate-950 text-[10px] font-black px-2.5 py-0.5 rounded-full mb-1">
-            ${meta.isCenter ? '👑 究極の総まとめ奥義' : '✨ まもなく封印解除！'}
-          </span>
+          <span class="inline-block bg-amber-400 text-slate-950 text-[10px] font-black px-2.5 py-0.5 rounded-full mb-1">${meta.isCenter ? '👑 究極の総まとめ奥義' : '✨ まもなく封印解除！'}</span>
           <h2 class="font-wa text-lg sm:text-xl font-extrabold text-amber-100 leading-snug">【${escapeHtml(dispSubj)}】秘伝の書</h2>
         </div>
         <button onclick="closeModal('preview-modal')" class="w-8 h-8 rounded-lg hover:bg-white/15 text-amber-200 flex items-center justify-center shrink-0 cursor-pointer"><i class="fa-solid fa-xmark text-lg"></i></button>`;
 
       const previewBlock = firstItem && (firstItem.title || firstItem.summary) ? `
         <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 space-y-2">
-          <div class="text-[11px] font-black text-amber-800 flex items-center gap-1">
-            <i class="fa-solid fa-eye"></i><span>公開予定の奥義をチラ見せ！</span>
-          </div>
+          <div class="text-[11px] font-black text-amber-800 flex items-center gap-1"><i class="fa-solid fa-eye"></i><span>公開予定の奥義をチラ見せ！</span></div>
           ${firstItem.title ? `<p class="font-black text-sm sm:text-base text-slate-900">${escapeHtml(firstItem.title)}</p>` : ''}
           ${firstItem.summary ? `<p class="text-xs font-bold text-amber-950 bg-white/80 rounded-lg px-3 py-2 border border-amber-200">💡 ${escapeHtml(firstItem.summary)}</p>` : ''}
         </div>` : '';
@@ -688,10 +605,7 @@
       document.getElementById('preview-modal-body').innerHTML = `
         <div class="flex items-center gap-3.5 bg-indigo-50 border border-indigo-200 rounded-2xl p-4">
           <img src="${CHAR_URLS.jump}" onerror="this.onerror=null;this.src='${CHAR_URLS.jumpFallback}';" alt="プリント番長" class="w-16 h-16 rounded-2xl border-2 border-amber-400 object-cover bg-white shrink-0">
-          <div class="text-xs sm:text-sm text-indigo-950 leading-relaxed">
-            <span class="font-black text-amber-700 block mb-0.5">🔥 ただいま図解PDFを全力制作中！</span>
-            <span>「<strong>${escapeHtml(dispSubj)}</strong>の受験テクニックは、パッと見てすぐ使える図解PDFにしてもうすぐ公開するぜ！解禁されたらこの巻物をクリックするだけでダウンロードできるぞ！」</span>
-          </div>
+          <div class="text-xs sm:text-sm text-indigo-950 leading-relaxed"><span class="font-black text-amber-700 block mb-0.5">🔥 ただいま図解PDFを全力制作中！</span><span>「<strong>${escapeHtml(dispSubj)}</strong>の受験テクニックは、パッと見てすぐ使える図解PDFにしてもうすぐ公開するぜ！解禁されたらこの巻物をクリックするだけでダウンロードできるぞ！」</span></div>
         </div>
         ${previewBlock}
         <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-200">
@@ -704,23 +618,12 @@
 
     function openMultiPdfModal(subjectKey) {
       const dispSubj = subjectKey === '共通' ? `${currentStage}・総奥義` : `${currentStage}・${getDisplaySubjectName(subjectKey, currentStage)}`;
-      const pdfItems = allOugi
-        .filter(o => o.stage === currentStage && o.subjectKey === subjectKey && o.pdf.hasPdf)
-        .sort((a, b) => a.order - b.order);
+      const pdfItems = allOugi.filter(o => o.stage === currentStage && o.subjectKey === subjectKey && o.pdf.hasPdf).sort((a, b) => a.order - b.order);
 
-      document.getElementById('multi-pdf-header').innerHTML = `
-        <h2 class="font-black text-base sm:text-lg text-slate-900"><i class="fa-solid fa-scroll mr-2 text-amber-600"></i>${escapeHtml(dispSubj)}（PDFを選んで開く）</h2>
-        <button onclick="closeModal('multi-pdf-modal')" class="w-8 h-8 rounded-lg hover:bg-slate-200 text-slate-500 flex items-center justify-center cursor-pointer"><i class="fa-solid fa-xmark text-lg"></i></button>`;
-
+      document.getElementById('multi-pdf-header').innerHTML = `<h2 class="font-black text-base sm:text-lg text-slate-900"><i class="fa-solid fa-scroll mr-2 text-amber-600"></i>${escapeHtml(dispSubj)}（PDFを選んで開く）</h2><button onclick="closeModal('multi-pdf-modal')" class="w-8 h-8 rounded-lg hover:bg-slate-200 text-slate-500 flex items-center justify-center cursor-pointer"><i class="fa-solid fa-xmark text-lg"></i></button>`;
       document.getElementById('multi-pdf-body').innerHTML = pdfItems.map((item, i) => `
         <div class="border border-slate-200 rounded-xl p-3.5 bg-white shadow-sm space-y-2">
-          <div class="flex items-start justify-between gap-2">
-            <div>
-              <span class="text-[10px] font-black bg-amber-100 text-amber-900 px-2 py-0.5 rounded mr-1">奥義 ${i + 1}</span>
-              ${item.category ? `<span class="text-[10px] font-bold bg-slate-100 text-slate-600 px-2 py-0.5 rounded">${escapeHtml(item.category)}</span>` : ''}
-              <h3 class="font-black text-sm text-slate-900 mt-1">${escapeHtml(item.title)}</h3>
-            </div>
-          </div>
+          <div><span class="text-[10px] font-black bg-amber-100 text-amber-900 px-2 py-0.5 rounded mr-1">奥義 ${i + 1}</span>${item.category ? `<span class="text-[10px] font-bold bg-slate-100 text-slate-600 px-2 py-0.5 rounded">${escapeHtml(item.category)}</span>` : ''}<h3 class="font-black text-sm text-slate-900 mt-1">${escapeHtml(item.title)}</h3></div>
           ${item.summary ? `<p class="text-xs text-slate-600">${escapeHtml(item.summary)}</p>` : ''}
           <div class="grid grid-cols-2 gap-2 pt-1">
             <a href="${escapeAttr(item.pdf.viewUrl)}" target="_blank" rel="noopener noreferrer" onclick="trackScrollPdf('${escapeAttr(subjectKey)}', '${escapeAttr(item.id)}')" class="flex items-center justify-center gap-1.5 bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs px-3 py-2 rounded-lg transition"><i class="fa-solid fa-file-pdf"></i><span>別タブでPDFを開く</span></a>
