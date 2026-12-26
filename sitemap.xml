@@ -2,50 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://sukikolearning.github.io/print-bancho/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://sukikolearning.github.io/print-bancho/dojo.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://sukikolearning.github.io/print-bancho/eiken.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://sukikolearning.github.io/print-bancho/lab.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://sukikolearning.github.io/print-bancho/hensachi.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://sukikolearning.github.io/print-bancho/karte.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://sukikolearning.github.io/print-bancho/daigaku.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://sukikolearning.github.io/print-bancho/ougi.html</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://sukikolearning.github.io/print-bancho/nayami.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://sukikolearning.github.io/print-bancho/privacy.html</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
 </urlset>
