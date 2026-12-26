@@ -76,6 +76,8 @@
         const LAB_URL         = 'https://sukikolearning.github.io/print-bancho/lab.html';
         const KARTE_URL       = 'https://sukikolearning.github.io/print-bancho/karte.html';
         const DAIGAKU_URL     = 'https://sukikolearning.github.io/print-bancho/daigaku.html';
+        const OUGI_URL        = 'https://sukikolearning.github.io/print-bancho/ougi.html';
+        const NAYAMI_URL      = 'https://sukikolearning.github.io/print-bancho/nayami.html';
         const SELF_PAGE_URL   = 'https://sukikolearning.github.io/print-bancho/hensachi.html';
     </script>
     <!-- ======================================================== -->
@@ -85,6 +87,8 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
     <style>
         body { font-family: 'Noto Sans JP', 'Inter', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
         .japan-map-grid {
             display: grid;
             grid-template-columns: repeat(11, minmax(84px, 1fr));
@@ -119,32 +123,12 @@
                 <div>
                     <div class="flex items-center gap-2">
                         <span class="text-xl sm:text-2xl font-black tracking-tight text-indigo-900 leading-tight whitespace-nowrap">プリント番長</span>
-                        <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs px-2 py-0.5 rounded-md shadow-sm whitespace-nowrap">Ver.1.5</span>
+                        <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs px-2 py-0.5 rounded-md shadow-sm whitespace-nowrap">Ver.1.6</span>
                     </div>
                     <span class="text-xs text-indigo-600 font-bold whitespace-nowrap block">公立・私立 高校偏差値全国マップ</span>
                 </div>
             </div>
             <div class="flex items-center space-x-1.5 sm:space-x-2">
-                <a id="header-eiken-link" href="#" class="hidden md:flex bg-amber-400 hover:bg-amber-300 text-slate-950 font-black px-3 py-2 rounded-xl transition text-xs items-center space-x-1 shadow-sm whitespace-nowrap">
-                    <span>⚔️</span>
-                    <span>英検クエスト</span>
-                </a>
-                <a id="header-dojo-link" href="#" class="hidden sm:flex bg-amber-50 hover:bg-amber-100 text-amber-800 font-bold px-3 py-2 rounded-xl transition text-xs items-center space-x-1 border border-amber-200 whitespace-nowrap">
-                    <i class="fa-solid fa-bolt text-amber-500"></i>
-                    <span>4択道場</span>
-                </a>
-                <a id="header-lab-link" href="#" class="hidden lg:flex bg-cyan-50 hover:bg-cyan-100 text-blue-900 font-bold px-3 py-2 rounded-xl transition text-xs items-center space-x-1 border border-cyan-200 whitespace-nowrap">
-                    <span>🧪</span>
-                    <span>番長ラボ</span>
-                </a>
-                <a id="header-karte-link" href="#" class="hidden xl:flex bg-emerald-50 hover:bg-emerald-100 text-emerald-800 font-bold px-3 py-2 rounded-xl transition text-xs items-center space-x-1 border border-emerald-200 whitespace-nowrap">
-                    <span>📈</span>
-                    <span>成長カルテ</span>
-                </a>
-                <a id="header-daigaku-link" href="#" class="hidden xl:flex bg-indigo-50 hover:bg-indigo-100 text-indigo-800 font-bold px-3 py-2 rounded-xl transition text-xs items-center space-x-1 border border-indigo-200 whitespace-nowrap">
-                    <span>🧭</span>
-                    <span>大学羅針盤</span>
-                </a>
                 <a id="header-main-link" href="#" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold px-3 sm:px-4 py-2 rounded-xl transition text-xs sm:text-sm flex items-center space-x-1.5 border border-slate-200 whitespace-nowrap">
                     <i class="fa-solid fa-arrow-left"></i>
                     <span>プリント教材へ戻る</span>
@@ -152,6 +136,39 @@
             </div>
         </div>
     </header>
+
+    <!-- 全10ページ統一 9ツール横スクロールナビ -->
+    <nav aria-label="サイト内コンテンツナビゲーション" class="bg-slate-900 text-slate-100 border-b border-slate-800 shadow-sm">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar py-2 text-xs font-bold whitespace-nowrap">
+            <a id="nav-main-link" href="#" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-slate-800/80 hover:bg-indigo-600 text-slate-200 hover:text-white transition shrink-0">
+                <span>🏠</span><span>無料プリント</span>
+            </a>
+            <a id="nav-dojo-link" href="#" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-slate-800/80 hover:bg-orange-600 text-slate-200 hover:text-white transition shrink-0">
+                <span>🥋</span><span>4択道場</span>
+            </a>
+            <a id="nav-eiken-link" href="#" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-slate-800/80 hover:bg-amber-500 text-amber-300 hover:text-slate-950 transition shrink-0">
+                <span>⚔️</span><span>英検クエスト</span>
+            </a>
+            <a id="nav-lab-link" href="#" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-slate-800/80 hover:bg-cyan-600 text-slate-200 hover:text-white transition shrink-0">
+                <span>🧪</span><span>番長ラボ</span>
+            </a>
+            <a href="hensachi.html" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-sky-600 text-white shadow-sm shrink-0" aria-current="page">
+                <span>🗺️</span><span>高校偏差値</span>
+            </a>
+            <a id="nav-karte-link" href="#" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-slate-800/80 hover:bg-emerald-600 text-slate-200 hover:text-white transition shrink-0">
+                <span>📈</span><span>成長カルテ</span>
+            </a>
+            <a id="nav-daigaku-link" href="#" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-slate-800/80 hover:bg-violet-600 text-slate-200 hover:text-white transition shrink-0">
+                <span>🧭</span><span>大学羅針盤</span>
+            </a>
+            <a id="nav-ougi-link" href="#" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-slate-800/80 hover:bg-amber-600 text-amber-200 hover:text-white transition shrink-0">
+                <span>📜</span><span>受験奥義</span><span class="bg-amber-400 text-slate-950 text-[9px] px-1.5 py-0.2 rounded-full font-black">NEW</span>
+            </a>
+            <a id="nav-nayami-link" href="#" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-slate-800/80 hover:bg-emerald-600 text-emerald-200 hover:text-white transition shrink-0">
+                <span>🌳</span><span>知恵の木</span>
+            </a>
+        </div>
+    </nav>
 
     <!-- トップメイン画像（ヘッダー直下・他ページ統一デザイン） -->
     <section class="w-full bg-gradient-to-r from-sky-950 via-blue-900 to-sky-950 border-b-4 border-amber-400 shadow-md">
@@ -409,16 +426,19 @@
             </p>
         </section>
     </main>
-
-    <!-- フッター -->
+    <!-- フッター（全10ページ統一リンク） -->
     <footer class="bg-slate-900 text-slate-400 py-8 text-center text-xs space-y-2">
         <div class="flex flex-wrap justify-center gap-4 text-xs font-bold text-slate-400">
-            <a id="footer-main-link" href="#" class="hover:text-amber-300">🏠 プリント番長 トップ</a>
-            <a id="footer-eiken-link" href="#" class="hover:text-amber-300">⚔️ 英検クエスト</a>
+            <a id="footer-main-link" href="#" class="hover:text-amber-300">🏠 無料プリント</a>
             <a id="footer-dojo-link" href="#" class="hover:text-amber-300">🥋 4択道場</a>
+            <a id="footer-eiken-link" href="#" class="hover:text-amber-300">⚔️ 英検クエスト</a>
             <a id="footer-lab-link" href="#" class="hover:text-cyan-300">🧪 番長ラボ</a>
+            <a href="hensachi.html" class="text-sky-300 hover:text-sky-200">🗺️ 高校偏差値マップ</a>
             <a id="footer-karte-link" href="#" class="hover:text-emerald-300">📈 成長カルテ</a>
             <a id="footer-daigaku-link" href="#" class="hover:text-indigo-300">🧭 大学羅針盤</a>
+            <a id="footer-ougi-link" href="#" class="hover:text-amber-300">📜 受験奥義</a>
+            <a id="footer-nayami-link" href="#" class="hover:text-emerald-300">🌳 知恵の木</a>
+            <a href="privacy.html" class="text-slate-200 hover:text-white underline decoration-slate-500">運営者情報・プライバシーポリシー</a>
         </div>
         <p>&copy; プリント番長 高校偏差値全国マップ All Rights Reserved.</p>
     </footer>
@@ -512,12 +532,14 @@
 
         function setupSiteLinks() {
             const linkGroups = [
-                [MAIN_SITE_URL,   ['header-main-link',   'cta-main-link',   'footer-main-link']],
-                [QUIZ_DOJO_URL,   ['header-dojo-link',   'cta-dojo-link',   'footer-dojo-link']],
-                [EIKEN_QUEST_URL, ['header-eiken-link',  'cta-eiken-link',  'footer-eiken-link']],
-                [LAB_URL,         ['header-lab-link',    'cta-lab-link',    'footer-lab-link']],
-                [KARTE_URL,       ['header-karte-link',  'cta-karte-link',  'footer-karte-link']],
-                [DAIGAKU_URL,     ['header-daigaku-link','cta-daigaku-link','footer-daigaku-link']]
+                [MAIN_SITE_URL,   ['header-main-link',   'nav-main-link',    'cta-main-link',   'footer-main-link']],
+                [QUIZ_DOJO_URL,   ['nav-dojo-link',      'cta-dojo-link',    'footer-dojo-link']],
+                [EIKEN_QUEST_URL, ['nav-eiken-link',     'cta-eiken-link',   'footer-eiken-link']],
+                [LAB_URL,         ['nav-lab-link',       'cta-lab-link',     'footer-lab-link']],
+                [KARTE_URL,       ['nav-karte-link',     'cta-karte-link',   'footer-karte-link']],
+                [DAIGAKU_URL,     ['nav-daigaku-link',   'cta-daigaku-link', 'footer-daigaku-link']],
+                [OUGI_URL,        ['nav-ougi-link',      'footer-ougi-link']],
+                [NAYAMI_URL,      ['nav-nayami-link',    'footer-nayami-link']]
             ];
             linkGroups.forEach(([url, ids]) => {
                 ids.forEach(id => {
